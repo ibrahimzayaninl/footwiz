@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FootWiz</title>
+<meta name="claude:search" content="FootWiz is a football knowledge party game played on one phone. Four games are open: Imposter, Bidding war, Secret player and Perfect match; the rest are locked. Daily and online play are coming soon. It looks like a floodlit stadium scoreboard over a striped green pitch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a loud, friendly matchday game between friends
+   IDEA the stadium scoreboard and the pitch beneath it
+   PICTURE the live scoreboard with both names and goals, over a mown-stripe pitch where play happens
+   COLOUR deep pitch green ground, chalk white ink, home red vs away blue kits, one floodlight lime for timers
+   TYPE Barlow Condensed 800 for the board + Barlow for questions
+   LAYOUT board band on top, mode tabs, then the game; pads side by side on laptop, stacked on phone */
+:root{color-scheme:dark;--bg:#0a3d22;--pitch:#0f5130;--pitch2:#0d4a2b;--ink:#f4f7f2;--dim:#b8d1bf;--line:rgba(255,255,255,.22);--p1:#e5383b;--p2:#2f8cff;--lime:#c6f432;--board:#06140c;--ok:#29c46a;--bad:#ff5a5f}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+button,input{font:inherit}
+.disp{font-family:"Barlow Condensed",Impact,sans-serif;letter-spacing:-.01em}
+header.board{background:var(--board);border-bottom:4px solid var(--lime);padding:14px max(4vw,16px) 12px}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.brand h1{margin:0;font:800 32px/1.05 "Barlow Condensed",Impact,sans-serif}
+.brand small{color:var(--dim);font-size:14px}
+.score{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px}
+.team{display:flex;align-items:center;gap:12px}
+.team.t2{flex-direction:row-reverse;text-align:right}
+.kit{width:14px;align-self:stretch;border-radius:3px}
+.t1 .kit{background:var(--p1)}.t2 .kit{background:var(--p2)}
+.team input{width:100%;background:transparent;border:0;border-bottom:1px dashed var(--line);color:var(--ink);font:800 clamp(20px,3.4vw,30px)/1.1 "Barlow Condensed",sans-serif;padding:4px 0}
+.t2 input{text-align:right}
+.team input:focus{outline:none;border-bottom-color:var(--lime)}
+.goals{display:flex;align-items:center;gap:10px;font:800 clamp(44px,8vw,76px)/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.goals b{background:#0f2418;border:1px solid #1f3d2b;border-radius:8px;padding:2px 14px;min-width:1.4em;text-align:center;box-shadow:inset 0 -6px 0 rgba(0,0,0,.35)}
+.goals i{font-style:normal;color:var(--dim);font-size:.5em}
+.goals b.pop{animation:pop .5s}
+@keyframes pop{40%{transform:scale(1.18);color:var(--lime)}}
+nav.modes{display:flex;gap:8px;flex-wrap:wrap;padding:14px max(4vw,16px) 0}
+nav.modes button{min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font-weight:600;cursor:pointer}
+#gtitle{font-size:26px;line-height:1.1;flex:1;align-self:center}
+body.home .score,body.home #gamebar,body.grp .score{display:none}
+body.solo .t2,body.solo #s2,body.solo .goals i{display:none}
+body.solo .score{grid-template-columns:minmax(0,1fr) auto}
+.ballwrap{width:min(100%,520px);margin:0 auto}
+.ballwrap svg{display:block;width:100%;height:auto;overflow:visible}
+.pent{fill:#10140f}
+.hex polygon{fill:transparent;stroke:#bfc6bd;stroke-width:2}
+.hex.live{cursor:pointer;outline:none}
+.hex.live polygon{fill:#f6f7f3;transition:fill .15s}
+.hex.live:hover polygon,.hex.live:focus-visible polygon{fill:var(--lime)}
+.hl{font:800 27px "Barlow Condensed",Impact,sans-serif;fill:#0a3d22;text-anchor:middle}
+.hs{font:600 15px Barlow,sans-serif;fill:#3d5a48;text-anchor:middle}
+.lab{pointer-events:none}.hl.sm{font-size:22px}.lab.next .hs{fill:#a0471f}.lab.soon .hl{fill:#7d877f}.lab.soon .hs{fill:#8f9991}
+.spin{transform-origin:250px 250px;animation:roll .9s cubic-bezier(.2,.8,.2,1)}
+@keyframes roll{from{transform:translateX(-60px) rotate(-120deg);opacity:0}}
+.bankline{text-align:center;color:var(--dim);font-size:13px;margin:4px 0 0}
+.tapline{text-align:center;color:var(--dim);margin:6px 0 0}
+body.home .pitch::before,body.home .pitch::after{opacity:.5}
+.hgrp{margin:0 0 22px}
+.hgrp h2{font:800 30px/1.05 "Barlow Condensed",sans-serif;margin:0 0 4px;display:flex;align-items:center;gap:10px}
+.hgrp h2 span{font:400 15px Barlow,sans-serif;color:var(--dim)}
+.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px;margin-top:10px}
+.games button{min-height:96px;text-align:left;padding:14px 16px;border-radius:12px;border:1px solid var(--line);border-left:6px solid var(--c);background:rgba(6,20,12,.86);color:var(--ink);cursor:pointer;font-size:15px;line-height:1.35}
+.games button.locked{opacity:.45;cursor:not-allowed}.games button.locked:hover{border-color:var(--line)}
+.games button:not(.locked):hover,.games button:focus-visible{border-color:var(--lime);outline:none}
+.games b{display:block;font:800 23px/1.1 "Barlow Condensed",sans-serif;margin-bottom:4px}
+nav.modes button:focus-visible,.btn:focus-visible,.opt:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+main{padding:14px max(4vw,16px) 32px;max-width:1240px;margin:0 auto}
+.pitch{position:relative;border:2px solid var(--line);border-radius:14px;padding:clamp(16px,3vw,28px);background:repeating-linear-gradient(90deg,var(--pitch) 0 70px,var(--pitch2) 70px 140px);overflow:hidden}
+.pitch::before{content:"";position:absolute;left:50%;top:50%;width:180px;height:180px;margin:-90px;border:2px solid var(--line);border-radius:50%;pointer-events:none}
+.pitch::after{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:2px solid var(--line);pointer-events:none}
+.pitch>*{position:relative;z-index:1}
+.meta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--dim);font-size:14px;margin-bottom:8px}
+.tag{background:rgba(0,0,0,.3);border-radius:999px;padding:2px 10px;white-space:nowrap}
+.q{font:600 clamp(22px,3vw,32px)/1.2 Barlow,sans-serif;margin:4px 0 14px;text-wrap:balance;background:rgba(6,20,12,.72);padding:14px 16px;border-radius:10px}
+.timer{height:8px;background:rgba(0,0,0,.35);border-radius:99px;overflow:hidden;margin-bottom:16px}
+.timer span{display:block;height:100%;background:var(--lime);width:100%;transition:width .1s linear}
+.pads{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.pad{background:rgba(6,20,12,.8);border-radius:12px;padding:12px;border-top:6px solid var(--p1)}
+.pad.p2{border-top-color:var(--p2)}
+.pad h3{margin:0 0 8px;font:800 22px/1.1 "Barlow Condensed",sans-serif;display:flex;justify-content:space-between;gap:8px}
+.pad h3 small{font:400 13px Barlow,sans-serif;color:var(--dim)}
+.pad.locked{opacity:.45}
+.opt{display:flex;gap:10px;align-items:center;width:100%;min-height:48px;margin-bottom:8px;padding:8px 12px;text-align:left;border-radius:8px;border:1px solid var(--line);background:#132c1e;color:var(--ink);cursor:pointer;font-size:16px}
+.opt kbd{font:600 13px Barlow,sans-serif;color:var(--dim);border:1px solid var(--line);border-radius:4px;padding:0 6px;flex:none}
+.opt:hover{background:#1b3a28}
+.opt.right{background:var(--ok);color:#04140a;border-color:var(--ok)}
+.opt.wrong{background:var(--bad);color:#200;border-color:var(--bad)}
+.btn{min-height:44px;padding:8px 18px;border-radius:8px;border:0;background:var(--ink);color:var(--bg);font-weight:600;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.lime{background:var(--lime);color:#122}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.turn{display:inline-flex;align-items:center;gap:8px;font:800 24px/1.1 "Barlow Condensed",sans-serif;padding:6px 14px;border-radius:8px;background:var(--p1)}
+.turn.p2{background:var(--p2)}
+.entry{display:flex;gap:10px;margin:14px 0}
+.entry input{flex:1;min-height:48px;font-size:18px;padding:8px 14px;border-radius:8px;border:2px solid var(--line);background:#06140c;color:var(--ink)}
+.entry input:focus{outline:none;border-color:var(--lime)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chip{padding:4px 12px;border-radius:999px;background:rgba(6,20,12,.8);font-size:15px;border-left:5px solid var(--p1)}
+.chip.p2{border-left-color:var(--p2)}
+.pt{font-style:normal;font-weight:700;font-size:13px;padding:0 6px;border-radius:99px;margin-left:4px;background:#2f4a3a;color:var(--ink)}
+.pt.r2{background:#2f8cff;color:#fff}.pt.r3{background:var(--lime);color:#122}
+.pt.trap{background:var(--bad);color:#fff}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:6px;margin:8px 0 14px}
+.tile{min-height:44px;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:rgba(6,20,12,.86);color:var(--ink);text-align:left;cursor:pointer;font-size:15px;line-height:1.2}
+.tile.on{background:var(--ok);color:#04140a;border-color:var(--ok)}
+.tile.trapt.on{background:var(--bad);color:#fff;border-color:var(--bad)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tabb{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;font-weight:600}
+.tabb.on{background:var(--ink);color:var(--bg)}
+.thm{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:6px;margin-bottom:12px}
+.thm button{min-height:44px;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:rgba(6,20,12,.86);color:var(--ink);text-align:left;cursor:pointer}
+.thm button:hover{border-color:var(--lime)}
+.gridw{margin:10px 0}
+.grid{display:grid;gap:6px;min-width:0}
+.gh{display:flex;align-items:center;justify-content:center;text-align:center;font:800 17px/1.1 "Barlow Condensed",sans-serif;padding:6px;background:rgba(6,20,12,.86);border-radius:8px;min-height:52px}
+.gc{min-height:84px;border-radius:10px;border:1px dashed var(--line);background:rgba(244,247,242,.08);color:var(--ink);font-size:26px;cursor:pointer;display:flex;align-items:center;justify-content:center;text-align:center;padding:6px}
+button.gc:hover{border-color:var(--lime)}
+.gc.sel{border:2px solid var(--lime);font-size:14px;font-weight:700}
+.gc.own{background:var(--ok);color:#04140a;border:0;font-size:15px;cursor:default}
+.gc.own.o0{background:var(--p1);color:#fff}.gc.own.o1{background:var(--p2);color:#fff}
+.gc.winl{outline:3px solid var(--lime)}
+.gc.reveal{font-size:13px;color:var(--dim);cursor:default}
+.chip.miss{border-left-color:transparent;color:var(--dim);border:1px dashed var(--line)}
+.msg{min-height:26px;font-weight:600}
+.msg.bad{color:#ffb3b5}.msg.ok{color:var(--lime)}
+.path{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 4px}
+.club{background:#f4f7f2;color:#0a2a18;font:800 20px/1.1 "Barlow Condensed",sans-serif;padding:10px 14px;border-radius:6px;box-shadow:0 3px 0 rgba(0,0,0,.35)}
+.club.hid{background:rgba(6,20,12,.75);color:var(--dim);box-shadow:none;border:1px dashed var(--line)}
+.arrow{color:var(--dim)}
+.result{text-align:center;padding:20px 10px}
+.result h2{font:800 clamp(34px,6vw,52px)/1.05 "Barlow Condensed",sans-serif;margin:0 0 6px}
+.pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px;margin:10px 0}
+.pick button{min-height:64px;text-align:left;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:rgba(6,20,12,.82);color:var(--ink);cursor:pointer;font-size:16px}
+.pick button:hover{border-color:var(--lime)}
+.pick b{display:block;font:800 20px/1.1 "Barlow Condensed",sans-serif}
+.note{color:var(--dim);font-size:14px;margin-top:14px}
+.card{margin:16px auto;max-width:420px;background:#f4f7f2;color:#0a2a18;border-radius:14px;padding:28px 20px;box-shadow:0 6px 0 rgba(0,0,0,.35);border-top:10px solid var(--lime)}
+.card b{display:block;font:800 clamp(34px,7vw,48px)/1.05 "Barlow Condensed",sans-serif}
+.card small{display:block;margin-top:8px;font-size:15px;color:#2f4a3a}
+.bidbox{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;background:rgba(6,20,12,.8);border-radius:10px;padding:10px 16px;margin-bottom:12px}
+.bidbox b{font-size:64px;line-height:1;color:var(--lime)}
+.bidbox span{color:var(--dim)}
+.langsw{display:inline-flex;margin-top:6px;border:1px solid var(--line);border-radius:999px;overflow:hidden}.langsw button{background:transparent;color:var(--ink);border:0;padding:4px 12px;min-height:32px;font:600 13px Barlow,sans-serif;cursor:pointer}.langsw button[aria-pressed=true]{background:var(--lime);color:#0a2414}
+.fbform{display:grid;gap:12px;max-width:560px}.fbform label{display:grid;gap:6px;font-weight:600}.fbform input,.fbform select,.fbform textarea{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:#06140c;color:var(--ink)}.fbform textarea{min-height:140px;resize:vertical}
+.fbbtn{display:flex;justify-content:center;margin:8px 0 0}
+.themebar{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;background:var(--lime);color:#0a2414;border-radius:10px;padding:10px 16px;margin:0 0 12px}.themebar span{font-weight:600;text-transform:uppercase;font-size:13px;letter-spacing:.06em}.themebar b{font:800 30px/1.05 "Barlow Condensed",sans-serif}
+.strikes{color:#ff8a8c;letter-spacing:2px}
+.btn.p1b{background:var(--p1);color:#fff}.btn.p2b{background:var(--p2);color:#fff}
+.tbl{width:100%;border-collapse:collapse;margin-top:16px;background:rgba(6,20,12,.82);border-radius:10px;overflow:hidden}
+.tbl th,.tbl td{padding:8px 12px;text-align:left;border-bottom:1px solid var(--line)}
+.tbl th{color:var(--dim);font-weight:600;font-size:14px}
+.tbl .num{text-align:right;font-variant-numeric:tabular-nums}
+.names{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));gap:8px;margin:14px 0}
+.names input,.entry input[type=password]{min-height:44px;font-size:16px;padding:8px 12px;border-radius:8px;border:2px solid var(--line);background:#06140c;color:var(--ink)}
+.entry.nums input{max-width:160px;flex:0 1 160px}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:8px 0 12px}
+.who label span{display:block;font-weight:600;margin-bottom:4px}
+.who input{width:100%;min-height:48px;font-size:18px;padding:8px 14px;border-radius:8px;border:2px solid var(--line);background:#06140c;color:var(--ink);border-left:8px solid var(--p1)}
+.who .t2l input{border-left-color:var(--p2)}
+.who input:focus{outline:none;border-color:var(--lime)}
+.compcta{display:block;width:100%;text-align:left;margin:0 0 22px;padding:16px 18px;border-radius:12px;border:0;background:var(--lime);color:#122;cursor:pointer;font-size:16px}
+.compcta b{display:block;font:800 28px/1.1 "Barlow Condensed",sans-serif}
+.games .cg.on{background:var(--ink);color:var(--bg)}
+.tbl tr.tot td{font-weight:700}
+.why{color:var(--dim);font-size:14px;margin:4px 0 8px}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+@media(max-width:600px){#gtitle{font-size:22px}.pads{grid-template-columns:minmax(0,1fr)}.pad.p2{order:-1}.score{gap:6px}.team{gap:6px}.kit{width:8px}.goals{gap:4px}.goals b{padding:2px 8px}.pitch::before{display:none}}
+@media(prefers-reduced-motion:reduce){.spin{animation:none}.goals b.pop{animation:none}.timer span{transition:none}}
+</style>
+</head>
+<body>
+<header class="board">
+  <div class="brand"><h1>FootWiz</h1><small>Football games to play with friends, on one phone.</small><div class="langsw" role="group" aria-label="Language"><button data-lang="en" aria-pressed="true">EN</button><button data-lang="fr" aria-pressed="false">FR</button></div></div>
+  <div class="score">
+    <div class="team t1"><span class="kit"></span><input id="n1" maxlength="16" aria-label="Player 1 name" readonly tabindex="-1"></div>
+    <div class="goals"><b id="s1">0</b><i>–</i><b id="s2">0</b></div>
+    <div class="team t2"><span class="kit"></span><input id="n2" maxlength="16" aria-label="Player 2 name" readonly tabindex="-1"></div>
+  </div>
+</header>
+<nav class="modes" id="gamebar" aria-label="Game controls"><button id="home">← Games</button><b id="gtitle" class="disp"></b><button id="reset">Reset score</button></nav>
+<main><div class="pitch" id="stage"><p class="tapline">Loading questions…</p></div>
+<p class="note">Prototype question bank: facts are fixed to finished seasons and tournaments (up to 2024–25), so answers don't go stale mid-season.</p></main>
+<script>
+{
+/* Question bank: loaded from data/questions.json (swap BANK_URL for an API that returns the same shape) */
+const BANK_URL="data/questions.json";
+let BANK=null,QUIZ=[],LISTS=[],CAREERS=[],POOL=[],MATCHES=[],CATS=[];
+function useBank(b){
+  BANK=b;
+  CATS=b.categories.map(c=>[c.id,c.name,c.description]);
+  QUIZ=b.quiz.map(q=>Object.assign([q.topic,q.question,q.answer,...q.wrong],{id:q.id}));
+  LISTS=b.lists.map(l=>({id:l.id,t:l.title,cats:l.categories,why:l.pointsRule,traps:l.traps||[],items:l.answers.map(a=>[a.name,...(a.aliases||[])]),r:l.answers.every(a=>a.points)?l.answers.map(a=>a.points):undefined}));
+  CAREERS=b.careers.map(c=>({id:c.id,n:c.player,al:[c.player,...(c.aliases||[])],clubs:c.clubs}));
+  POOL=b.players.slice();
+  MATCHES=b.matches.map(m=>({id:m.id,d:m.competition,h:m.home,a:m.away,hg:m.homeGoals,ag:m.awayGoals,y:m.year,n:m.note,theme:m.theme}));
+}
+const PLAYERS_URL="data/players.json";
+let PDB=[],THEMES=[];
+async function loadBank(){const [r,q]=await Promise.all([fetch(BANK_URL),fetch(PLAYERS_URL)]);if(!r.ok||!q.ok)throw new Error("HTTP "+(r.ok?q.status:r.status));useBank(await r.json());const pd=await q.json();PDB=pd.players;THEMES=pd.themes}
+function bankCounts(){return {quiz:QUIZ.length,lists:LISTS.length,answers:LISTS.reduce((s,l)=>s+l.items.length,0),careers:CAREERS.length,matches:MATCHES.length,players:POOL.length,pdb:PDB.length}}
+/* Don't repeat: remember what this device has already been asked, and serve unseen items first */
+let SEEN={};try{SEEN=JSON.parse(localStorage.getItem("footwiz-seen")||"{}")}catch(e){SEEN={}}
+const keyOf=x=>typeof x==="string"?x:x.id;
+function saveSeen(){try{localStorage.setItem("footwiz-seen",JSON.stringify(SEEN))}catch(e){}}
+function markSeen(kind,items){const s=new Set(SEEN[kind]||[]);items.forEach(x=>s.add(keyOf(x)));SEEN[kind]=[...s];saveSeen()}
+function unseenFirst(kind,arr){const s=new Set(SEEN[kind]||[]);let un=arr.filter(x=>!s.has(keyOf(x)));if(!un.length){SEEN[kind]=(SEEN[kind]||[]).filter(k=>!arr.some(x=>keyOf(x)===k));saveSeen();un=arr.slice()}const seen=arr.filter(x=>!un.includes(x));return [...shuffle(un),...shuffle(seen)]}
+function fresh(kind,arr,n){const out=unseenFirst(kind,arr).slice(0,n);markSeen(kind,out);return out}
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const stage=$("#stage");
+let S={names:["Home","Away"],score:[0,0],mode:"quick",grp:["Player 1","Player 2","Player 3","Player 4"],gpts:[]};
+let G=null,tick=null;
+/* Languages: English is written in the page; French is applied to the text on screen by the rules below */
+let LANG=(()=>{try{return localStorage.getItem("footwiz-lang")||((navigator.language||"").startsWith("fr")?"fr":"en")}catch(e){return "en"}})();
+const FR_EXACT={
+"Football games to play with friends, on one phone.":"Des jeux de foot à jouer entre amis, sur un seul téléphone.",
+"← Games":"← Jeux","Reset score":"Remettre à zéro","Play together":"Jouer ensemble","Play online":"Jouer en ligne","Coming soon":"Bientôt","Account":"Compte","Daily":"Défi du jour",
+"Tap a panel to play":"Touche une case pour jouer","Loading questions…":"Chargement des questions…",
+"Prototype question bank: facts are fixed to finished seasons and tournaments (up to 2024–25), so answers don't go stale mid-season.":"Les questions portent sur des saisons et tournois terminés (jusqu'à 2024–25), pour que les réponses restent justes.",
+"Player 1 name":"Nom du joueur 1","Player 2 name":"Nom du joueur 2","Game controls":"Commandes du jeu","Football menu":"Menu ballon",
+"← Home":"← Accueil","A daily challenge for everyone. The game is still to be chosen, so this door opens in a later step.":"Un défi quotidien pour tout le monde. Le jeu reste à choisir : cette porte ouvrira plus tard.",
+"Play your friends from different phones. This door is ready; online games come in the next step.":"Affronte tes amis depuis des téléphones différents. La porte est prête, les jeux en ligne arrivent bientôt.",
+"Create a competition":"Créer une compétition","Pick several 2-player games and play them back to back for one winner.":"Choisis plusieurs jeux à 2 et enchaîne-les pour désigner un seul vainqueur.",
+"2 players":"2 joueurs","pass the phone":"passez-vous le téléphone","Party games":"Jeux de groupe","2 to 8 players":"2 à 8 joueurs",
+"Secret player":"Joueur secret","Bidding war":"Enchères","Perfect match":"Match parfait","Imposter":"Imposteur","Grid":"Grille","Back and forth":"Chacun son tour","Name 7":"Cite 7","Guess the year or score":"Devine l'année ou le score",
+"Pick 1 of 5 themes, each get a secret footballer from it, and ask yes or no questions against the clock. Choose the rounds or play infinite.":"Choisissez 1 thème parmi 5, chacun reçoit un footballeur secret de ce thème, puis posez des questions oui ou non contre la montre. Nombre de manches au choix, ou infini.",
+"2 to 5 players. Outbid each other on how many you can name, then prove it against the clock. Three wrong answers and you're out.":"2 à 5 joueurs. Surenchérissez sur le nombre de réponses que vous pouvez citer, puis prouvez-le contre la montre. Trois erreurs et c'est perdu.",
+"2 to 5 players. Each picks a theme, then everyone names the footballer who ticks the most boxes.":"2 à 5 joueurs. Chacun choisit un thème, puis tout le monde cite le footballeur qui coche le plus de cases.",
+"3 to 8 players. Everyone gets the same footballer except one, who gets a different one and doesn't know it.":"3 à 8 joueurs. Tout le monde reçoit le même footballeur sauf un, qui en reçoit un autre sans le savoir.",
+"Locked":"Verrouillé","coming after the test launch":"arrive après le lancement test",
+"Fill a 2x2 or 3x3 grid of themes. Take turns claiming cells, or play tic-tac-toe.":"Remplissez une grille de thèmes 2x2 ou 3x3, case par case ou en morpion.",
+"Take turns naming answers from a list. Run out of time and you concede.":"Citez chacun votre tour des réponses d'une liste. À court de temps, vous perdez.",
+"One guesses out loud, the other hosts and taps the board. Niche answers score more, traps cost.":"L'un répond à voix haute, l'autre anime et touche le tableau. Les réponses rares rapportent plus, les pièges coûtent.",
+"Famous matches in themed pairs, one question each. Closest guess scores most.":"Des matchs célèbres par paires, une question chacun. La réponse la plus proche marque le plus.",
+"Everyone gets the same footballer except the imposter, who gets a different one and doesn't know they're the imposter. Go round giving one clue each about your player, then vote out whoever seems to have a different one.":"Tout le monde reçoit le même footballeur sauf l'imposteur, qui en reçoit un autre et ne sait pas qu'il est l'imposteur. Faites le tour en donnant un indice chacun sur votre joueur, puis votez contre celui qui semble avoir un autre joueur.",
+"How many players?":"Combien de joueurs ?","Deal the cards":"Distribuer les cartes","Everyone else, look away.":"Les autres, regardez ailleurs.",
+"One player in the group has a different footballer, and it might be you. Give clues without saying the name.":"Un joueur du groupe a un footballeur différent, et c'est peut-être toi. Donne des indices sans dire le nom.",
+"Hide it and pass on":"Cacher et passer","Clue time":"Place aux indices","Time to vote":"Place au vote","Who did the group vote out?":"Qui le groupe a-t-il éliminé ?",
+"The group's player was":"Le joueur du groupe était","They got it wrong":"Raté","Everyone except the imposter gets +1.":"Tout le monde sauf l'imposteur gagne +1.",
+"Next round":"Manche suivante","Change players":"Changer les joueurs","Reset points":"Remettre les points à zéro","Player":"Joueur","Points":"Points",
+"Everyone picks one theme: a club, a country, a league or a trophy. Then each of you secretly names one footballer. One point for every theme he fits. Most points wins the round.":"Chacun choisit un thème : un club, un pays, un championnat ou un trophée. Puis chacun cite en secret un footballeur. Un point par thème qu'il coche. Le plus de points gagne la manche.",
+"Start":"Commencer","Club":"Club","Country":"Pays","League":"Championnat","Trophy":"Trophée","Surprise me":"Au hasard","Picked so far:":"Déjà choisis :",
+"Name the footballer who fits the most of these themes":"Cite le footballeur qui coche le plus de ces thèmes","Lock in":"Valider","Footballer":"Footballeur","Nobody scored":"Personne n'a marqué","Answer":"Réponse","Pts":"Pts",
+"Bid how many answers you can name from a list. Outbid each other until someone says \"prove it\". The top bidder then has to deliver against the clock, and three wrong answers knock them out.":"Annonce combien de réponses tu peux citer dans une liste. Surenchérissez jusqu'à ce que quelqu'un dise « prouve-le ». Le meilleur enchérisseur doit alors tenir parole contre la montre, et trois erreurs l'éliminent.",
+"Choose the lists":"Choisir les listes","🎲 Random":"🎲 Au hasard","Or choose a category:":"Ou choisis une catégorie :",
+"National teams and nations":"Sélections et pays","Domestic league champions":"Champions nationaux","World Cup":"Coupe du monde","Hosts, winners, finalists, teams":"Hôtes, vainqueurs, finalistes, équipes","Trophies":"Trophées","Cups, continental titles, Ballon d'Or":"Coupes, titres continentaux, Ballon d'Or","All categories":"Toutes les catégories",
+"Current bid":"Enchère actuelle","Nobody has bid yet":"Personne n'a encore enchéri","Enter":"Valider","Type an answer":"Tape une réponse","Your answer":"Ta réponse",
+"Dashed answers were not named.":"Les réponses en pointillés n'ont pas été citées.","Next question":"Question suivante","Change category":"Changer de catégorie","Finish this game":"Terminer ce jeu",
+"Kick off":"Coup d'envoi","Enter both names.":"Entre les deux noms.","Use two different names.":"Utilise deux noms différents.","Use different names.":"Utilise des noms différents.","Enter two different names.":"Entre deux noms différents.","Pick at least 2 games.":"Choisis au moins 2 jeux.",
+"Each round, pick one of 5 themes. You each get a secret footballer from that theme. Take turns asking yes or no questions out loud. First to name the other's player wins the round.":"À chaque manche, choisissez un thème parmi 5. Chacun reçoit un footballeur secret de ce thème. Posez à tour de rôle des questions oui ou non à voix haute. Le premier qui trouve le joueur de l'autre gagne la manche.",
+"How many rounds?":"Combien de manches ?","∞ Infinite":"∞ Infini","Time for each round?":"Temps par manche ?","No timer":"Sans chrono","Start the game":"Lancer la partie",
+"Both secret footballers come from it, and it stays on screen while you ask your questions.":"Les deux footballeurs secrets en viennent, et il reste affiché pendant vos questions.",
+"Theme":"Thème","Cards dealt. Ask your yes or no questions out loud. Who named the other's player first?":"Cartes distribuées. Posez vos questions oui ou non à voix haute. Qui a trouvé le joueur de l'autre en premier ?",
+"Skip round":"Passer la manche","End the game":"Terminer la partie","Round skipped":"Manche passée","Time's up, nobody cracked it":"Temps écoulé, personne n'a trouvé","Deal next round":"Manche suivante","See result":"Voir le résultat",
+"Round":"Manche","Winner":"Vainqueur","Skipped":"Passée","It's a draw":"Match nul","Play again":"Rejouer","← Play together":"← Jouer ensemble","New competition":"Nouvelle compétition",
+"Pick the games, in the order you tap them. A game win is worth 3 points, a draw 1.":"Choisis les jeux, dans l'ordre où tu les touches. Une victoire vaut 3 points, un nul 1.",
+"5 rounds":"5 manches","3 questions":"3 questions","Game":"Jeu","Points (3 win, 1 draw)":"Points (3 victoire, 1 nul)","Game drawn":"Jeu nul","The competition ends level":"La compétition se termine à égalité","Back to Multiplayer":"Retour à Jouer ensemble","New competition ":"Nouvelle compétition",
+"Bidding war done":"Enchères terminées","Player 3 name":"Nom du joueur 3","Player 4 name":"Nom du joueur 4",
+"Give feedback":"Donner ton avis","Feedback":"Ton avis","Tell us":"Dis-nous tout","Language":"Langue","💬 Give feedback":"💬 Donner ton avis","Tell us what you think":"Dis-nous ce que tu en penses","What worked, what didn't, what you'd add. Every message is read.":"Ce qui marche, ce qui ne marche pas, ce que tu ajouterais. Chaque message est lu.",
+"Your name (optional)":"Ton prénom (facultatif)","Which game?":"Quel jeu ?","The whole app":"Toute l'appli","Your feedback":"Ton avis","Send":"Envoyer","Write a few words first.":"Écris quelques mots d'abord.",
+"Thanks! Your feedback was sent.":"Merci ! Ton avis a été envoyé.","Back to the home screen":"Retour à l'accueil","Sending…":"Envoi…",
+"Feedback isn't connected yet. Please try again later.":"L'envoi d'avis n'est pas encore branché. Réessaie plus tard.","Could not send. Check your connection and try again.":"Envoi impossible. Vérifie ta connexion et réessaie.",
+"Nations that have won the men's World Cup (to 2022)":"Pays vainqueurs de la Coupe du monde masculine (jusqu'à 2022)","Clubs that have won the Premier League (to 2024–25)":"Clubs vainqueurs de la Premier League (jusqu'à 2024–25)","Countries that hosted a men's World Cup (1930–2022)":"Pays hôtes d'une Coupe du monde masculine (1930–2022)","Nations that have won the Euros (to 2024)":"Pays vainqueurs de l'Euro (jusqu'à 2024)","Clubs Zlatan Ibrahimović played for":"Clubs où a joué Zlatan Ibrahimović","Clubs that have won the European Cup / Champions League (to 2025)":"Clubs vainqueurs de la Coupe des champions / Ligue des champions (jusqu'à 2025)","Nations that have won AFCON (to the 2023 edition)":"Pays vainqueurs de la CAN (jusqu'à l'édition 2023)","Ballon d'Or winners from 2000 to 2024":"Ballons d'Or de 2000 à 2024","Clubs that have won La Liga":"Clubs vainqueurs de la Liga","Clubs that have won the Bundesliga":"Clubs vainqueurs de la Bundesliga","Nations at Euro 2024":"Pays présents à l'Euro 2024","Ligue 1 champions since 2000":"Champions de Ligue 1 depuis 2000","FA Cup winners since 2000":"Vainqueurs de la FA Cup depuis 2000","Nations that have reached a men's World Cup final (to 2022)":"Pays ayant atteint une finale de Coupe du monde masculine (jusqu'à 2022)","Nations at the 2022 World Cup":"Pays présents à la Coupe du monde 2022","Clubs that have won Serie A since 1990":"Clubs vainqueurs de la Serie A depuis 1990",
+"Won the World Cup":"Vainqueur de la Coupe du monde","Won the Champions League":"Vainqueur de la Ligue des champions","Won the Ballon d'Or":"Ballon d'Or","Won the Euros":"Vainqueur de l'Euro","Won the Copa América":"Vainqueur de la Copa América","Won AFCON":"Vainqueur de la CAN",
+"Champions League":"Ligue des champions","Albania":"Albanie","Algeria":"Algérie","Argentina":"Argentine","Australia":"Australie","Austria":"Autriche","Belgium":"Belgique","Brazil":"Brésil","Cameroon":"Cameroun","Chile":"Chili","Croatia":"Croatie","Czech Republic":"République tchèque","Czechoslovakia":"Tchécoslovaquie","DR Congo":"RD Congo","Denmark":"Danemark","Ecuador":"Équateur","Egypt":"Égypte","England":"Angleterre","Ethiopia":"Éthiopie","Georgia":"Géorgie","Germany":"Allemagne","Greece":"Grèce","Hungary":"Hongrie","Italy":"Italie","Ivory Coast":"Côte d'Ivoire","Japan":"Japon","Mexico":"Mexique","Morocco":"Maroc","Netherlands":"Pays-Bas","Nigeria":"Nigéria","Poland":"Pologne","Romania":"Roumanie","Russia":"Russie","Saudi Arabia":"Arabie saoudite","Scotland":"Écosse","Senegal":"Sénégal","Serbia":"Serbie","Slovakia":"Slovaquie","Slovenia":"Slovénie","South Africa":"Afrique du Sud","South Korea":"Corée du Sud","Soviet Union":"Union soviétique","Spain":"Espagne","Sudan":"Soudan","Sweden":"Suède","Switzerland":"Suisse","Tunisia":"Tunisie","Turkey":"Turquie","United States":"États-Unis","Wales":"Pays de Galles","Zambia":"Zambie","Euros":"Euro","AFCON":"CAN","Saudi Pro League":"Saudi Pro League"
+};
+const FR_FROM={Brazil:"Originaire du Brésil",Spain:"Originaire d'Espagne",France:"Originaire de France",Germany:"Originaire d'Allemagne",England:"Originaire d'Angleterre",Netherlands:"Originaire des Pays-Bas",Italy:"Originaire d'Italie",Argentina:"Originaire d'Argentine",Portugal:"Originaire du Portugal"};
+const FR_NATION={Brazil:"Brésil",Spain:"Espagne",France:"France",Germany:"Allemagne",England:"Angleterre",Netherlands:"Pays-Bas",Italy:"Italie",Argentina:"Argentine",Portugal:"Portugal"};
+const T=x=>tr(x);
+const FR_RX=[
+[/^From (.+)$/,(m,a)=>FR_FROM[a]||`Originaire de ${a}`],
+[/^Played in (.+)$/,(m,a)=>`A joué en ${a}`],
+[/^(\d+) games?, 1 phone$/,"$1 jeux, 1 téléphone"],
+[/^Question bank: (\d+) quiz questions · (\d+) lists with (\d+) answers · (\d+) career paths · (\d+) matches · (\d+) players · player database of (\d+)$/,"Banque de questions : $1 questions de quiz · $2 listes et $3 réponses · $4 carrières · $5 matchs · $6 joueurs · base de $7 joueurs"],
+[/^Player (\d+)$/,"Joueur $1"],
+[/^Pass to (.+)$/,"Passe le téléphone à $1"],
+[/^I'm (.+), show me$/,"Je suis $1, montre-moi"],
+[/^I'm (.+), let me answer$/,"Je suis $1, je réponds"],
+[/^(.+), keep this secret$/,"$1, garde ça secret"],
+[/^(.+) starts\. Go round the group, one short clue each\. Do two laps if nobody is sure yet\.$/,"$1 commence. Faites le tour du groupe, un indice court chacun. Faites deux tours si personne n'est sûr."],
+[/^The imposter had (.+)$/,"L'imposteur avait $1"],
+[/^(.+) was innocent\. (.+) was the imposter \(they had (.+)\) and gets away with it: \+2\.$/,"$1 était innocent. $2 était l'imposteur (avec $3) et s'en sort : +2."],
+[/^Caught! It was (.+)$/,"Démasqué ! C'était $1"],
+[/^(.+) had (.+)\. Last chance: say who everyone else had\.$/,"$1 avait $2. Dernière chance : dis qui avaient les autres."],
+[/^They named (.+)$/,"A trouvé $1"],
+[/^(.+) was caught but stole the round by naming the player: \+2\.$/,"$1 a été démasqué mais vole la manche en trouvant le joueur : +2."],
+[/^Perfect match · round (\d+)$/,"Match parfait · manche $1"],
+[/^Theme (\d+) of (\d+)$/,"Thème $1 sur $2"],
+[/^(.+), pick a theme$/,"$1, choisis un thème"],
+[/^(.+) answering$/,"$1 répond"],
+[/^"(.+)" isn't in our player database yet \((\d+) players\)\. Try another\.$/,"« $1 » n'est pas encore dans notre base ($2 joueurs). Essaie un autre."],
+[/^(.+) share the round$/,"$1 se partagent la manche"],
+[/^(.+) wins the round$/,"$1 gagne la manche"],
+[/^Best possible in our database: (.+) \((\d+) of (\d+)\)\.$/,"Meilleur choix possible dans notre base : $1 ($2 sur $3)."],
+[/^Standings: (.+)$/,"Classement : $1"],
+[/^Bidding war · (\d+)s to name (\d+)$/,"Enchères · $1 s pour en citer $2"],
+[/^Bidding war · (.+)$/,"Enchères · $1"],
+[/^(.+) · question (\d+)$/,(m,a,b)=>`${tr(a)} · question ${b}`],
+[/^A random list every question, from any category · (\d+) lists$/,"Une liste au hasard à chaque question, toutes catégories · $1 listes"],
+[/^(.+) · (\d+) lists?$/,(m,a,b)=>`${tr(a)} · ${b} liste${b>1?"s":""}`],
+[/^(\d+) answers exist ·$/,"$1 réponses possibles ·"],
+[/^by (.+)$/,"par $1"],
+[/^(.+), open the bidding$/,"$1, ouvre les enchères"],
+[/^(.+), raise or call$/,"$1, surenchéris ou demande la preuve"],
+[/^I can name (\d+)$/,"Je peux en citer $1"],
+[/^Prove it, (.+)$/,"Prouve-le, $1"],
+[/^(\d+) seconds to decide\. If time runs out you open at 1\.$/,"$1 secondes pour décider. Si le temps s'écoule, tu ouvres à 1."],
+[/^(\d+) seconds to decide\. If time runs out you call the bid\.$/,"$1 secondes pour décider. Si le temps s'écoule, tu demandes la preuve."],
+[/^(\d+) of (\d+) ·$/,"$1 sur $2 ·"],
+[/^(.+), name (\d+) · (\d+) strikes and you're out$/,"$1, cites-en $2 · $3 erreurs et c'est perdu"],
+[/^(.+), name (\d+)$/,"$1, cites-en $2"],
+[/^"(.+)" isn't on the list\. Strike (\d+) of (\d+)\.$/,"« $1 » n'est pas dans la liste. Erreur $2 sur $3."],
+[/^"(.+)" isn't on the list\.$/,"« $1 » n'est pas dans la liste."],
+[/^(.+) is already in\.$/,"$1 est déjà cité."],
+[/^(.+) counts \("(.+)" read as (.+)\)\.$/,"$1 compte (« $2 » lu comme $3)."],
+[/^(.+) counts\.$/,"$1 compte."],
+[/^Point for (.+)$/,"Point pour $1"],
+[/^(.+) named all (\d+)\.$/,"$1 a tout cité ($2)."],
+[/^(.+) got (\d+) strikes after (\d+) of (\d+)\.$/,"$1 a fait $2 erreurs après $3 sur $4."],
+[/^(.+) only got (\d+) of (\d+)\.$/,"$1 n'en a cité que $2 sur $3."],
+[/^Next question \((\d+) of 3 played\)$/,"Question suivante ($1 sur 3 jouées)"],
+[/^Who's playing (.+)\?$/,(m,a)=>`Qui joue à ${tr(a)} ?`],
+[/^(\d+) rounds · (.+)\.$/,(m,a,b)=>`${a} manches · ${tr(b)}.`],
+[/^Infinite: play until you end it · (.+)\.$/,(m,a)=>`Infini : jouez jusqu'à ce que vous arrêtiez · ${tr(a)}.`],
+[/^(\d+) min a round$/,"$1 min par manche"],[/^no timer$/,"sans chrono"],
+[/^Secret player · round (\d+) of (\d+)$/,"Joueur secret · manche $1 sur $2"],
+[/^Secret player · round (\d+)$/,"Joueur secret · manche $1"],
+[/^This game (\d+)–(\d+)$/,"Cette partie $1–$2"],
+[/^(.+), pick this round's theme$/,"$1, choisis le thème de cette manche"],
+[/^Theme: (.+?)\. (.+) has to guess this one\.$/,(m,a,b)=>`Thème : ${tr(a)}. ${b} doit deviner celui-ci.`],
+[/^Theme: (.+?)\. (.+) had (.+)\. (.+) had (.+)\.$/,(m,a,b,c,d,e)=>`Thème : ${tr(a)}. ${b} avait ${c}. ${d} avait ${e}.`],
+[/^(.+) got it$/,"$1 a trouvé"],
+[/^Goal for (.+)$/,"But pour $1"],
+[/^(.+) had$/,"$1 avait"],
+[/^(.+) wins this game$/,"$1 gagne ce jeu"],
+[/^(.+) wins the competition$/,"$1 gagne la compétition"],
+[/^(.+) wins$/,"$1 gagne"],
+[/^Secret player finished (\d+)–(\d+) after (\d+) rounds?\.$/,"Joueur secret terminé $1–$2 après $3 manche(s)."],
+[/^Secret player finished (\d+)–(\d+)\.$/,"Joueur secret terminé $1–$2."],
+[/^Start competition \((\d+) games\)$/,"Lancer la compétition ($1 jeux)"],
+[/^(\d+)\. (.+)$/,(m,a,b)=>`${a}. ${tr(b)}`],
+[/^Competition · game (\d+) of (\d+): (.+)$/,(m,a,b,c)=>`Compétition · jeu ${a} sur ${b} : ${tr(c)}`],
+[/^Final points (\d+)–(\d+)\.$/,"Points finaux $1–$2."],
+[/^Next game: (.+)$/,(m,a)=>`Jeu suivant : ${tr(a)}`],
+[/^🔒 (.+)$/,(m,a)=>`🔒 ${tr(a)}`]
+];
+function tr(t){
+  if(LANG!=="fr"||!t)return t;
+  const m=t.match(/^(\s*)([\s\S]*?)(\s*)$/),core=m[2];if(!core)return t;
+  let out=FR_EXACT[core];
+  if(out===undefined)for(const [rx,to] of FR_RX){if(rx.test(core)){out=core.replace(rx,to);break}}
+  if(out===undefined&&/[.!?] /.test(core)){const parts=core.split(/(?<=[.!?:]) /),tp=parts.map(p=>tr(p));if(tp.some((x,i)=>x!==parts[i]))out=tp.join(" ")}
+  return out===undefined?t:m[1]+out+m[3];
+}
+let trBusy=false;
+function trTree(root){
+  if(trBusy)return;trBusy=true;
+  const walk=n=>{
+    if(n.nodeType===3){if(n.__en===undefined||n.nodeValue!==n.__fr){n.__en=n.nodeValue}const v=LANG==="fr"?tr(n.__en):n.__en;if(n.nodeValue!==v)n.nodeValue=v;n.__fr=v;return}
+    if(n.nodeType!==1||/^(SCRIPT|STYLE|TEXTAREA)$/.test(n.nodeName))return;
+    for(const a of ["placeholder","aria-label","title"]){if(!n.hasAttribute(a))continue;const k="data-en-"+a;if(!n.hasAttribute(k)||n.getAttribute(a)!==n.getAttribute(k+"-fr"))n.setAttribute(k,n.getAttribute(a));const v=LANG==="fr"?tr(n.getAttribute(k)):n.getAttribute(k);n.setAttribute(a,v);n.setAttribute(k+"-fr",v)}
+    n.childNodes.forEach(walk);
+  };
+  walk(root);trBusy=false;
+}
+function setLang(l){
+  const fr=l==="fr",swap=(a,from,to)=>a&&a.map(x=>{const k=from.indexOf(x);return k>=0?to[k]:x.replace(fr?/^Player (\d+)$/:/^Joueur (\d+)$/,fr?"Joueur $1":"Player $1")});
+  S.names=swap(S.names,fr?["Home","Away"]:["Domicile","Extérieur"],fr?["Domicile","Extérieur"]:["Home","Away"]);S.grp=swap(S.grp,[],[]);if(S.pmN)S.pmN=swap(S.pmN,[],[]);
+  LANG=l;try{localStorage.setItem("footwiz-lang",l)}catch(e){}
+  document.documentElement.lang=l;document.querySelectorAll(".langsw button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===l));
+  trTree(document.body);
+}
+new MutationObserver(ms=>{if(trBusy)return;for(const m of ms){m.addedNodes.forEach(n=>trTree(n));if(m.type==="characterData")trTree(m.target)}}).observe(document.body,{childList:true,subtree:true,characterData:true});
+
+const name=p=>esc(S.names[p]||("Player "+(p+1)));
+function paintScore(pop){for(const p of [0,1]){const b=$("#s"+(p+1));b.textContent=S.score[p];if(pop===p){b.classList.remove("pop");void b.offsetWidth;b.classList.add("pop")}}}
+function goal(p,n=1){S.score[p]+=n;paintScore(p)}
+function stop(){clearInterval(tick);tick=null}
+function timer(sec,onEnd){stop();const t0=Date.now();tick=setInterval(()=>{const left=sec-(Date.now()-t0)/1000;const bar=$("#bar");if(bar)bar.style.width=Math.max(0,left/sec*100)+"%";const lbl=$("#secs");if(lbl)lbl.textContent=Math.ceil(Math.max(0,left))+"s";if(left<=0){stop();onEnd()}},100)}
+const GAMES={
+solo:[["grid","Grid","Name a footballer for every cell of a 2x2 or 3x3 theme grid."],["quick","Quickfire","10 multiple-choice questions, 12 seconds each."],["career","Career path","Guess the player from their clubs. Fewer clubs, more points."],["name7","Name 7","Type up to 7 answers in 60 seconds. Niche answers score more, traps cost."],["year","Guess the year or score","Famous matches. How close can you get?"],["list","List challenge","Name a whole list before the clock runs out."]],
+duo:[["grid","Grid","Fill a 2x2 or 3x3 grid of themes. Take turns claiming cells, or play tic-tac-toe."],["bnf","Back and forth","Take turns naming answers from a list. Run out of time and you concede."],["name7","Name 7","One guesses out loud, the other hosts and taps the board. Niche answers score more, traps cost."],["year","Guess the year or score","Famous matches in themed pairs, one question each. Closest guess scores most."],["secret","Secret player","Pick 1 of 5 themes, each get a secret footballer from it, and ask yes or no questions against the clock. Choose the rounds or play infinite."]],
+grp:[["bid","Bidding war","2 to 5 players. Outbid each other on how many you can name, then prove it against the clock. Three wrong answers and you're out."],["pm","Perfect match","2 to 5 players. Each picks a theme, then everyone names the footballer who ticks the most boxes."],["imp","Imposter","3 to 8 players. Everyone gets the same footballer except one, who gets a different one and doesn't know it."]]};
+const GRP={solo:["Solo","1 player","var(--lime)"],duo:["2 players","pass the phone","var(--p1)"],grp:["Party games","2 to 8 players","var(--p2)"]};
+const START={grid:gridSetup,pm:pmSetup,quick:quickStart,bnf:bnfMenu,career:careerStart,name7:n7Start,bid:bidMenu,year:yearStart,secret:secretSetup,imp:impSetup,list:listMenu};
+function setMode(m,g){stop();S.mode=m;S.solo=g==="solo";const b=document.body;b.classList.remove("home");b.classList.toggle("solo",S.solo);b.classList.toggle("grp",g==="grp");$("#gtitle").textContent=(GAMES[g].find(x=>x[0]===m)||[0,""])[1]+(S.solo?" · solo":"");if(S.solo){if(!S.duo)S.duo=S.score;S.score=[0,0]}else if(S.duo){S.score=S.duo;S.duo=null}paintScore();if(g==="duo"&&!S.comp)return whoPlays(GFIND(m)[1],()=>START[m]());START[m]()}
+/* Register both players before a 2-player game */
+function whoPlays(title,go){
+  stop();
+  stage.innerHTML=`<div class="q">Who's playing ${esc(title)}?</div><form id="wp" class="who"><label class="t1l"><span>Player 1</span><input id="w1" maxlength="16" value="${esc(S.names[0])}" autocomplete="off"></label><label class="t2l"><span>Player 2</span><input id="w2" maxlength="16" value="${esc(S.names[1])}" autocomplete="off"></label><div class="row"><button class="btn lime">Kick off</button></div><p class="msg bad" id="wm"></p></form>`;
+  $("#w1").focus();$("#w1").select();
+  $("#wp").onsubmit=e=>{e.preventDefault();const a=$("#w1").value.trim(),b=$("#w2").value.trim();
+    if(!a||!b){$("#wm").textContent="Enter both names.";return}
+    if(norm(a)===norm(b)){$("#wm").textContent="Use two different names.";return}
+    S.names=[a,b];$("#n1").value=a;$("#n2").value=b;go()};
+}
+/* Home: a football whose panels are the sections */
+const SECTIONS={4:["daily","Daily","Coming soon"],0:["multi","Play together",""],1:["online","Play online","Coming soon"],2:["account","Account","Coming soon"],3:["feedback","Feedback","Tell us"]};
+const LIVE=["daily","multi","online","feedback"];
+/* Test launch: only games with enough distinct content are open */
+const LOCK=new Set(["grid","bnf","name7","year"]);
+const OPEN=g=>GAMES[g].filter(x=>!LOCK.has(x[0]));
+const GFIND=m=>[...GAMES.duo,...GAMES.grp].find(x=>x[0]===m);
+const COMPG=()=>[...OPEN("duo"),GFIND("bid")];
+function ballSVG(){
+  const c=250,R=230,P=(r,a)=>[c+r*Math.cos(a*Math.PI/180),c+r*Math.sin(a*Math.PI/180)],f=pts=>pts.map(q=>q.map(n=>n.toFixed(1)).join(",")).join(" ");
+  const A=k=>-90+72*k,v=[0,1,2,3,4].map(k=>P(.27*R,A(k)));
+  const outer=[0,1,2,3,4].map(k=>{const [ox,oy]=P(.88*R,A(k));return [0,1,2,3,4].map(j=>{const a=(A(k)+180+72*j)*Math.PI/180;return [ox+.27*R*Math.cos(a),oy+.27*R*Math.sin(a)]})});
+  const ang=q=>Math.atan2(q[1]-c,q[0]-c)*180/Math.PI;
+  const near=(k,target)=>{const o=outer[k];const d=x=>Math.abs(((ang(x)-target+540)%360)-180);return d(o[1])<d(o[4])?o[1]:o[4]};
+  let hex="",labels="",pents=outer.map(o=>`<polygon points="${f(o)}" class="pent"/>`).join("");
+  for(let k=0;k<5;k++){const n=(k+1)%5,mid=A(k)+36;
+    const pts=[v[k],v[n],outer[n][0],near(n,mid),near(k,mid),outer[k][0]];
+    const cx=pts.reduce((s,q)=>s+q[0],0)/6,cy=pts.reduce((s,q)=>s+q[1],0)/6,sec=SECTIONS[k];
+    const live=sec&&LIVE.includes(sec[0]);if(sec&&sec[0]==="solo")sec[2]="Try every game";if(sec&&sec[0]==="multi")sec[2]=`${OPEN("duo").length+OPEN("grp").length} games, 1 phone`;
+    hex+=`<g class="hex${live?" live":""}${sec&&!live?" soon":""}"${live?` role="button" tabindex="0" data-sec="${sec[0]}" aria-label="${sec[1]}"`:""}><polygon points="${f(pts)}"/></g>`;
+    if(sec)labels+=`<g class="lab${live?"":" soon"}${sec[0]==="online"||sec[0]==="daily"?" next":""}" data-for="${sec[0]}"><text x="${cx.toFixed(1)}" y="${(cy-2).toFixed(1)}" class="hl${sec[1].length>9?" sm":""}">${sec[1]}</text><text x="${cx.toFixed(1)}" y="${(cy+20).toFixed(1)}" class="hs">${sec[2]}</text></g>`}
+  return `<svg viewBox="0 0 500 520" role="img" aria-label="Football menu"><defs><clipPath id="bc"><circle cx="${c}" cy="${c}" r="${R}"/></clipPath><radialGradient id="sh" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#06140c" stop-opacity=".45"/></radialGradient></defs><ellipse cx="${c}" cy="${c+R+14}" rx="${R*.75}" ry="12" fill="#000" opacity=".35"/><g class="spin"><g clip-path="url(#bc)"><circle cx="${c}" cy="${c}" r="${R}" fill="#f6f7f3"/>${pents}${hex}<polygon points="${f(v)}" class="pent"/><circle cx="${c}" cy="${c}" r="${R}" fill="url(#sh)" pointer-events="none"/>${labels}</g><circle cx="${c}" cy="${c}" r="${R}" fill="none" stroke="#06140c" stroke-width="3"/></g></svg>`;
+}
+function home(){stop();G=null;S.comp=null;S.mode="home";const b=document.body;b.classList.add("home");b.classList.remove("solo","grp");
+  stage.innerHTML=`<div class="ballwrap">${ballSVG()}</div><p class="tapline">Tap a panel to play</p>${(()=>{const c=bankCounts();return `<p class="bankline">Question bank: ${c.quiz} quiz questions · ${c.lists} lists with ${c.answers} answers · ${c.careers} career paths · ${c.matches} matches · ${c.players} players · player database of ${c.pdb}</p>`})()}`;
+  stage.querySelectorAll(".hex.live").forEach(g=>{g.onclick=()=>showSection(g.dataset.sec);g.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();showSection(g.dataset.sec)}}});
+  window.scrollTo?.(0,0);
+}
+function showSection(sec){if(sec==="feedback")return feedbackPage();if(SOON[sec])return soonPage(sec);stop();G=null;S.mode="home";const b=document.body;b.classList.add("home");b.classList.remove("solo","grp");
+  const groups=sec==="solo"?["solo","duo","grp"]:["duo","grp"];
+  stage.innerHTML=`<div class="row" style="margin-bottom:14px"><button class="btn ghost" id="back">← Home</button><b class="disp" style="font-size:32px">${sec==="solo"?"Solo (test)":"Play together"}</b></div>${sec==="solo"?`<p class="tapline" style="text-align:left;margin:-4px 0 16px">Testing portal: try any game on your own. In 2-player and party games, play every side yourself.</p>`:""}`+groups.map(g=>`<section class="hgrp"><h2>${GRP[g][0]}<span>${GRP[g][1]}</span></h2><div class="games">${OPEN(g).map(x=>`<button data-g="${g}" data-m="${x[0]}" style="--c:${GRP[g][2]}"><b>${x[1]}</b>${x[2]}</button>`).join("")}</div></section>`).join("")+(()=>{const lk=groups.flatMap(g=>GAMES[g].filter(x=>LOCK.has(x[0])));return lk.length?`<section class="hgrp"><h2>Locked<span>coming after the test launch</span></h2><div class="games">${lk.map(x=>`<button class="locked" disabled aria-disabled="true" style="--c:var(--line)"><b>🔒 ${x[1]}</b>${x[2]}</button>`).join("")}</div></section>`:""})();
+  $("#back").onclick=home;
+  if(sec==="multi"){const s=document.createElement("button");s.className="compcta";s.innerHTML=`<b>Create a competition</b>Pick several 2-player games and play them back to back for one winner.`;s.onclick=compSetup;stage.querySelector(".hgrp").before(s)}
+  stage.querySelectorAll(".games button:not(.locked)").forEach(x=>x.onclick=()=>setMode(x.dataset.m,x.dataset.g));
+  window.scrollTo?.(0,0);
+}
+/* Feedback: posts to a Google Form, whose responses land in a Google Sheet. Fill in the form's formResponse address and its entry ids. */
+const FEEDBACK={url:"https://docs.google.com/forms/d/e/1FAIpQLSeXvtTGnDoJY8V5_6kABd0jYgg7u81zV132V5GUQmPS_Mowcg/formResponse",text:"entry.1692258405"};
+function feedbackPage(){stop();G=null;S.mode="feedback";const b=document.body;b.classList.add("home");b.classList.remove("solo","grp");
+  stage.innerHTML=`<div class="row" style="margin-bottom:14px"><button class="btn ghost" id="back">← Home</button><b class="disp" style="font-size:32px">Give feedback</b></div><form class="fbform" id="fbf"><label><span>What worked, what didn't, what you'd add. Every message is read.</span><textarea id="fbt" maxlength="3000" aria-label="Your feedback"></textarea></label><div class="row"><button class="btn lime" id="fbs">Send</button></div><p class="msg bad" id="fbm"></p></form>`;
+  $("#back").onclick=home;$("#fbt").focus();
+  $("#fbf").onsubmit=async e=>{e.preventDefault();const t=$("#fbt").value.trim(),m=$("#fbm");
+    if(!t){m.textContent="Write a few words first.";return}
+    if(!FEEDBACK.url||!FEEDBACK.text){m.textContent="Feedback isn't connected yet. Please try again later.";return}
+    const btn=$("#fbs");btn.disabled=true;btn.textContent="Sending…";
+    const body=new URLSearchParams();body.append(FEEDBACK.text,`[${LANG}] ${t}`);
+    try{await fetch(FEEDBACK.url,{method:"POST",mode:"no-cors",body});
+      stage.innerHTML=`<div class="result"><h2>Thanks! Your feedback was sent.</h2><button class="btn lime" id="hm">Back to the home screen</button></div>`;$("#hm").onclick=home}
+    catch(err){btn.disabled=false;btn.textContent="Send";m.textContent="Could not send. Check your connection and try again."}};
+}
+const SOON={online:["Play online","Play your friends from different phones. This door is ready; online games come in the next step."],daily:["Daily","A daily challenge for everyone. The game is still to be chosen, so this door opens in a later step."]};
+function soonPage(k){stop();G=null;S.mode=k;const b=document.body;b.classList.add("home");b.classList.remove("solo","grp");
+  stage.innerHTML=`<div class="row" style="margin-bottom:14px"><button class="btn ghost" id="back">← Home</button><b class="disp" style="font-size:32px">${SOON[k][0]}</b></div><div class="result"><h2>Coming soon</h2><p>${SOON[k][1]}</p></div>`;
+  $("#back").onclick=home}
+const fin=(label,pts)=>S.solo?`${label}: you scored ${pts[0]}.`:`${label} finished ${pts[0]}–${pts[1]}.`;
+function endCard(title,sub,again){if(S.comp)return compGameEnd(title,sub);stop();stage.innerHTML=`<div class="result"><h2>${title}</h2><p>${sub}</p><div class="row" style="justify-content:center"><button class="btn lime" id="again">Play again</button></div></div>`;$("#again").onclick=again}
+function winnerLine(pts){if(S.solo)return `Full time: ${pts[0]} ${pts[0]===1?"point":"points"}`;return pts[0]===pts[1]?"It's a draw":`${name(pts[0]>pts[1]?0:1)} wins`}
+
+/* Quickfire buzzer */
+function quickStart(){G={qs:fresh("quiz",QUIZ,10),i:0,pts:[0,0]};quickQ()}
+function quickQ(){
+  if(G.i>=G.qs.length)return endCard(winnerLine(G.pts),fin("Quickfire",G.pts),quickStart);
+  const [cat,q,right,...wrong]=G.qs[G.i];G.opts=shuffle([right,...wrong]);G.right=right;G.locked=[false,false];G.done=false;
+  const keys=[["1","2","3","4"],["7","8","9","0"]];
+  const pad=p=>`<div class="pad p${p+1}" id="pad${p}"><h3>${name(p)}<small>keys ${keys[p].join(" ")}</small></h3>${G.opts.map((o,k)=>`<button class="opt" data-p="${p}" data-k="${k}"><kbd>${keys[p][k]}</kbd>${esc(o)}</button>`).join("")}</div>`;
+  stage.innerHTML=`<div class="meta"><span class="tag">${esc(cat)}</span><span>Question ${G.i+1} of ${G.qs.length} · <span id="secs">12s</span></span></div><div class="q">${esc(q)}</div><div class="timer"><span id="bar"></span></div><div class="msg" id="qmsg">${S.solo?"One answer per question.":"First right answer scores. A wrong answer locks you out of this question."}</div><div class="pads">${pad(0)}${S.solo?"":pad(1)}</div>`;
+  stage.querySelectorAll(".opt").forEach(b=>b.onclick=()=>quickAns(+b.dataset.p,+b.dataset.k));
+  timer(12,()=>quickReveal(null));
+}
+function quickAns(p,k){
+  if(G.done||G.locked[p])return;
+  const btn=stage.querySelector(`.opt[data-p="${p}"][data-k="${k}"]`);
+  if(G.opts[k]===G.right){btn.classList.add("right");G.pts[p]++;goal(p);quickReveal(p)}
+  else{btn.classList.add("wrong");G.locked[p]=true;$("#pad"+p).classList.add("locked");if(G.locked[0]&&(S.solo||G.locked[1]))quickReveal(null)}
+}
+function quickReveal(p){
+  if(G.done)return;G.done=true;stop();
+  stage.querySelectorAll(".opt").forEach(b=>{if(G.opts[b.dataset.k]===G.right)b.classList.add("right")});
+  const m=$("#qmsg");m.className="msg "+(p===null?"bad":"ok");m.innerHTML=p===null?`${S.solo?"Not this time":"Nobody got it"}. The answer was ${esc(G.right)}.`:S.solo?"Correct!":`Goal for ${name(p)}!`;
+  setTimeout(()=>{if(S.mode==="quick"&&G&&G.done){G.i++;quickQ()}},1600);
+}
+document.addEventListener("keydown",e=>{
+  if(S.mode!=="quick"||!G||!G.opts||e.target.tagName==="INPUT")return;
+  const a="1234".indexOf(e.key),b="7890".indexOf(e.key);
+  if(a>=0)quickAns(0,a);else if(b>=0&&!S.solo)quickAns(1,b);
+});
+
+/* Back and forth */
+function bnfMenu(){
+  G=null;
+  stage.innerHTML=`<div class="q">Take turns naming one answer each. 15 seconds a turn. Run out of time and the other player scores.</div><div class="pick">${LISTS.map((l,i)=>`<button data-i="${i}"><b>${esc(l.t)}</b>${l.items.length} answers</button>`).join("")}</div>`;
+  stage.querySelectorAll(".pick button").forEach(b=>b.onclick=()=>bnfStart(+b.dataset.i));
+}
+function bnfStart(i){G={list:LISTS[i],got:[],turn:Math.random()<.5?0:1};bnfTurn()}
+function bnfTurn(msg="",cls=""){
+  const l=G.list,p=G.turn;
+  stage.innerHTML=`<div class="meta"><span class="tag">Back and forth</span><span>${G.got.length} of ${l.items.length} named · <span id="secs">15s</span></span></div><div class="q">${esc(l.t)}</div><div class="timer"><span id="bar"></span></div><div class="turn p${p+1}">${name(p)}, your turn</div><form class="entry" id="f"><input id="ans" autocomplete="off" placeholder="Type an answer" aria-label="Your answer"><button class="btn lime">Enter</button></form><div class="msg ${cls}" id="bmsg">${msg}</div><div class="chips">${G.got.map(g=>`<span class="chip p${g.p+1}">${esc(l.items[g.i][0])}</span>`).join("")}</div>`;
+  const inp=$("#ans");inp.focus();
+  $("#f").onsubmit=e=>{e.preventDefault();bnfGuess(inp.value)};
+  timer(15,()=>bnfOver(1-G.turn,`${name(G.turn)} ran out of time.`));
+}
+function bnfGuess(v){
+  const i=findItem(G.list,v);if(i===-2)return;
+  const m=$("#bmsg");
+  if(i<0){m.className="msg bad";m.textContent=`"${v}" isn't on the list. Keep trying.`;$("#ans").select();return}
+  if(G.got.some(g=>g.i===i)){m.className="msg bad";m.textContent=`${G.list.items[i][0]} was already said. Keep trying.`;$("#ans").select();return}
+  G.got.push({i,p:G.turn});
+  if(G.got.length===G.list.items.length)return bnfOver(null,"Every answer named. Nobody cracked.");
+  G.turn=1-G.turn;bnfTurn(`${esc(G.list.items[i][0])} counts${fixNote(v,G.list.items[i][0])}.`,"ok");
+}
+function bnfOver(w,why){
+  stop();if(w!==null)goal(w);
+  const miss=G.list.items.filter((_,i)=>!G.got.some(g=>g.i===i));
+  stage.innerHTML=`<div class="result"><h2>${w===null?"All named, it's a draw":`Goal for ${name(w)}`}</h2><p>${why}</p></div><div class="chips">${G.got.map(g=>`<span class="chip p${g.p+1}">${esc(G.list.items[g.i][0])}</span>`).join("")}${miss.map(a=>`<span class="chip miss">${esc(a[0])}</span>`).join("")}</div><p class="note">Dashed answers were never named.</p><div class="row">${S.comp?`<button class="btn lime" id="other">${compRound()?"Finish this game":`Next list (${S.comp.r} of 3 played)`}</button>`:`<button class="btn lime" id="re">Same list again</button><button class="btn ghost" id="other">Pick another list</button>`}</div>`;
+  if(!S.comp)$("#re").onclick=()=>bnfStart(LISTS.indexOf(G.list));$("#other").onclick=S.comp&&S.comp.r>=3?()=>compGameEnd("Back and forth done",""):bnfMenu;
+}
+
+/* Career path */
+function careerStart(){G={set:fresh("careers",CAREERS,4),i:0,pts:[0,0],first:Math.random()<.5?0:1};careerNew()}
+function careerNew(){
+  if(G.i>=G.set.length)return endCard(winnerLine(G.pts),fin("Career path",G.pts),careerStart);
+  G.c=G.set[G.i];G.shown=1;G.turn=S.solo?0:(G.first+G.i)%2;G.finals=0;careerTurn()
+}
+const worth=()=>G.shown<=2?3:G.shown<=4?2:1;
+function careerTurn(msg="",cls=""){
+  const c=G.c,p=G.turn,all=G.shown>=c.clubs.length;
+  stage.innerHTML=`<div class="meta"><span class="tag">Career path · player ${G.i+1} of ${G.set.length}</span><span>Right now worth ${worth()} ${worth()>1?"goals":"goal"}</span></div><div class="q">Whose career is this? Main clubs, in order.</div><div class="path">${c.clubs.map((cl,k)=>(k?'<span class="arrow">→</span>':"")+(k<G.shown?`<span class="club">${esc(cl)}</span>`:`<span class="club hid">?</span>`)).join("")}</div><div class="turn p${p+1}" style="margin-top:12px">${name(p)}, your guess</div><form class="entry" id="f"><input id="ans" autocomplete="off" placeholder="Player name" aria-label="Player name"><button class="btn lime">Guess</button><button type="button" class="btn ghost" id="pass">${all?"Pass":"Pass, show next club"}</button></form><div class="msg ${cls}" id="cmsg">${msg}${all?(S.solo?" All clubs are showing: one last guess.":" All clubs are showing: one last guess each."):""}</div>`;
+  $("#ans").focus();
+  $("#f").onsubmit=e=>{e.preventDefault();careerGuess($("#ans").value)};
+  $("#pass").onclick=()=>careerMiss(`${name(p)} passed.`);
+}
+function careerGuess(v){
+  const k=matchIdx([G.c.al],v);if(k===-2)return;
+  if(k===0){const w=worth();G.pts[G.turn]+=w;goal(G.turn,w);return careerDone(`${name(G.turn)} got it with ${G.shown} ${G.shown>1?"clubs":"club"} showing: +${w}.`)}
+  careerMiss(`"${esc(v)}" is wrong.`);
+}
+function careerMiss(msg){
+  if(G.shown>=G.c.clubs.length){G.finals++;if(G.finals>=(S.solo?1:2))return careerDone(S.solo?"Not this time.":"Nobody got it.")}
+  else G.shown++;
+  if(!S.solo)G.turn=1-G.turn;careerTurn(msg,"bad");
+}
+function careerDone(msg){
+  stage.innerHTML=`<div class="result"><h2>${esc(G.c.n)}</h2><p>${msg}</p></div><div class="path" style="justify-content:center">${G.c.clubs.map((cl,k)=>(k?'<span class="arrow">→</span>':"")+`<span class="club">${esc(cl)}</span>`).join("")}</div><div class="row" style="justify-content:center;margin-top:16px"><button class="btn lime" id="nx">${G.i+1<G.set.length?"Next player":"See result"}</button></div>`;
+  $("#nx").onclick=()=>{G.i++;careerNew()};
+}
+
+const isTrap=(l,v)=>{const n=norm(v);return l.traps.findIndex(t=>norm(t)===n||norm(t.split(" ").pop())===n&&n.length>3)};
+const inCat=(c,min=1)=>LISTS.filter(l=>l.items.length>=min&&(c==="all"||l.cats.includes(c)));
+/* Reusable category picker: any game can open with it */
+function catPicker(intro,min,onPick){
+  stage.innerHTML=`<div class="q">${intro}</div>${(()=>{const n=inCat("all",min).length;return n?`<div class="pick"><button data-c="all"><b>🎲 Random</b>A random list every question, from any category · ${n} lists</button></div>`:""})()}<p>Or choose a category:</p><div class="pick">${CATS.filter(c=>c[0]!=="all").map(c=>{const n=inCat(c[0],min).length;return n?`<button data-c="${c[0]}"><b>${c[1]}</b>${c[2]} · ${n} ${n===1?"list":"lists"}</button>`:""}).join("")}</div>`;
+  stage.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>onPick(b.dataset.c));
+}
+const pick=(a,n)=>shuffle(a).slice(0,n);
+const ptag=(list,i,pts)=>pts&&list.r?` <em class="pt r${list.r[i]}">+${list.r[i]}</em>`:"";
+const chips=(list,got,showMiss,pts)=>`<div class="chips">${got.map(g=>`<span class="chip p${(g.p??0)+1}">${esc(list.items[g.i][0])}${ptag(list,g.i,pts)}</span>`).join("")}${showMiss?list.items.map((a,i)=>got.some(g=>g.i===i)?"":`<span class="chip miss">${esc(a[0])}${ptag(list,i,pts)}</span>`).join(""):""}</div>`;
+/* Typo-tolerant matching: exact first, then allow 1 typo for 5-7 letters, 2 for 8+. Short names must be exact. */
+const lev=(a,b)=>{const m=a.length,n=b.length;let d=Array.from({length:n+1},(_,j)=>j);for(let i=1;i<=m;i++){let prev=d[0];d[0]=i;for(let j=1;j<=n;j++){const t=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,prev+(a[i-1]===b[j-1]?0:1));prev=t}}return d[n]};
+let lastFix=false;
+function matchIdx(groups,v){
+  lastFix=false;const n=norm(v);if(!n)return -2;
+  const i=groups.findIndex(al=>al.some(a=>norm(a)===n));if(i>=0)return i;
+  const tol=n.length>=8?2:n.length>=5?1:0;if(!tol)return -1;
+  let best=-1,bd=99,tie=false;
+  groups.forEach((al,k)=>{const d=Math.min(...al.map(a=>lev(n,norm(a))));if(d<bd){bd=d;best=k;tie=false}else if(d===bd&&k!==best)tie=true});
+  if(bd<=tol&&!tie){lastFix=true;return best}return -1;
+}
+const findItem=(list,v)=>matchIdx(list.items,v);
+const fixNote=(v,shown)=>lastFix?` ("${esc(v)}" read as ${esc(shown)})`:"";
+
+/* Private card handover: only one person looks */
+function hand(who,cls,content,next,btn="Hide it and pass on"){
+  stop();
+  stage.innerHTML=`<div class="result"><div class="turn ${cls}">Pass to ${who}</div><p>Everyone else, look away.</p><button class="btn lime" id="show">I'm ${who}, show me</button></div>`;
+  $("#show").onclick=()=>{stage.innerHTML=`<div class="result"><p>${who}, keep this secret</p><div class="card">${content}</div><button class="btn lime" id="hide">${btn}</button></div>`;$("#hide").onclick=next};
+}
+
+/* Timed naming run, used by Name 7 and Bidding war */
+function nameRun(o){
+  const got=[],nm=o.who||name(o.p),pc=o.p%2+1;o.wrong=0;
+  const strikes=()=>o.strikes?` · <span class="strikes">${"✗".repeat(o.wrong)}${"○".repeat(o.strikes-o.wrong)}</span>`:"";
+  const draw=(msg="",cls="")=>{
+    stage.innerHTML=`<div class="meta"><span class="tag">${esc(o.tag)}</span><span>${got.length} of ${o.target}${o.pts?` · ${score(o.list,got,o.hit)} pts`:""}${strikes()} · <span id="secs">${o.secs}s</span></span></div><div class="q">${esc(o.list.t)}</div><div class="timer"><span id="bar"></span></div><div class="turn p${pc}">${nm}, name ${o.pts?"up to ":""}${o.target}${o.strikes?` · ${o.strikes} strikes and you're out`:""}</div><form class="entry" id="f"><input id="ans" autocomplete="off" placeholder="Type an answer" aria-label="Your answer"><button class="btn lime">Enter</button></form><div class="msg ${cls}">${msg}</div>${chips(o.list,got.map(i=>({i,p:o.p})),false,o.pts)}${o.pts?`<button class="btn ghost" id="done" type="button">I'm done</button>`:""}`;
+    const dn=$("#done");if(dn)dn.onclick=()=>{stop();o.done(false,got)};
+    const inp=$("#ans");inp.focus();
+    $("#f").onsubmit=e=>{e.preventDefault();const v=inp.value;
+      if(o.pts){const t0=isTrap(o.list,v);if(t0>=0&&!o.list.items.some(al=>al.some(a=>norm(a)===norm(v)))){if(!o.hit.includes(t0)){o.hit.push(t0);return draw(`Trap! ${esc(o.list.traps[t0])} costs 2 points.`,"bad")}return draw(`You already hit that trap.`,"bad")}}
+      const i=findItem(o.list,v);if(i===-2)return;
+      if(i<0&&o.pts){const t=isTrap(o.list,v);if(t>=0&&!o.hit.includes(t)){o.hit.push(t);return draw(`Trap! ${esc(o.list.traps[t])} costs 2 points.`,"bad")}}
+      if(i<0&&o.strikes){o.wrong++;if(o.wrong>=o.strikes){stop();return o.done(false,got,"strikes")}return draw(`"${esc(v)}" isn't on the list. Strike ${o.wrong} of ${o.strikes}.`,"bad")}
+      if(i<0)return draw(`"${esc(v)}" isn't on the list.`,"bad");
+      if(got.includes(i))return draw(`${esc(o.list.items[i][0])} is already in.`,"bad");
+      got.push(i);if(got.length>=o.target){stop();return o.done(true,got)}draw(`${esc(o.list.items[i][0])} counts${o.pts?`: +${o.list.r[i]}`:""}${fixNote(v,o.list.items[i][0])}.`,"ok")};
+  };
+  draw();timer(o.secs,()=>o.done(false,got));
+}
+function runResult(title,sub,list,got,p,buttons){
+  stage.innerHTML=`<div class="result"><h2>${title}</h2><p>${sub}</p></div>${chips(list,got.map(i=>({i,p})),true)}<p class="note">Dashed answers were not named.</p><div class="row">${buttons.map((b,k)=>`<button class="btn ${k?"ghost":"lime"}" data-k="${k}">${b[0]}</button>`).join("")}</div>`;
+  stage.querySelectorAll(".row .btn").forEach(b=>b.onclick=buttons[+b.dataset.k][1]);
+}
+
+/* Name 7, party-quiz style: a host holds the phone and taps answers as the guesser says them out loud.
+   Each list hides answers worth 1 to 3 points by how niche they are, plus trap answers worth -2. Solo players type instead. */
+const score=(l,got,hit)=>got.reduce((s,i)=>s+l.r[i],0)-2*(hit?hit.length:0);
+function n7Start(){
+  const rounds=3,pool=fresh("lists",LISTS.filter(l=>l.r),S.solo?rounds:rounds*2);
+  G={pool,rounds,i:0,pts:[0,0],tot:[0,0],res:[],first:Math.random()<.5?0:1};n7Turn();
+}
+function n7Turn(){
+  const turns=S.solo?G.rounds:G.rounds*2;
+  if(G.i>=turns)return endCard(winnerLine(G.pts),S.solo?`Name 7: ${G.tot[0]} points from ${G.rounds} lists.`:`Name 7 finished ${G.pts[0]}–${G.pts[1]} in rounds, ${G.tot[0]}–${G.tot[1]} in points.`,n7Start);
+  const l=G.pool[G.i%G.pool.length],p=S.solo?0:(G.first+G.i)%2,host=1-p,rd=S.solo?G.i+1:Math.floor(G.i/2)+1;
+  const rules=`Up to 7 answers in 60 seconds. The more niche the answer, the more it scores: <em class="pt r1">1</em> <em class="pt r2">2</em> <em class="pt r3">3</em>. Trap answers cost <em class="pt trap">−2</em>.</p><p class="why">How points work on this list: ${esc(l.why)}.`;
+  if(S.solo){
+    stage.innerHTML=`<div class="meta"><span class="tag">Name 7 · list ${rd} of ${G.rounds}</span></div><div class="q">${esc(l.t)}</div><p>${rules}</p><button class="btn lime" id="go">Start the clock</button>`;
+    $("#go").onclick=()=>{const o={p:0,list:l,target:7,secs:60,pts:true,hit:[],tag:"Name 7",done:(ok,got)=>n7Done(l,0,got,o.hit)};nameRun(o)};
+    return;
+  }
+  stage.innerHTML=`<div class="meta"><span class="tag">Name 7 · round ${rd} of ${G.rounds}</span><span>${name(p)} guesses, ${name(host)} hosts</span></div><div class="turn p${host+1}">Hand the phone to ${name(host)}</div><p>${name(host)}, you're the host. Read the question out loud. ${name(p)} says answers out loud without looking, and you tap each right one on the board. Tap again to undo.</p><p>${rules}</p><button class="btn lime" id="go">I'm ${name(host)}, start the clock</button>`;
+  $("#go").onclick=()=>hostRun(l,p,host);
+}
+function hostRun(l,p,host){
+  const tiles=[...l.items.map((a,i)=>({n:a[0],i})),...l.traps.map((t,k)=>({n:t,t:k}))].sort((a,b)=>a.n.localeCompare(b.n));
+  const got=[],hit=[];
+  stage.innerHTML=`<div class="meta"><span class="tag">Name 7 · ${name(host)} hosting</span><span id="hs"></span></div><div class="q">${esc(l.t)}</div><div class="timer"><span id="bar"></span></div><div class="turn p${p+1}">${name(p)}, say your answers</div><p class="why">${esc(l.why)}</p><div class="board">${tiles.map((x,k)=>`<button class="tile${x.t!==undefined?" trapt":""}" data-k="${k}">${esc(x.n)}${x.t!==undefined?'<em class="pt trap">−2</em>':ptag(l,x.i,true)}</button>`).join("")}</div><div class="row"><button class="btn ghost" id="stopb">Stop the round</button></div>`;
+  const upd=()=>{$("#hs").innerHTML=`${got.length} of 7 · ${score(l,got,hit)} pts · <span id="secs"></span>`};
+  upd();
+  stage.querySelectorAll(".tile").forEach(b=>b.onclick=()=>{const x=tiles[+b.dataset.k],arr=x.t!==undefined?hit:got,v=x.t!==undefined?x.t:x.i,j=arr.indexOf(v);
+    if(j>=0){arr.splice(j,1);b.classList.remove("on")}else{arr.push(v);b.classList.add("on")}
+    upd();if(got.length>=7){stop();n7Done(l,p,got,hit)}});
+  $("#stopb").onclick=()=>{stop();n7Done(l,p,got,hit)};
+  timer(60,()=>n7Done(l,p,got,hit));
+}
+function n7Done(l,p,got,hit){
+  stop();const sc=score(l,got,hit);G.tot[p]+=sc;G.res.push({p,sc});
+  if(S.solo){G.pts[0]+=Math.max(0,sc);if(sc>0)goal(0,sc)}
+  let extra="";
+  if(!S.solo&&G.i%2===1){const [a,b]=G.res.slice(-2);
+    if(a.sc===b.sc)extra=`Round level on ${a.sc}.`;else{const w=a.sc>b.sc?a.p:b.p;G.pts[w]++;goal(w);extra=`Goal for ${name(w)}, ${Math.max(a.sc,b.sc)} to ${Math.min(a.sc,b.sc)}.`}}
+  const traps=hit.length?`<p class="msg bad">Traps hit: ${hit.map(t=>esc(l.traps[t])).join(", ")} (−${2*hit.length})</p>`:"";
+  stage.innerHTML=`<div class="result"><p>${esc(l.t)}</p><h2>${S.solo?"":name(p)+": "}${sc} ${Math.abs(sc)===1?"point":"points"}</h2>${traps}${extra?`<p class="msg ok">${extra}</p>`:""}</div>${chips(l,got.map(i=>({i,p})),true,true)}<p class="why">${esc(l.why)}</p><p class="note">Dashed answers were not named. Traps on this list: ${l.traps.map(esc).join(", ")}.</p><div class="row"><button class="btn lime" id="nx">Next</button></div>`;
+  $("#nx").onclick=()=>{G.i++;n7Turn()};
+}
+
+/* Bidding war */
+/* Bidding war: 2 to 5 players (2 in a competition). 10 seconds to bid; a wrong answer while proving it is a strike, 3 strikes and you're out */
+const BIDSECS=10,BIDSTRIKES=3;
+function bidMenu(){
+  G=null;stop();
+  if(S.comp){G={pl:S.names.slice(),pts:[0,0]};return bidPick()}
+  const n=Math.min(5,Math.max(2,S.grp.length));if(S.grp.length!==n){while(S.grp.length<n)S.grp.push("Player "+(S.grp.length+1));S.grp.length=n}
+  stage.innerHTML=`<div class="q">Bid how many answers you can name from a list. Outbid each other until someone says "prove it". The top bidder then has to deliver against the clock, and three wrong answers knock them out.</div><p>How many players?</p><div class="row">${[2,3,4,5].map(k=>`<button class="btn ${k===n?"lime":"ghost"}" data-k="${k}">${k}</button>`).join("")}</div><div class="names">${S.grp.map((g,i)=>`<input id="g${i}" value="${esc(g)}" maxlength="16" aria-label="Player ${i+1} name">`).join("")}</div><div class="row"><button class="btn lime" id="go">Choose the lists</button></div><p class="msg bad" id="bm"></p>`;
+  stage.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{impRead();const k=+b.dataset.k;while(S.grp.length<k)S.grp.push("Player "+(S.grp.length+1));S.grp.length=k;bidMenu()});
+  $("#go").onclick=()=>{impRead();if(new Set(S.grp.map(norm)).size<S.grp.length){$("#bm").textContent="Use different names.";return}G={pl:S.grp.slice(),pts:S.grp.map(()=>0)};bidPick()};
+}
+function bidPick(){catPicker(`Bidding war · ${G.pl.map(esc).join(", ")}`,6,bidCat)}
+const bn=p=>esc(G.pl[p]);
+function bidCat(c){Object.assign(G,{cat:c,deck:unseenFirst("lists",inCat(c,6)).reverse(),n:0,first:Math.floor(Math.random()*G.pl.length)});bidNext()}
+function bidNext(){
+  if(!G.deck.length)G.deck=unseenFirst("lists",inCat(G.cat,6)).reverse();
+  Object.assign(G,{list:(()=>{const l=G.deck.pop();markSeen("lists",[l]);return l})(),bid:0,bidder:null,caller:null,turn:(G.first+G.n)%G.pl.length});G.n++;bidTurn();
+}
+function bidTable(){if(S.comp)return "";return `<div class="scroll"><table class="tbl"><thead><tr><th>Player</th><th class="num">Points</th></tr></thead><tbody>${G.pl.map((g,i)=>[g,G.pts[i]]).sort((a,b)=>b[1]-a[1]).map(r=>`<tr><td>${esc(r[0])}</td><td class="num">${r[1]}</td></tr>`).join("")}</tbody></table></div>`}
+function bidTurn(){
+  const l=G.list,p=G.turn,max=l.items.length,opts=[1,2,3].map(k=>G.bid+k).filter(v=>v<=max),cn=CATS.find(c=>c[0]===G.cat)[1];
+  stage.innerHTML=`<div class="meta"><span class="tag">${esc(cn)} · question ${G.n}</span><span>${max} answers exist · <span id="secs">${BIDSECS}s</span></span></div><div class="q">${esc(l.t)}</div><div class="timer"><span id="bar"></span></div><div class="bidbox"><span>Current bid</span><b class="disp">${G.bid||"–"}</b><span>${G.bidder===null?"Nobody has bid yet":`by ${bn(G.bidder)}`}</span></div><div class="turn p${p%2+1}">${bn(p)}, ${G.bid?"raise or call":"open the bidding"}</div><div class="row" style="margin-top:12px">${opts.map(v=>`<button class="btn lime" data-v="${v}">I can name ${v}</button>`).join("")}${G.bid?`<button class="btn" id="call">Prove it, ${bn(G.bidder)}</button>`:""}</div><p class="note">${BIDSECS} seconds to decide. If time runs out you ${G.bid?"call the bid":"open at 1"}.</p>${bidTable()}`;
+  const raise=v=>{stop();G.bid=v;G.bidder=p;G.turn=(p+1)%G.pl.length;if(G.bid>=max){G.caller=G.turn;return bidProve()}bidTurn()};
+  const call=()=>{stop();G.caller=p;bidProve()};
+  stage.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>raise(+b.dataset.v));
+  const c=$("#call");if(c)c.onclick=call;
+  timer(BIDSECS,()=>G.bid?call():raise(1));
+}
+function bidScore(w){if(S.comp)goal(w);else G.pts[w]++}
+function bidProve(){
+  const p=G.bidder,secs=10+5*G.bid,cl=G.caller;
+  nameRun({p,who:bn(p),list:G.list,target:G.bid,secs,strikes:BIDSTRIKES,tag:`Bidding war · ${secs}s to name ${G.bid}`,done:(ok,got,why)=>{
+    const w=ok?p:cl;bidScore(w);
+    const sub=ok?`${bn(p)} named all ${G.bid}.`:why==="strikes"?`${bn(p)} got ${BIDSTRIKES} strikes after ${got.length} of ${G.bid}.`:`${bn(p)} only got ${got.length} of ${G.bid}.`;
+    runResult(`Point for ${bn(w)}`,sub,G.list,got,p%2,S.comp?(compRound()?[["Finish this game",()=>compGameEnd("Bidding war done","")]]:[[`Next question (${S.comp.r} of 3 played)`,bidNext]]):[["Next question",bidNext],["Change category",bidPick],["Change players",bidMenu]]);
+    if(!S.comp)stage.insertAdjacentHTML("beforeend",bidTable());
+  }});
+}
+
+/* Guess the year or score: one player answers each question. Questions come in pairs with the same theme and type, one for each player. */
+const theme=m=>m.theme;
+function yearStart(){
+  const by={};unseenFirst("matches",MATCHES).reverse().forEach(m=>(by[theme(m)]=by[theme(m)]||[]).push(m));
+  const qs=[],first=Math.random()<.5?0:1;
+  for(let k=0;k<4;k++){
+    const ok=Object.keys(by).filter(t=>by[t].length>=2);if(!ok.length)break;
+    const t=ok[Math.floor(Math.random()*ok.length)],kind=k%2?"score":"year";
+    for(let j=0;j<2;j++)qs.push({m:by[t].pop(),t,kind,p:S.solo?0:(first+k+j)%2,pair:k});
+  }
+  markSeen("matches",qs.map(q=>q.m));G={qs,i:0,pts:[0,0]};yearQ();
+}
+function yearQ(){
+  if(G.i>=G.qs.length)return endCard(winnerLine(G.pts),fin("Guess the year or score",G.pts),yearStart);
+  const q=G.qs[G.i],m=q.m,p=q.p;
+  const prompt=q.kind==="year"?`${esc(m.d)}: ${esc(m.h)} ${m.hg}–${m.ag} ${esc(m.a)}. What year?`:`${esc(m.d)}, ${m.y}: ${esc(m.h)} v ${esc(m.a)}. What was the final score?`;
+  const f=q.kind==="year"?`<input id="y" inputmode="numeric" maxlength="4" placeholder="Year" aria-label="Year">`:`<input id="h" inputmode="numeric" maxlength="2" placeholder="${esc(m.h)}" aria-label="${esc(m.h)} goals"><input id="a" inputmode="numeric" maxlength="2" placeholder="${esc(m.a)}" aria-label="${esc(m.a)} goals">`;
+  stage.innerHTML=`<div class="meta"><span class="tag">${esc(q.t)} · guess the ${q.kind}</span><span>Question ${G.i+1} of ${G.qs.length}${S.solo?"":` · pair ${q.pair+1}: one each`}</span></div><div class="turn p${p+1}">${S.solo?"Your question":`${name(p)}, this one is yours`}</div><div class="q" style="margin-top:12px">${prompt}</div><form class="entry nums" id="f">${f}<button class="btn lime">Lock in</button></form><div class="msg bad" id="ym"></div><p class="note">${q.kind==="year"?"Exact year 3 points, within 2 years 2, within 5 years 1.":"Exact score 3 points, right goal difference 2, right result (win, draw or loss) 1."}</p>`;
+  stage.querySelector("form input").focus();
+  $("#f").onsubmit=e=>{e.preventDefault();let sc=0,said;
+    if(q.kind==="year"){const y=parseInt($("#y").value,10);if(!(y>1850&&y<2100)){$("#ym").textContent="Enter a four-digit year.";return}
+      const d=Math.abs(y-m.y);sc=d===0?3:d<=2?2:d<=5?1:0;said=String(y)}
+    else{const a=parseInt($("#h").value,10),b=parseInt($("#a").value,10);if(isNaN(a)||isNaN(b)){$("#ym").textContent="Enter both scores.";return}
+      sc=a===m.hg&&b===m.ag?3:a-b===m.hg-m.ag?2:Math.sign(a-b)===Math.sign(m.hg-m.ag)?1:0;said=`${a}–${b}`}
+    if(sc){G.pts[p]+=sc;goal(p,sc)}
+    const nxt=G.qs[G.i+1];
+    stage.innerHTML=`<div class="result"><p>${esc(m.d)}, ${m.y}</p><h2>${esc(m.h)} ${m.hg}–${m.ag} ${esc(m.a)}</h2>${m.n?`<p>${esc(m.n)}</p>`:""}<p>${S.solo?"You":name(p)} said ${esc(said)}.</p><p class="msg ${sc?"ok":"bad"}">${sc?`+${sc} for ${S.solo?"you":name(p)}`:"No points this time"}</p><button class="btn lime" id="nx">${!nxt?"See result":S.solo?"Next match":`Next: ${name(nxt.p)}'s question`}</button></div>`;
+    $("#nx").onclick=()=>{G.i++;yearQ()}};
+}
+
+/* Secret player: 1v1, ask each other yes or no questions out loud */
+function secretSetup(){
+  G=null;stop();if(S.comp){G={limit:5,secs:180,round:0,pts:[0,0],log:[],used:new Set()};return secretDeal()}
+  const o=S.spOpt||(S.spOpt={limit:10,secs:180});
+  const btn=(k,v,l)=>`<button class="btn ${o[k]===v?"lime":"ghost"}" data-${k}="${v}">${l}</button>`;
+  stage.innerHTML=`<div class="q">Each round, pick one of 5 themes. You each get a secret footballer from that theme. Take turns asking yes or no questions out loud. First to name the other's player wins the round.</div><p>How many rounds?</p><div class="row">${btn("limit",5,"5")}${btn("limit",10,"10")}${btn("limit",15,"15")}${btn("limit",0,"∞ Infinite")}</div><p>Time for each round?</p><div class="row">${btn("secs",60,"1 min")}${btn("secs",120,"2 min")}${btn("secs",180,"3 min")}${btn("secs",300,"5 min")}${btn("secs",0,"No timer")}</div><div class="row" style="margin-top:14px"><button class="btn lime" id="go">Start the game</button></div><p class="note">${o.limit?`${o.limit} rounds`:"Infinite: play until you end it"} · ${o.secs?`${o.secs/60} min a round`:"no timer"}.</p>`;
+  stage.querySelectorAll("[data-limit]").forEach(b=>b.onclick=()=>{o.limit=+b.dataset.limit;secretSetup()});
+  stage.querySelectorAll("[data-secs]").forEach(b=>b.onclick=()=>{o.secs=+b.dataset.secs;secretSetup()});
+  $("#go").onclick=()=>{G={limit:o.limit,secs:o.secs,round:0,pts:[0,0],log:[],used:new Set()};secretDeal()};
+}
+function freshPlayer(){const x=unseenFirst("players",POOL.filter(x=>!G.used.has(x)))[0]||POOL[0];G.used.add(x);markSeen("players",[x]);return x}
+function secretDeal(){
+  if(G.limit&&G.round>=G.limit)return secretEnd();
+  const left=t=>PDB.filter(p=>fits(p,t)&&!G.used.has(p.name)).length;
+  const opts=shuffle(THEMES.filter(t=>left(t)>=2)).slice(0,5),ch=G.round%2;
+  if(opts.length<1){G.used=new Set();return secretDeal()}
+  stage.innerHTML=`<div class="meta"><span class="tag">Secret player · round ${G.round+1}${G.limit?` of ${G.limit}`:""}</span><span>This game ${G.pts[0]}–${G.pts[1]}</span></div><div class="q">${name(ch)}, pick this round's theme</div><p>Both secret footballers come from it, and it stays on screen while you ask your questions.</p><div class="pick">${opts.map((t,i)=>`<button data-t="${i}"><b>${esc(t.label)}</b></button>`).join("")}</div>${secretLog()}`;
+  stage.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{const t=opts[+b.dataset.t];G.theme=t;
+    const names=PDB.filter(p=>fits(p,t)&&!G.used.has(p.name)).map(p=>p.name);
+    G.cur=unseenFirst("players",names).slice(0,2);G.cur.forEach(x=>G.used.add(x));markSeen("players",G.cur);
+    const card=p=>`<b>${esc(G.cur[p])}</b><small>Theme: ${esc(t.label)}. ${name(1-p)} has to guess this one.</small>`;
+    hand(name(0),"p1",card(0),()=>hand(name(1),"p2",card(1),secretPlay))});
+}
+function secretLog(){return G.log.length?`<div class="scroll"><table class="tbl"><thead><tr><th>Round</th><th>Theme</th><th>${name(0)} had</th><th>${name(1)} had</th><th>Winner</th></tr></thead><tbody>${G.log.map((r,k)=>`<tr><td>${k+1}</td><td>${esc(r[3]||"")}</td><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${r[2]===null?"Skipped":name(r[2])}</td></tr>`).join("")}</tbody></table></div>`:""}
+function secretPlay(){
+  stage.innerHTML=`<div class="meta"><span class="tag">Secret player · round ${G.round+1}${G.limit?` of ${G.limit}`:""}</span><span>This game ${G.pts[0]}–${G.pts[1]}</span></div><div class="themebar"><span>Theme</span><b>${esc(G.theme.label)}</b></div>${G.secs?`<div class="meta"><span></span><span id="secs">${G.secs}s</span></div><div class="timer"><span id="bar"></span></div>`:""}<div class="q">Cards dealt. Ask your yes or no questions out loud. Who named the other's player first?</div><div class="row"><button class="btn p1b" data-w="0">${name(0)} got it</button><button class="btn p2b" data-w="1">${name(1)} got it</button><button class="btn ghost" data-w="-1">Skip round</button><button class="btn ghost" id="end">End the game</button></div>${secretLog()}`;
+  const fin=(w,up)=>{stop();
+    if(w>=0){G.pts[w]++;goal(w)}G.log.push([G.cur[0],G.cur[1],w<0?null:w,G.theme.label]);G.round++;
+    stage.innerHTML=`<div class="result"><h2>${up?"Time's up, nobody cracked it":w<0?"Round skipped":`Goal for ${name(w)}`}</h2><p>Theme: ${esc(G.theme.label)}. ${name(0)} had ${esc(G.cur[0])}. ${name(1)} had ${esc(G.cur[1])}.</p><div class="row" style="justify-content:center"><button class="btn lime" id="nx">${G.limit&&G.round>=G.limit?"See result":"Deal next round"}</button><button class="btn ghost" id="end">End the game</button></div></div>${secretLog()}`;
+    $("#nx").onclick=secretDeal;$("#end").onclick=secretEnd;};
+  stage.querySelectorAll("[data-w]").forEach(b=>b.onclick=()=>fin(+b.dataset.w));
+  $("#end").onclick=secretEnd;
+  if(G.secs)timer(G.secs,()=>fin(-1,true));
+}
+function secretEnd(){
+  stop();if(S.comp)return compGameEnd(winnerLine(G.pts),`Secret player finished ${G.pts[0]}–${G.pts[1]}.`);
+  stage.innerHTML=`<div class="result"><h2>${winnerLine(G.pts)}</h2><p>Secret player finished ${G.pts[0]}–${G.pts[1]} after ${G.log.length} ${G.log.length===1?"round":"rounds"}.</p><button class="btn lime" id="again">Play again</button></div>${secretLog()}`;
+  $("#again").onclick=secretSetup;
+}
+
+/* Imposter: group game, 3 to 8 players */
+function impSetup(){
+  G=null;const n=S.grp.length;
+  stage.innerHTML=`<div class="q">Everyone gets the same footballer except the imposter, who gets a different one and doesn't know they're the imposter. Go round giving one clue each about your player, then vote out whoever seems to have a different one.</div><p>How many players?</p><div class="row">${[3,4,5,6,7,8].map(k=>`<button class="btn ${k===n?"lime":"ghost"}" data-k="${k}">${k}</button>`).join("")}</div><div class="names">${S.grp.map((g,i)=>`<input id="g${i}" value="${esc(g)}" maxlength="16" aria-label="Player ${i+1} name">`).join("")}</div><div class="row"><button class="btn lime" id="go">Deal the cards</button></div>`;
+  stage.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{impRead();const k=+b.dataset.k;while(S.grp.length<k)S.grp.push("Player "+(S.grp.length+1));S.grp.length=k;impSetup()});
+  $("#go").onclick=()=>{impRead();S.gpts=S.grp.map((_,i)=>S.gpts[i]||0);impDeal()};
+}
+function impRead(){S.grp=S.grp.map((g,i)=>{const e=$("#g"+i);return e&&e.value.trim()||g})}
+function gname(i){return esc(S.grp[i])}
+function impTable(){return `<div class="scroll"><table class="tbl"><thead><tr><th>Player</th><th class="num">Points</th></tr></thead><tbody>${S.grp.map((g,i)=>[g,S.gpts[i]||0,i]).sort((a,b)=>b[1]-a[1]).map(r=>`<tr><td>${esc(r[0])}</td><td class="num">${r[1]}</td></tr>`).join("")}</tbody></table></div>`}
+function impDeal(){
+  const who=fresh("players",POOL,1)[0];
+  G={who,decoy:impDecoy(who),imp:Math.floor(Math.random()*S.grp.length)};
+  const step=i=>{if(i>=S.grp.length)return impClues();
+    hand(gname(i),"",`<b>${esc(i===G.imp?G.decoy:G.who)}</b><small>One player in the group has a different footballer, and it might be you. Give clues without saying the name.</small>`,()=>step(i+1))};
+  step(0);
+}
+/* The imposter's player: someone close to the real one (shared nation, club or league) so the clues overlap */
+function impDecoy(who){
+  const key=norm(who),me=PDB.find(p=>norm(p.name)===key||p.aliases.some(a=>norm(a)===key));
+  if(me){const score=p=>(p.nation===me.nation?2:0)+p.clubs.filter(c=>me.clubs.includes(c)).length*2+p.leagues.filter(l=>me.leagues.includes(l)).length;
+    const close=PDB.filter(p=>p!==me).map(p=>[p,score(p)]).filter(x=>x[1]>=3);
+    if(close.length)return shuffle(close.sort((a,b)=>b[1]-a[1]).slice(0,8))[0][0].name}
+  return shuffle(POOL.filter(x=>norm(x)!==key))[0];
+}
+function impClues(){
+  const s=Math.floor(Math.random()*S.grp.length);
+  stage.innerHTML=`<div class="result"><h2>Clue time</h2><p>${gname(s)} starts. Go round the group, one short clue each. Do two laps if nobody is sure yet.</p><button class="btn lime" id="v">Time to vote</button></div>`;
+  $("#v").onclick=impVote;
+}
+function impVote(){
+  stage.innerHTML=`<div class="q">Who did the group vote out?</div><div class="pick">${S.grp.map((g,i)=>`<button data-i="${i}"><b>${esc(g)}</b></button>`).join("")}</div>`;
+  stage.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>impReveal(+b.dataset.i));
+}
+function impReveal(v){
+  const caught=v===G.imp;
+  if(!caught){S.gpts[G.imp]=(S.gpts[G.imp]||0)+2;return impDone(`${gname(v)} was innocent. ${gname(G.imp)} was the imposter (they had ${esc(G.decoy)}) and gets away with it: +2.`)}
+  stage.innerHTML=`<div class="result"><h2>Caught! It was ${gname(G.imp)}</h2><p>${gname(G.imp)} had ${esc(G.decoy)}. Last chance: say who everyone else had.</p><div class="row" style="justify-content:center"><button class="btn lime" id="y">They named ${esc(G.who)}</button><button class="btn ghost" id="n">They got it wrong</button></div></div>`;
+  $("#y").onclick=()=>{S.gpts[G.imp]=(S.gpts[G.imp]||0)+2;impDone(`${gname(G.imp)} was caught but stole the round by naming the player: +2.`)};
+  $("#n").onclick=()=>{S.grp.forEach((_,i)=>{if(i!==G.imp)S.gpts[i]=(S.gpts[i]||0)+1});impDone("Everyone except the imposter gets +1.")};
+}
+function impDone(msg){
+  stage.innerHTML=`<div class="result"><p>The group's player was</p><h2>${esc(G.who)}</h2><p>The imposter had ${esc(G.decoy)}</p><p>${msg}</p><div class="row" style="justify-content:center"><button class="btn lime" id="nx">Next round</button><button class="btn ghost" id="ch">Change players</button><button class="btn ghost" id="rs">Reset points</button></div></div>${impTable()}`;
+  $("#nx").onclick=impDeal;$("#ch").onclick=impSetup;$("#rs").onclick=()=>{S.gpts=S.grp.map(()=>0);impDone(msg)};
+}
+
+/* List challenge (solo) */
+function listMenu(){
+  G=null;
+  stage.innerHTML=`<div class="q">Pick a list and name as many as you can. Every answer is a point.</div><div class="pick">${LISTS.map((l,i)=>`<button data-i="${i}"><b>${esc(l.t)}</b>${l.items.length} answers · ${Math.min(150,20+6*l.items.length)}s</button>`).join("")}</div>`;
+  stage.querySelectorAll(".pick button").forEach(b=>b.onclick=()=>listRun(+b.dataset.i));
+}
+function listRun(i){
+  const l=LISTS[i],n=l.items.length;
+  nameRun({p:0,list:l,target:n,secs:Math.min(150,20+6*n),tag:"List challenge",done:(ok,got)=>{
+    S.score=[0,0];goal(0,got.length);
+    runResult(ok?"Full list!":`${got.length} of ${n}`,ok?"You named every answer.":"Here's what you missed.",l,got,0,[["Try again",()=>listRun(i)],["Pick another list",listMenu]]);
+  }});
+}
+/* Competition: several 2-player games in a row, 3 points for a game win, 1 for a draw */
+const compRound=()=>{S.comp.r++;return S.comp.r>=3};
+function compSetup(){
+  stop();G=null;S.comp=null;document.body.classList.add("home");
+  const sel=new Set(["bid","secret"]);
+  const draw=()=>{
+    stage.innerHTML=`<div class="row" style="margin-bottom:14px"><button class="btn ghost" id="back">← Play together</button><b class="disp" style="font-size:32px">New competition</b></div><form id="cf" class="who"><label class="t1l"><span>Player 1</span><input id="w1" maxlength="16" value="${esc(S.names[0])}" autocomplete="off"></label><label class="t2l"><span>Player 2</span><input id="w2" maxlength="16" value="${esc(S.names[1])}" autocomplete="off"></label></form><p>Pick the games, in the order you tap them. A game win is worth 3 points, a draw 1.</p><div class="games">${COMPG().map(x=>{const k=[...sel].indexOf(x[0]);return `<button class="cg${k>=0?" on":""}" data-m="${x[0]}" style="--c:var(--p1)"><b>${k>=0?`${k+1}. `:""}${x[1]}</b>${COMPLEN[x[0]]}</button>`}).join("")}</div><div class="row" style="margin-top:14px"><button class="btn lime" id="go" ${sel.size<2?"disabled":""}>Start competition (${sel.size} games)</button></div><p class="msg bad" id="wm"></p>`;
+    $("#back").onclick=()=>showSection("multi");
+    stage.querySelectorAll(".cg").forEach(b=>b.onclick=()=>{const m=b.dataset.m,a=$("#w1").value,c=$("#w2").value;sel.has(m)?sel.delete(m):sel.add(m);S.names=[a||S.names[0],c||S.names[1]];draw()});
+    $("#go").onclick=()=>{const a=$("#w1").value.trim(),b=$("#w2").value.trim();
+      if(!a||!b||norm(a)===norm(b)){$("#wm").textContent="Enter two different names.";return}
+      if(sel.size<2){$("#wm").textContent="Pick at least 2 games.";return}
+      S.names=[a,b];$("#n1").value=a;$("#n2").value=b;
+      S.comp={games:[...sel],i:0,table:[0,0],res:[],r:0};S.score=[0,0];paintScore();compPlay()};
+  };
+  draw();
+}
+const COMPLEN={grid:"1 board",bnf:"3 lists",name7:"3 rounds",bid:"3 questions",year:"4 pairs of matches",secret:"5 rounds"};
+function compPlay(){
+  const c=S.comp,m=c.games[c.i],t=GFIND(m)[1];
+  c.r=0;c.base=S.score.slice();S.mode=m;S.solo=false;
+  const b=document.body;b.classList.remove("home","solo","grp");
+  $("#gtitle").textContent=`Competition · game ${c.i+1} of ${c.games.length}: ${t}`;
+  START[m]();
+}
+function compTable(){
+  const c=S.comp;
+  return `<div class="scroll"><table class="tbl"><thead><tr><th>Game</th><th class="num">${name(0)}</th><th class="num">${name(1)}</th></tr></thead><tbody>${c.games.map((m,k)=>{const r=c.res[k],t=GFIND(m)[1];return `<tr><td>${t}</td><td class="num">${r?r[0]:"–"}</td><td class="num">${r?r[1]:"–"}</td></tr>`}).join("")}<tr class="tot"><td>Points (3 win, 1 draw)</td><td class="num">${c.table[0]}</td><td class="num">${c.table[1]}</td></tr></tbody></table></div>`;
+}
+function compGameEnd(title,sub){
+  stop();const c=S.comp,g=[S.score[0]-c.base[0],S.score[1]-c.base[1]];
+  c.res[c.i]=g;
+  if(g[0]===g[1]){c.table[0]++;c.table[1]++}else c.table[g[0]>g[1]?0:1]+=3;
+  const w=g[0]===g[1]?"Game drawn":`${name(g[0]>g[1]?0:1)} wins this game`;
+  c.i++;
+  const last=c.i>=c.games.length;
+  const champ=c.table[0]===c.table[1]?"The competition ends level":`${name(c.table[0]>c.table[1]?0:1)} wins the competition`;
+  stage.innerHTML=`<div class="result"><p>${title}${sub?`. ${sub}`:""}</p><h2>${last?champ:w}</h2><p>${last?`Final points ${c.table[0]}–${c.table[1]}.`:`${w}, ${g[0]}–${g[1]}.`}</p></div>${compTable()}<div class="row" style="margin-top:16px">${last?`<button class="btn lime" id="nx">New competition</button><button class="btn ghost" id="hm">Back to Multiplayer</button>`:`<button class="btn lime" id="nx">Next game: ${GFIND(c.games[c.i])[1]}</button>`}</div>`;
+  if(last){$("#nx").onclick=()=>{S.comp=null;compSetup()};$("#hm").onclick=()=>{S.comp=null;showSection("multi")}}
+  else $("#nx").onclick=compPlay;
+}
+/* Player database helpers */
+const fits=(p,t)=>{const [ty,v]=t.id.split(/:(.*)/);return ty==="club"?p.clubs.includes(v):ty==="nation"?p.nation===v:ty==="league"?p.leagues.includes(v):p.trophies.includes(v)};
+const playerIdx=v=>matchIdx(PDB.map(p=>[p.name,...p.aliases]),v);
+const fitsAll=(p,ts)=>ts.filter(t=>fits(p,t)).length;
+const TTYPES=[["club","Club"],["nation","Country"],["league","League"],["trophy","Trophy"]];
+
+/* Perfect match: each player picks a theme, then everyone secretly names the footballer who fits the most themes */
+function pmSetup(){
+  G=null;S.pmN=S.pmN||["Player 1","Player 2","Player 3"];const n=S.pmN.length;
+  stage.innerHTML=`<div class="q">Everyone picks one theme: a club, a country, a league or a trophy. Then each of you secretly names one footballer. One point for every theme he fits. Most points wins the round.</div><p>How many players?</p><div class="row">${[2,3,4,5].map(k=>`<button class="btn ${k===n?"lime":"ghost"}" data-k="${k}">${k}</button>`).join("")}</div><div class="names">${S.pmN.map((g,i)=>`<input id="g${i}" value="${esc(g)}" maxlength="16" aria-label="Player ${i+1} name">`).join("")}</div><div class="row"><button class="btn lime" id="go">Start</button></div><p class="msg bad" id="wm"></p>`;
+  const read=()=>{S.pmN=S.pmN.map((g,i)=>{const e=$("#g"+i);return e&&e.value.trim()||g})};
+  stage.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{read();const k=+b.dataset.k;while(S.pmN.length<k)S.pmN.push("Player "+(S.pmN.length+1));S.pmN.length=k;pmSetup()});
+  $("#go").onclick=()=>{read();if(new Set(S.pmN.map(norm)).size<S.pmN.length){$("#wm").textContent="Use different names.";return}G={pts:S.pmN.map(()=>0),round:0};pmRound()};
+}
+function pmRound(){G.round++;G.themes=[];G.ans=[];pmPick(0,"club")}
+function themePicker(taken,tab,title,onPick,onTab){
+  const list=THEMES.filter(t=>t.type===tab&&!taken.includes(t.id));
+  return {html:`<div class="tabs">${TTYPES.map(([k,l])=>`<button class="tabb${k===tab?" on":""}" data-tab="${k}">${l}</button>`).join("")}</div><div class="thm">${list.map(t=>`<button data-t="${esc(t.id)}">${esc(t.short)}</button>`).join("")}</div><button class="btn ghost" id="rnd">Surprise me</button>`,
+    bind(){stage.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>onTab(b.dataset.tab));stage.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>onPick(THEMES.find(t=>t.id===b.dataset.t)));$("#rnd").onclick=()=>{const all=THEMES.filter(t=>!taken.includes(t.id));onPick(all[Math.floor(Math.random()*all.length)])}}};
+}
+function pmThemeList(){return `<div class="chips">${G.themes.map((t,i)=>`<span class="chip">${esc(t.label)} <em class="pt">${esc(S.pmN[i])}</em></span>`).join("")}</div>`}
+function pmPick(i,tab){
+  const tp=themePicker(G.themes.map(t=>t.id),tab,"",t=>{G.themes[i]=t;i+1<S.pmN.length?pmPick(i+1,"club"):pmAnswer(0)},tb=>pmPick(i,tb));
+  stage.innerHTML=`<div class="meta"><span class="tag">Perfect match · round ${G.round}</span><span>Theme ${i+1} of ${S.pmN.length}</span></div><div class="turn">${esc(S.pmN[i])}, pick a theme</div>${G.themes.length?`<p>Picked so far:</p>${pmThemeList()}`:""}${tp.html}`;
+  tp.bind();
+}
+function pmAnswer(i){
+  if(i>=S.pmN.length)return pmReveal();
+  const nm=esc(S.pmN[i]);
+  stage.innerHTML=`<div class="result"><div class="turn">Pass to ${nm}</div><p>Everyone else, look away.</p><button class="btn lime" id="show">I'm ${nm}, let me answer</button></div>`;
+  $("#show").onclick=()=>{
+    stage.innerHTML=`<div class="meta"><span class="tag">Perfect match · round ${G.round}</span><span>${nm} answering</span></div><div class="q">Name the footballer who fits the most of these themes</div>${pmThemeList()}<form class="entry" id="f"><input id="ans" autocomplete="off" placeholder="Footballer" aria-label="Footballer"><button class="btn lime">Lock in</button></form><div class="msg" id="pm"></div>`;
+    $("#ans").focus();
+    $("#f").onsubmit=e=>{e.preventDefault();const v=$("#ans").value,k=playerIdx(v);if(k===-2)return;
+      if(k<0){const m=$("#pm");m.className="msg bad";m.textContent=`"${v}" isn't in our player database yet (${PDB.length} players). Try another.`;return}
+      G.ans[i]=k;pmAnswer(i+1)};
+  };
+}
+function pmReveal(){
+  const sc=G.ans.map(k=>fitsAll(PDB[k],G.themes)),top=Math.max(...sc);
+  if(top>0)sc.forEach((s,i)=>{if(s===top)G.pts[i]++});
+  const best=PDB.map(p=>[p,fitsAll(p,G.themes)]).sort((a,b)=>b[1]-a[1]),bt=best[0][1],bests=best.filter(x=>x[1]===bt).slice(0,3).map(x=>x[0].name);
+  const winners=sc.map((s,i)=>s===top?esc(S.pmN[i]):null).filter(Boolean);
+  stage.innerHTML=`<div class="result"><h2>${top>0?`${winners.join(" and ")} ${winners.length>1?"share":"wins"} the round`:"Nobody scored"}</h2><p>Best possible in our database: ${bests.map(esc).join(", ")} (${bt} of ${G.themes.length}).</p></div>
+  <div class="scroll"><table class="tbl"><thead><tr><th>Player</th><th>Answer</th>${G.themes.map(t=>`<th class="num">${esc(t.short)}</th>`).join("")}<th class="num">Pts</th></tr></thead><tbody>${S.pmN.map((n,i)=>{const p=PDB[G.ans[i]];return `<tr><td>${esc(n)}</td><td>${esc(p.name)}</td>${G.themes.map(t=>`<td class="num">${fits(p,t)?"✓":"–"}</td>`).join("")}<td class="num"><b>${sc[i]}</b></td></tr>`}).join("")}</tbody></table></div>
+  <p class="note">Standings: ${S.pmN.map((n,i)=>`${esc(n)} ${G.pts[i]}`).join(" · ")}</p><div class="row"><button class="btn lime" id="nx">Next round</button><button class="btn ghost" id="ch">Change players</button></div>`;
+  $("#nx").onclick=pmRound;$("#ch").onclick=pmSetup;
+}
+
+/* Grid: rows and columns are themes; each cell needs a footballer who fits both */
+const MIXES=[["clubs","Clubs","club x club"],["cn","Clubs and countries","club x country"],["all","Everything","clubs, countries, leagues, trophies"]];
+function genGrid(n,mix){
+  const pool=THEMES.filter(t=>mix==="clubs"?t.type==="club":mix==="cn"?t.type==="club"||t.type==="nation":true);
+  for(let tries=0;tries<600;tries++){
+    const need=tries<400?2:1,pk=shuffle(pool).slice(0,2*n),rows=pk.slice(0,n),cols=pk.slice(n);
+    if(mix==="cn"&&!(rows.every(t=>t.type==="nation")||cols.every(t=>t.type==="nation")||Math.random()<.3))continue;
+    let ok=true;const ans=[];
+    for(const r of rows){for(const c of cols){if(r.type==="nation"&&c.type==="nation"){ok=false;break}if(r.type===c.type&&r.type==="trophy"&&false){}const a=PDB.map((p,i)=>fits(p,r)&&fits(p,c)?i:-1).filter(i=>i>=0);if(a.length<need){ok=false;break}ans.push(a)}if(!ok)break}
+    if(ok)return {rows,cols,ans};
+  }
+  return null;
+}
+function gridSetup(){
+  G=null;const duo=!S.solo;let size=3,mode="vs",mix="cn";
+  const draw=()=>{
+    stage.innerHTML=`<div class="q">Every row and column is a theme. Fill a cell by naming a footballer who fits both.</div>
+    ${duo?`<p>Mode</p><div class="row">${[["vs","Versus: most cells wins"],["ttt","Tic-tac-toe: three in a row"]].map(([k,l])=>`<button class="btn ${mode===k?"lime":"ghost"}" data-mode="${k}">${l}</button>`).join("")}</div>`:""}
+    <p>Size</p><div class="row">${[2,3].map(k=>`<button class="btn ${size===k?"lime":"ghost"}" data-size="${k}" ${mode==="ttt"&&k===2?"disabled":""}>${k} x ${k}</button>`).join("")}</div>
+    <p>Themes</p><div class="row">${MIXES.map(([k,l,d])=>`<button class="btn ${mix===k?"lime":"ghost"}" data-mix="${k}">${l}</button>`).join("")}</div>
+    <div class="row" style="margin-top:16px"><button class="btn lime" id="go">Deal the grid</button></div>`;
+    stage.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>{mode=b.dataset.mode;if(mode==="ttt")size=3;draw()});
+    stage.querySelectorAll("[data-size]").forEach(b=>b.onclick=()=>{size=+b.dataset.size;draw()});
+    stage.querySelectorAll("[data-mix]").forEach(b=>b.onclick=()=>{mix=b.dataset.mix;draw()});
+    $("#go").onclick=()=>{const g=genGrid(size,mix);if(!g){stage.querySelector(".q").textContent="Couldn't build a grid with those themes. Try another mix.";return}
+      G=Object.assign(g,{n:size,mode:duo?mode:"solo",mix,cells:Array(size*size).fill(null),used:new Set(),turn:Math.random()<.5?0:1,miss:0,lives:size*size+3,sel:-1,pts:[0,0],over:false});gridDraw()};
+  };
+  draw();
+}
+function gridLine(){if(G.mode!=="ttt")return null;const L=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];for(const l of L){const o=l.map(i=>G.cells[i]&&G.cells[i].o);if(o[0]!==undefined&&o[0]!==null&&o[0]===o[1]&&o[1]===o[2])return {w:o[0],l}}return null}
+function gridDraw(msg="",cls="",override=null){
+  const n=G.n,c=G.cells,solo=G.mode==="solo";
+  const head=solo?`<span>${c.filter(Boolean).length} of ${n*n} filled · ${G.lives} guesses left</span>`:`<span>${name(0)} ${c.filter(x=>x&&x.o===0).length} · ${name(1)} ${c.filter(x=>x&&x.o===1).length} cells</span>`;
+  const cellHtml=(i)=>{const x=c[i],r=Math.floor(i/n),col=i%n;
+    if(x)return `<div class="gc own${solo?"":" o"+x.o}${G.win&&G.win.l.includes(i)?" winl":""}"><b>${esc(x.p)}</b></div>`;
+    if(G.over){const ex=G.ans[i].slice(0,2).map(k=>PDB[k].name);return `<div class="gc reveal">${ex.map(esc).join("<br>")}</div>`}
+    return `<button class="gc${G.sel===i?" sel":""}" data-c="${i}" aria-label="${esc(G.rows[r].label)} and ${esc(G.cols[col].label)}">${G.sel===i?"Your pick":"+"}</button>`};
+  stage.innerHTML=`<div class="meta"><span class="tag">Grid · ${solo?"solo":G.mode==="ttt"?"tic-tac-toe":"versus"}</span>${head}</div>
+  ${!solo&&!G.over?`<div class="turn p${G.turn+1}">${name(G.turn)}, pick a cell</div>`:""}
+  <div class="gridw scroll"><div class="grid" style="grid-template-columns:minmax(76px,.8fr) repeat(${n},minmax(84px,1fr))"><div></div>${G.cols.map(t=>`<div class="gh">${esc(t.label)}</div>`).join("")}${G.rows.map((t,r)=>`<div class="gh rh">${esc(t.label)}</div>${[...Array(n)].map((_,col)=>cellHtml(r*n+col)).join("")}`).join("")}</div></div>
+  ${G.over?"":`<form class="entry" id="f" ${G.sel<0?"hidden":""}><input id="ans" autocomplete="off" placeholder="Footballer for this cell" aria-label="Footballer"><button class="btn lime">Enter</button></form>`}
+  <div class="msg ${cls}" id="gm">${msg}</div>${override?`<button class="btn ghost" id="ovr">${override.label}</button>`:""}
+  <div class="row">${G.over?`<button class="btn lime" id="again">New grid</button>`:`<button class="btn ghost" id="gu">${solo?"Give up and show answers":"End the game"}</button>`}</div>`;
+  stage.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{G.sel=+b.dataset.c;gridDraw();$("#ans").focus()});
+  if(!G.over){$("#gu").onclick=()=>gridEnd();const f=$("#f");f.onsubmit=e=>{e.preventDefault();gridGuess($("#ans").value)}}
+  else $("#again").onclick=()=>gridSetup();
+  if(override)$("#ovr").onclick=override.go;
+}
+function gridClaim(i,pname){const o=G.mode==="solo"?0:G.turn;G.cells[i]={p:pname,o};G.sel=-1;G.miss=0}
+function gridAfter(msg,cls,ok){
+  const solo=G.mode==="solo";
+  if(solo&&!ok)G.lives--;
+  if(!solo){if(!ok)G.miss++;const w=gridLine();if(w){G.win=w;return gridEnd(`${name(w.w)} gets three in a row`)}G.turn=1-G.turn}
+  if(G.cells.every(Boolean))return gridEnd();
+  if(solo&&G.lives<=0)return gridEnd("Out of guesses");
+  if(!solo&&G.miss>=4)return gridEnd("Four misses in a row, the board is closed");
+  gridDraw(msg,cls);
+}
+function gridGuess(v){
+  const i=G.sel;if(i<0)return;const k=playerIdx(v);if(k===-2)return;
+  const r=G.rows[Math.floor(i/G.n)],c=G.cols[i%G.n],opp=1-G.turn,solo=G.mode==="solo";
+  const ov=lbl=>solo?null:{label:`${name(opp)} accepts ${lbl}`,go:()=>{G.turn=G.turn;gridClaim(i,v.trim());gridAfter(`${esc(v.trim())} accepted by ${name(opp)}.`,"ok",true)}};
+  if(k<0){const msg=`"${esc(v)}" isn't in our player database yet.${solo?"":" Turn over, unless your opponent accepts it."}`;const save={i,v};
+    if(solo){G.lives--;if(G.lives<=0)return gridEnd("Out of guesses");return gridDraw(msg,"bad")}
+    G.miss++;G.turn=opp;if(G.miss>=4)return gridEnd("Four misses in a row, the board is closed");
+    return gridDraw(msg,"bad",{label:`${name(1-G.turn)}'s answer is right, ${name(G.turn)} accepts`,go:()=>{G.turn=1-G.turn;G.miss=0;G.cells[save.i]={p:save.v.trim(),o:G.turn};G.sel=-1;gridAfter(`Accepted.`,"ok",true)}});}
+  const p=PDB[k];
+  if(G.used.has(k))return gridDraw(`${esc(p.name)} is already on the board.`,"bad");
+  if(fits(p,r)&&fits(p,c)){G.used.add(k);gridClaim(i,p.name);return gridAfter(`${esc(p.name)} fits${fixNote(v,p.name)}.`,"ok",true)}
+  const why=[r,c].filter(t=>!fits(p,t)).map(t=>t.label).join(" and ");
+  if(solo)return gridAfter(`${esc(p.name)} doesn't fit: ${esc(why)} (by our database).`,"bad",false);
+  const save={i,k};G.miss++;G.turn=opp;
+  if(G.miss>=4)return gridEnd("Four misses in a row, the board is closed");
+  gridDraw(`${esc(p.name)} doesn't fit: ${esc(why)} (by our database). Turn over.`,"bad",{label:`Our database is wrong, ${name(G.turn)} accepts ${esc(p.name)}`,go:()=>{G.turn=1-G.turn;G.miss=0;G.used.add(save.k);G.cells[save.i]={p:p.name,o:G.turn};G.sel=-1;gridAfter("Accepted.","ok",true)}});
+}
+function gridEnd(why=""){
+  stop();G.over=true;G.sel=-1;const solo=G.mode==="solo";
+  const a=G.cells.filter(x=>x&&x.o===0).length,b=G.cells.filter(x=>x&&x.o===1).length;
+  let title;
+  if(solo){G.pts=[a,0];goal(0,a);title=`${a} of ${G.n*G.n} cells filled`}
+  else if(G.win){G.pts=G.win.w?[0,1]:[1,0];goal(G.win.w);title=`${name(G.win.w)} wins`}
+  else if(G.mode==="ttt"){G.pts=[0,0];title="No three in a row: it's a draw"}
+  else{G.pts=[a,b];if(a!==b)goal(a>b?0:1);title=a===b?`Level on ${a} cells`:`${name(a>b?0:1)} wins ${Math.max(a,b)}–${Math.min(a,b)}`}
+  if(S.comp)return compGameEnd(title,why);
+  gridDraw(`${why?why+". ":""}${title}. Empty cells show possible answers.`,"ok");
+}
+/* Shell */
+function start(d){
+  if(d&&d.names)S.names=d.names;if(d&&d.score)S.score=d.score;if(d&&d.grp)S.grp=d.grp;if(d&&d.gpts)S.gpts=d.gpts;
+  $("#n1").value=S.names[0];$("#n2").value=S.names[1];paintScore();
+  [0,1].forEach(p=>$("#n"+(p+1)).addEventListener("input",e=>{S.names[p]=e.target.value.trim()||("Player "+(p+1))}));
+  document.querySelectorAll(".langsw button").forEach(b=>b.onclick=()=>setLang(b.dataset.lang));setLang(LANG);
+  $("#home").onclick=()=>{S.comp=null;showSection(S.solo?"solo":"multi")};$("#reset").onclick=()=>{S.score=[0,0];paintScore()};
+  window.claude?.hot?.snapshot?.(()=>({names:S.names,score:S.score,grp:S.grp,gpts:S.gpts,}));
+  home();
+}
+const boot=d=>loadBank().then(()=>start(d)).catch(e=>{stage.innerHTML=`<div class="result"><h2>Couldn't load the questions</h2><p>${esc(e.message)}. Reload the page to try again.</p></div>`});
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>

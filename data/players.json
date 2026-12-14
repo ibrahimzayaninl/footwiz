@@ -1,0 +1,4044 @@
+{
+ "meta": {
+  "name": "FootWiz player database",
+  "version": 1,
+  "updated": "2026-12-09",
+  "factsUpTo": "Career moves and trophies up to the end of the 2024–25 season, plus summer 2025 transfers",
+  "note": "clubs = senior clubs including notable loans. leagues = top-flight leagues played in (a lower-division spell does not count). trophies: wc World Cup, ucl Champions League/European Cup, bdo Ballon d'Or, euro Euros, copa Copa América, afcon Africa Cup of Nations. themes are the categories games can use; each has at least 4-5 players."
+ },
+ "leagues": {
+  "pl": "Premier League",
+  "laliga": "La Liga",
+  "seriea": "Serie A",
+  "bundesliga": "Bundesliga",
+  "ligue1": "Ligue 1",
+  "eredivisie": "Eredivisie",
+  "mls": "MLS",
+  "saudi": "Saudi Pro League"
+ },
+ "trophies": {
+  "wc": "Won the World Cup",
+  "ucl": "Won the Champions League",
+  "bdo": "Won the Ballon d'Or",
+  "euro": "Won the Euros",
+  "copa": "Won the Copa América",
+  "afcon": "Won AFCON"
+ },
+ "themes": [
+  {
+   "id": "club:Real Madrid",
+   "type": "club",
+   "label": "Real Madrid",
+   "short": "Real Madrid"
+  },
+  {
+   "id": "club:Barcelona",
+   "type": "club",
+   "label": "Barcelona",
+   "short": "Barcelona"
+  },
+  {
+   "id": "club:Chelsea",
+   "type": "club",
+   "label": "Chelsea",
+   "short": "Chelsea"
+  },
+  {
+   "id": "club:AC Milan",
+   "type": "club",
+   "label": "AC Milan",
+   "short": "AC Milan"
+  },
+  {
+   "id": "club:Inter",
+   "type": "club",
+   "label": "Inter",
+   "short": "Inter"
+  },
+  {
+   "id": "club:Manchester City",
+   "type": "club",
+   "label": "Manchester City",
+   "short": "Manchester City"
+  },
+  {
+   "id": "club:Manchester United",
+   "type": "club",
+   "label": "Manchester United",
+   "short": "Manchester United"
+  },
+  {
+   "id": "club:Juventus",
+   "type": "club",
+   "label": "Juventus",
+   "short": "Juventus"
+  },
+  {
+   "id": "club:Bayern Munich",
+   "type": "club",
+   "label": "Bayern Munich",
+   "short": "Bayern Munich"
+  },
+  {
+   "id": "club:Arsenal",
+   "type": "club",
+   "label": "Arsenal",
+   "short": "Arsenal"
+  },
+  {
+   "id": "club:Paris Saint-Germain",
+   "type": "club",
+   "label": "Paris Saint-Germain",
+   "short": "Paris Saint-Germain"
+  },
+  {
+   "id": "club:Liverpool",
+   "type": "club",
+   "label": "Liverpool",
+   "short": "Liverpool"
+  },
+  {
+   "id": "club:Atlético Madrid",
+   "type": "club",
+   "label": "Atlético Madrid",
+   "short": "Atlético Madrid"
+  },
+  {
+   "id": "club:Ajax",
+   "type": "club",
+   "label": "Ajax",
+   "short": "Ajax"
+  },
+  {
+   "id": "club:Borussia Dortmund",
+   "type": "club",
+   "label": "Borussia Dortmund",
+   "short": "Borussia Dortmund"
+  },
+  {
+   "id": "club:Monaco",
+   "type": "club",
+   "label": "Monaco",
+   "short": "Monaco"
+  },
+  {
+   "id": "club:Galatasaray",
+   "type": "club",
+   "label": "Galatasaray",
+   "short": "Galatasaray"
+  },
+  {
+   "id": "club:Napoli",
+   "type": "club",
+   "label": "Napoli",
+   "short": "Napoli"
+  },
+  {
+   "id": "club:Roma",
+   "type": "club",
+   "label": "Roma",
+   "short": "Roma"
+  },
+  {
+   "id": "club:Bayer Leverkusen",
+   "type": "club",
+   "label": "Bayer Leverkusen",
+   "short": "Bayer Leverkusen"
+  },
+  {
+   "id": "club:Marseille",
+   "type": "club",
+   "label": "Marseille",
+   "short": "Marseille"
+  },
+  {
+   "id": "club:Benfica",
+   "type": "club",
+   "label": "Benfica",
+   "short": "Benfica"
+  },
+  {
+   "id": "club:Tottenham",
+   "type": "club",
+   "label": "Tottenham",
+   "short": "Tottenham"
+  },
+  {
+   "id": "club:Fenerbahçe",
+   "type": "club",
+   "label": "Fenerbahçe",
+   "short": "Fenerbahçe"
+  },
+  {
+   "id": "club:Aston Villa",
+   "type": "club",
+   "label": "Aston Villa",
+   "short": "Aston Villa"
+  },
+  {
+   "id": "club:LAFC",
+   "type": "club",
+   "label": "LAFC",
+   "short": "LAFC"
+  },
+  {
+   "id": "club:Schalke 04",
+   "type": "club",
+   "label": "Schalke 04",
+   "short": "Schalke 04"
+  },
+  {
+   "id": "club:Everton",
+   "type": "club",
+   "label": "Everton",
+   "short": "Everton"
+  },
+  {
+   "id": "club:PSV",
+   "type": "club",
+   "label": "PSV",
+   "short": "PSV"
+  },
+  {
+   "id": "club:Porto",
+   "type": "club",
+   "label": "Porto",
+   "short": "Porto"
+  },
+  {
+   "id": "nation:Brazil",
+   "type": "nation",
+   "label": "From Brazil",
+   "short": "Brazil"
+  },
+  {
+   "id": "nation:Spain",
+   "type": "nation",
+   "label": "From Spain",
+   "short": "Spain"
+  },
+  {
+   "id": "nation:France",
+   "type": "nation",
+   "label": "From France",
+   "short": "France"
+  },
+  {
+   "id": "nation:Germany",
+   "type": "nation",
+   "label": "From Germany",
+   "short": "Germany"
+  },
+  {
+   "id": "nation:England",
+   "type": "nation",
+   "label": "From England",
+   "short": "England"
+  },
+  {
+   "id": "nation:Netherlands",
+   "type": "nation",
+   "label": "From Netherlands",
+   "short": "Netherlands"
+  },
+  {
+   "id": "nation:Italy",
+   "type": "nation",
+   "label": "From Italy",
+   "short": "Italy"
+  },
+  {
+   "id": "nation:Argentina",
+   "type": "nation",
+   "label": "From Argentina",
+   "short": "Argentina"
+  },
+  {
+   "id": "nation:Portugal",
+   "type": "nation",
+   "label": "From Portugal",
+   "short": "Portugal"
+  },
+  {
+   "id": "league:pl",
+   "type": "league",
+   "label": "Played in Premier League",
+   "short": "Premier League"
+  },
+  {
+   "id": "league:laliga",
+   "type": "league",
+   "label": "Played in La Liga",
+   "short": "La Liga"
+  },
+  {
+   "id": "league:seriea",
+   "type": "league",
+   "label": "Played in Serie A",
+   "short": "Serie A"
+  },
+  {
+   "id": "league:bundesliga",
+   "type": "league",
+   "label": "Played in Bundesliga",
+   "short": "Bundesliga"
+  },
+  {
+   "id": "league:ligue1",
+   "type": "league",
+   "label": "Played in Ligue 1",
+   "short": "Ligue 1"
+  },
+  {
+   "id": "league:eredivisie",
+   "type": "league",
+   "label": "Played in Eredivisie",
+   "short": "Eredivisie"
+  },
+  {
+   "id": "league:mls",
+   "type": "league",
+   "label": "Played in MLS",
+   "short": "MLS"
+  },
+  {
+   "id": "league:saudi",
+   "type": "league",
+   "label": "Played in Saudi Pro League",
+   "short": "Saudi Pro League"
+  },
+  {
+   "id": "trophy:wc",
+   "type": "trophy",
+   "label": "Won the World Cup",
+   "short": "World Cup"
+  },
+  {
+   "id": "trophy:ucl",
+   "type": "trophy",
+   "label": "Won the Champions League",
+   "short": "Champions League"
+  },
+  {
+   "id": "trophy:bdo",
+   "type": "trophy",
+   "label": "Won the Ballon d'Or",
+   "short": "Ballon d'Or"
+  },
+  {
+   "id": "trophy:euro",
+   "type": "trophy",
+   "label": "Won the Euros",
+   "short": "Euros"
+  },
+  {
+   "id": "trophy:copa",
+   "type": "trophy",
+   "label": "Won the Copa América",
+   "short": "Copa América"
+  },
+  {
+   "id": "trophy:afcon",
+   "type": "trophy",
+   "label": "Won AFCON",
+   "short": "AFCON"
+  }
+ ],
+ "players": [
+  {
+   "id": "p001",
+   "name": "Lionel Messi",
+   "aliases": [
+    "Messi",
+    "Leo Messi"
+   ],
+   "nation": "Argentina",
+   "clubs": [
+    "Barcelona",
+    "Paris Saint-Germain",
+    "Inter Miami"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1",
+    "mls"
+   ],
+   "trophies": [
+    "wc",
+    "ucl",
+    "bdo",
+    "copa"
+   ]
+  },
+  {
+   "id": "p002",
+   "name": "Cristiano Ronaldo",
+   "aliases": [
+    "Ronaldo",
+    "CR7",
+    "Cristiano"
+   ],
+   "nation": "Portugal",
+   "clubs": [
+    "Sporting CP",
+    "Manchester United",
+    "Real Madrid",
+    "Juventus",
+    "Al Nassr"
+   ],
+   "leagues": [
+    "laliga",
+    "pl",
+    "saudi",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl",
+    "bdo",
+    "euro"
+   ]
+  },
+  {
+   "id": "p003",
+   "name": "Kylian Mbappé",
+   "aliases": [
+    "Mbappe"
+   ],
+   "nation": "France",
+   "clubs": [
+    "Monaco",
+    "Paris Saint-Germain",
+    "Real Madrid"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1"
+   ],
+   "trophies": [
+    "wc"
+   ]
+  },
+  {
+   "id": "p004",
+   "name": "Erling Haaland",
+   "aliases": [
+    "Haaland"
+   ],
+   "nation": "Norway",
+   "clubs": [
+    "Molde",
+    "Red Bull Salzburg",
+    "Borussia Dortmund",
+    "Manchester City"
+   ],
+   "leagues": [
+    "bundesliga",
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p005",
+   "name": "Neymar",
+   "aliases": [
+    "Neymar Jr"
+   ],
+   "nation": "Brazil",
+   "clubs": [
+    "Santos",
+    "Barcelona",
+    "Paris Saint-Germain",
+    "Al Hilal"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1",
+    "saudi"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p006",
+   "name": "Mohamed Salah",
+   "aliases": [
+    "Salah",
+    "Mo Salah"
+   ],
+   "nation": "Egypt",
+   "clubs": [
+    "Basel",
+    "Chelsea",
+    "Fiorentina",
+    "Roma",
+    "Liverpool"
+   ],
+   "leagues": [
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p007",
+   "name": "Kevin De Bruyne",
+   "aliases": [
+    "De Bruyne",
+    "KDB"
+   ],
+   "nation": "Belgium",
+   "clubs": [
+    "Genk",
+    "Chelsea",
+    "Werder Bremen",
+    "Wolfsburg",
+    "Manchester City",
+    "Napoli"
+   ],
+   "leagues": [
+    "bundesliga",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p008",
+   "name": "Luka Modrić",
+   "aliases": [
+    "Modric"
+   ],
+   "nation": "Croatia",
+   "clubs": [
+    "Dinamo Zagreb",
+    "Tottenham",
+    "Real Madrid",
+    "AC Milan"
+   ],
+   "leagues": [
+    "laliga",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl",
+    "bdo"
+   ]
+  },
+  {
+   "id": "p009",
+   "name": "Robert Lewandowski",
+   "aliases": [
+    "Lewandowski"
+   ],
+   "nation": "Poland",
+   "clubs": [
+    "Lech Poznań",
+    "Borussia Dortmund",
+    "Bayern Munich",
+    "Barcelona"
+   ],
+   "leagues": [
+    "bundesliga",
+    "laliga"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p010",
+   "name": "Harry Kane",
+   "aliases": [
+    "Kane"
+   ],
+   "nation": "England",
+   "clubs": [
+    "Tottenham",
+    "Leicester City",
+    "Bayern Munich"
+   ],
+   "leagues": [
+    "bundesliga",
+    "pl"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p011",
+   "name": "Jude Bellingham",
+   "aliases": [
+    "Bellingham"
+   ],
+   "nation": "England",
+   "clubs": [
+    "Birmingham City",
+    "Borussia Dortmund",
+    "Real Madrid"
+   ],
+   "leagues": [
+    "bundesliga",
+    "laliga"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p012",
+   "name": "Vinícius Júnior",
+   "aliases": [
+    "Vinicius",
+    "Vini Jr",
+    "Vinicius Junior"
+   ],
+   "nation": "Brazil",
+   "clubs": [
+    "Flamengo",
+    "Real Madrid"
+   ],
+   "leagues": [
+    "laliga"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p013",
+   "name": "Virgil van Dijk",
+   "aliases": [
+    "Van Dijk"
+   ],
+   "nation": "Netherlands",
+   "clubs": [
+    "Groningen",
+    "Celtic",
+    "Southampton",
+    "Liverpool"
+   ],
+   "leagues": [
+    "eredivisie",
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p014",
+   "name": "Karim Benzema",
+   "aliases": [
+    "Benzema"
+   ],
+   "nation": "France",
+   "clubs": [
+    "Lyon",
+    "Real Madrid",
+    "Al Ittihad"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1",
+    "saudi"
+   ],
+   "trophies": [
+    "ucl",
+    "bdo"
+   ]
+  },
+  {
+   "id": "p015",
+   "name": "Antoine Griezmann",
+   "aliases": [
+    "Griezmann"
+   ],
+   "nation": "France",
+   "clubs": [
+    "Real Sociedad",
+    "Atlético Madrid",
+    "Barcelona"
+   ],
+   "leagues": [
+    "laliga"
+   ],
+   "trophies": [
+    "wc"
+   ]
+  },
+  {
+   "id": "p016",
+   "name": "Son Heung-min",
+   "aliases": [
+    "Son",
+    "Heung-min Son"
+   ],
+   "nation": "South Korea",
+   "clubs": [
+    "Hamburg",
+    "Bayer Leverkusen",
+    "Tottenham",
+    "LAFC"
+   ],
+   "leagues": [
+    "bundesliga",
+    "mls",
+    "pl"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p017",
+   "name": "Sadio Mané",
+   "aliases": [
+    "Mane"
+   ],
+   "nation": "Senegal",
+   "clubs": [
+    "Metz",
+    "Red Bull Salzburg",
+    "Southampton",
+    "Liverpool",
+    "Bayern Munich",
+    "Al Nassr"
+   ],
+   "leagues": [
+    "bundesliga",
+    "pl",
+    "saudi"
+   ],
+   "trophies": [
+    "ucl",
+    "afcon"
+   ]
+  },
+  {
+   "id": "p018",
+   "name": "Riyad Mahrez",
+   "aliases": [
+    "Mahrez"
+   ],
+   "nation": "Algeria",
+   "clubs": [
+    "Le Havre",
+    "Leicester City",
+    "Manchester City",
+    "Al-Ahli"
+   ],
+   "leagues": [
+    "pl",
+    "saudi"
+   ],
+   "trophies": [
+    "ucl",
+    "afcon"
+   ]
+  },
+  {
+   "id": "p019",
+   "name": "Achraf Hakimi",
+   "aliases": [
+    "Hakimi"
+   ],
+   "nation": "Morocco",
+   "clubs": [
+    "Real Madrid",
+    "Borussia Dortmund",
+    "Inter",
+    "Paris Saint-Germain"
+   ],
+   "leagues": [
+    "bundesliga",
+    "laliga",
+    "ligue1",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p020",
+   "name": "Lamine Yamal",
+   "aliases": [
+    "Yamal"
+   ],
+   "nation": "Spain",
+   "clubs": [
+    "Barcelona"
+   ],
+   "leagues": [
+    "laliga"
+   ],
+   "trophies": [
+    "euro"
+   ]
+  },
+  {
+   "id": "p021",
+   "name": "Pedri",
+   "aliases": [],
+   "nation": "Spain",
+   "clubs": [
+    "Las Palmas",
+    "Barcelona"
+   ],
+   "leagues": [
+    "laliga"
+   ],
+   "trophies": [
+    "euro"
+   ]
+  },
+  {
+   "id": "p022",
+   "name": "Bukayo Saka",
+   "aliases": [
+    "Saka"
+   ],
+   "nation": "England",
+   "clubs": [
+    "Arsenal"
+   ],
+   "leagues": [
+    "pl"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p023",
+   "name": "Rodri",
+   "aliases": [
+    "Rodrigo Hernandez"
+   ],
+   "nation": "Spain",
+   "clubs": [
+    "Villarreal",
+    "Atlético Madrid",
+    "Manchester City"
+   ],
+   "leagues": [
+    "laliga",
+    "pl"
+   ],
+   "trophies": [
+    "ucl",
+    "euro",
+    "bdo"
+   ]
+  },
+  {
+   "id": "p024",
+   "name": "Thibaut Courtois",
+   "aliases": [
+    "Courtois"
+   ],
+   "nation": "Belgium",
+   "clubs": [
+    "Genk",
+    "Atlético Madrid",
+    "Chelsea",
+    "Real Madrid"
+   ],
+   "leagues": [
+    "laliga",
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p025",
+   "name": "Manuel Neuer",
+   "aliases": [
+    "Neuer"
+   ],
+   "nation": "Germany",
+   "clubs": [
+    "Schalke 04",
+    "Bayern Munich"
+   ],
+   "leagues": [
+    "bundesliga"
+   ],
+   "trophies": [
+    "wc",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p026",
+   "name": "Sergio Ramos",
+   "aliases": [
+    "Ramos"
+   ],
+   "nation": "Spain",
+   "clubs": [
+    "Sevilla",
+    "Real Madrid",
+    "Paris Saint-Germain"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1"
+   ],
+   "trophies": [
+    "wc",
+    "euro",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p027",
+   "name": "Toni Kroos",
+   "aliases": [
+    "Kroos"
+   ],
+   "nation": "Germany",
+   "clubs": [
+    "Bayern Munich",
+    "Bayer Leverkusen",
+    "Real Madrid"
+   ],
+   "leagues": [
+    "bundesliga",
+    "laliga"
+   ],
+   "trophies": [
+    "wc",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p028",
+   "name": "Luis Suárez",
+   "aliases": [
+    "Suarez"
+   ],
+   "nation": "Uruguay",
+   "clubs": [
+    "Nacional",
+    "Groningen",
+    "Ajax",
+    "Liverpool",
+    "Barcelona",
+    "Atlético Madrid",
+    "Grêmio",
+    "Inter Miami"
+   ],
+   "leagues": [
+    "eredivisie",
+    "laliga",
+    "mls",
+    "pl"
+   ],
+   "trophies": [
+    "ucl",
+    "copa"
+   ]
+  },
+  {
+   "id": "p029",
+   "name": "Zlatan Ibrahimović",
+   "aliases": [
+    "Zlatan",
+    "Ibrahimovic"
+   ],
+   "nation": "Sweden",
+   "clubs": [
+    "Malmö",
+    "Ajax",
+    "Juventus",
+    "Inter",
+    "Barcelona",
+    "AC Milan",
+    "Paris Saint-Germain",
+    "Manchester United",
+    "LA Galaxy"
+   ],
+   "leagues": [
+    "eredivisie",
+    "laliga",
+    "ligue1",
+    "mls",
+    "pl",
+    "seriea"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p030",
+   "name": "Gareth Bale",
+   "aliases": [
+    "Bale"
+   ],
+   "nation": "Wales",
+   "clubs": [
+    "Southampton",
+    "Tottenham",
+    "Real Madrid",
+    "LAFC"
+   ],
+   "leagues": [
+    "laliga",
+    "mls",
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p031",
+   "name": "Andrés Iniesta",
+   "aliases": [
+    "Iniesta"
+   ],
+   "nation": "Spain",
+   "clubs": [
+    "Barcelona",
+    "Vissel Kobe"
+   ],
+   "leagues": [
+    "laliga"
+   ],
+   "trophies": [
+    "wc",
+    "euro",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p032",
+   "name": "Xavi",
+   "aliases": [
+    "Xavi Hernandez"
+   ],
+   "nation": "Spain",
+   "clubs": [
+    "Barcelona",
+    "Al Sadd"
+   ],
+   "leagues": [
+    "laliga"
+   ],
+   "trophies": [
+    "wc",
+    "euro",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p033",
+   "name": "Wayne Rooney",
+   "aliases": [
+    "Rooney"
+   ],
+   "nation": "England",
+   "clubs": [
+    "Everton",
+    "Manchester United",
+    "DC United",
+    "Derby County"
+   ],
+   "leagues": [
+    "mls",
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p034",
+   "name": "Steven Gerrard",
+   "aliases": [
+    "Gerrard"
+   ],
+   "nation": "England",
+   "clubs": [
+    "Liverpool",
+    "LA Galaxy"
+   ],
+   "leagues": [
+    "mls",
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p035",
+   "name": "Frank Lampard",
+   "aliases": [
+    "Lampard"
+   ],
+   "nation": "England",
+   "clubs": [
+    "West Ham",
+    "Swansea City",
+    "Chelsea",
+    "Manchester City",
+    "New York City FC"
+   ],
+   "leagues": [
+    "mls",
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p036",
+   "name": "Thierry Henry",
+   "aliases": [
+    "Henry"
+   ],
+   "nation": "France",
+   "clubs": [
+    "Monaco",
+    "Juventus",
+    "Arsenal",
+    "Barcelona",
+    "New York Red Bulls"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1",
+    "mls",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "wc",
+    "euro",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p037",
+   "name": "Zinedine Zidane",
+   "aliases": [
+    "Zidane",
+    "Zizou"
+   ],
+   "nation": "France",
+   "clubs": [
+    "Cannes",
+    "Bordeaux",
+    "Juventus",
+    "Real Madrid"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1",
+    "seriea"
+   ],
+   "trophies": [
+    "wc",
+    "euro",
+    "ucl",
+    "bdo"
+   ]
+  },
+  {
+   "id": "p038",
+   "name": "Ronaldinho",
+   "aliases": [],
+   "nation": "Brazil",
+   "clubs": [
+    "Grêmio",
+    "Paris Saint-Germain",
+    "Barcelona",
+    "AC Milan",
+    "Flamengo"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1",
+    "seriea"
+   ],
+   "trophies": [
+    "wc",
+    "ucl",
+    "bdo",
+    "copa"
+   ]
+  },
+  {
+   "id": "p039",
+   "name": "Ronaldo Nazário",
+   "aliases": [
+    "R9",
+    "Ronaldo Nazario",
+    "Brazilian Ronaldo"
+   ],
+   "nation": "Brazil",
+   "clubs": [
+    "Cruzeiro",
+    "PSV",
+    "Barcelona",
+    "Inter",
+    "Real Madrid",
+    "AC Milan",
+    "Corinthians"
+   ],
+   "leagues": [
+    "eredivisie",
+    "laliga",
+    "seriea"
+   ],
+   "trophies": [
+    "wc",
+    "bdo",
+    "copa"
+   ]
+  },
+  {
+   "id": "p040",
+   "name": "Kaká",
+   "aliases": [
+    "Kaka"
+   ],
+   "nation": "Brazil",
+   "clubs": [
+    "São Paulo",
+    "AC Milan",
+    "Real Madrid",
+    "Orlando City"
+   ],
+   "leagues": [
+    "laliga",
+    "mls",
+    "seriea"
+   ],
+   "trophies": [
+    "wc",
+    "ucl",
+    "bdo"
+   ]
+  },
+  {
+   "id": "p041",
+   "name": "David Beckham",
+   "aliases": [
+    "Beckham"
+   ],
+   "nation": "England",
+   "clubs": [
+    "Manchester United",
+    "Real Madrid",
+    "LA Galaxy",
+    "AC Milan",
+    "Paris Saint-Germain"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1",
+    "mls",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p042",
+   "name": "Paolo Maldini",
+   "aliases": [
+    "Maldini"
+   ],
+   "nation": "Italy",
+   "clubs": [
+    "AC Milan"
+   ],
+   "leagues": [
+    "seriea"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p043",
+   "name": "Andrea Pirlo",
+   "aliases": [
+    "Pirlo"
+   ],
+   "nation": "Italy",
+   "clubs": [
+    "Brescia",
+    "Inter",
+    "Reggina",
+    "AC Milan",
+    "Juventus",
+    "New York City FC"
+   ],
+   "leagues": [
+    "mls",
+    "seriea"
+   ],
+   "trophies": [
+    "wc",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p044",
+   "name": "Francesco Totti",
+   "aliases": [
+    "Totti"
+   ],
+   "nation": "Italy",
+   "clubs": [
+    "Roma"
+   ],
+   "leagues": [
+    "seriea"
+   ],
+   "trophies": [
+    "wc"
+   ]
+  },
+  {
+   "id": "p045",
+   "name": "Gianluigi Buffon",
+   "aliases": [
+    "Buffon"
+   ],
+   "nation": "Italy",
+   "clubs": [
+    "Parma",
+    "Juventus",
+    "Paris Saint-Germain"
+   ],
+   "leagues": [
+    "ligue1",
+    "seriea"
+   ],
+   "trophies": [
+    "wc"
+   ]
+  },
+  {
+   "id": "p046",
+   "name": "Didier Drogba",
+   "aliases": [
+    "Drogba"
+   ],
+   "nation": "Ivory Coast",
+   "clubs": [
+    "Le Mans",
+    "Guingamp",
+    "Marseille",
+    "Chelsea",
+    "Galatasaray"
+   ],
+   "leagues": [
+    "ligue1",
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p047",
+   "name": "Samuel Eto'o",
+   "aliases": [
+    "Eto'o",
+    "Etoo"
+   ],
+   "nation": "Cameroon",
+   "clubs": [
+    "Real Madrid",
+    "Mallorca",
+    "Barcelona",
+    "Inter",
+    "Anzhi Makhachkala",
+    "Chelsea",
+    "Everton",
+    "Sampdoria"
+   ],
+   "leagues": [
+    "laliga",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl",
+    "afcon"
+   ]
+  },
+  {
+   "id": "p048",
+   "name": "Yaya Touré",
+   "aliases": [
+    "Yaya Toure",
+    "Toure"
+   ],
+   "nation": "Ivory Coast",
+   "clubs": [
+    "Olympiacos",
+    "Monaco",
+    "Barcelona",
+    "Manchester City"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1",
+    "pl"
+   ],
+   "trophies": [
+    "ucl",
+    "afcon"
+   ]
+  },
+  {
+   "id": "p049",
+   "name": "Wesley Sneijder",
+   "aliases": [
+    "Sneijder"
+   ],
+   "nation": "Netherlands",
+   "clubs": [
+    "Ajax",
+    "Real Madrid",
+    "Inter",
+    "Galatasaray",
+    "Nice"
+   ],
+   "leagues": [
+    "eredivisie",
+    "laliga",
+    "ligue1",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p050",
+   "name": "Arjen Robben",
+   "aliases": [
+    "Robben"
+   ],
+   "nation": "Netherlands",
+   "clubs": [
+    "Groningen",
+    "PSV",
+    "Chelsea",
+    "Real Madrid",
+    "Bayern Munich"
+   ],
+   "leagues": [
+    "bundesliga",
+    "eredivisie",
+    "laliga",
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p051",
+   "name": "Franck Ribéry",
+   "aliases": [
+    "Ribery"
+   ],
+   "nation": "France",
+   "clubs": [
+    "Metz",
+    "Galatasaray",
+    "Marseille",
+    "Bayern Munich",
+    "Fiorentina",
+    "Salernitana"
+   ],
+   "leagues": [
+    "bundesliga",
+    "ligue1",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p052",
+   "name": "Fernando Torres",
+   "aliases": [
+    "Torres"
+   ],
+   "nation": "Spain",
+   "clubs": [
+    "Atlético Madrid",
+    "Liverpool",
+    "Chelsea",
+    "AC Milan",
+    "Sagan Tosu"
+   ],
+   "leagues": [
+    "laliga",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "wc",
+    "euro",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p053",
+   "name": "Mesut Özil",
+   "aliases": [
+    "Ozil"
+   ],
+   "nation": "Germany",
+   "clubs": [
+    "Schalke 04",
+    "Werder Bremen",
+    "Real Madrid",
+    "Arsenal",
+    "Fenerbahçe"
+   ],
+   "leagues": [
+    "bundesliga",
+    "laliga",
+    "pl"
+   ],
+   "trophies": [
+    "wc"
+   ]
+  },
+  {
+   "id": "p054",
+   "name": "Eden Hazard",
+   "aliases": [
+    "Hazard"
+   ],
+   "nation": "Belgium",
+   "clubs": [
+    "Lille",
+    "Chelsea",
+    "Real Madrid"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1",
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p055",
+   "name": "N'Golo Kanté",
+   "aliases": [
+    "Kante",
+    "Ngolo Kante"
+   ],
+   "nation": "France",
+   "clubs": [
+    "Caen",
+    "Leicester City",
+    "Chelsea",
+    "Al Ittihad"
+   ],
+   "leagues": [
+    "ligue1",
+    "pl",
+    "saudi"
+   ],
+   "trophies": [
+    "wc",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p056",
+   "name": "Paul Pogba",
+   "aliases": [
+    "Pogba"
+   ],
+   "nation": "France",
+   "clubs": [
+    "Manchester United",
+    "Juventus",
+    "Monaco"
+   ],
+   "leagues": [
+    "ligue1",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "wc"
+   ]
+  },
+  {
+   "id": "p057",
+   "name": "Alisson",
+   "aliases": [
+    "Alisson Becker"
+   ],
+   "nation": "Brazil",
+   "clubs": [
+    "Internacional",
+    "Roma",
+    "Liverpool"
+   ],
+   "leagues": [
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl",
+    "copa"
+   ]
+  },
+  {
+   "id": "p058",
+   "name": "Marcus Rashford",
+   "aliases": [
+    "Rashford"
+   ],
+   "nation": "England",
+   "clubs": [
+    "Manchester United",
+    "Aston Villa",
+    "Barcelona"
+   ],
+   "leagues": [
+    "laliga",
+    "pl"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p059",
+   "name": "Phil Foden",
+   "aliases": [
+    "Foden"
+   ],
+   "nation": "England",
+   "clubs": [
+    "Manchester City"
+   ],
+   "leagues": [
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p060",
+   "name": "Declan Rice",
+   "aliases": [
+    "Rice"
+   ],
+   "nation": "England",
+   "clubs": [
+    "West Ham",
+    "Arsenal"
+   ],
+   "leagues": [
+    "pl"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p061",
+   "name": "Victor Osimhen",
+   "aliases": [
+    "Osimhen"
+   ],
+   "nation": "Nigeria",
+   "clubs": [
+    "Wolfsburg",
+    "Charleroi",
+    "Lille",
+    "Napoli",
+    "Galatasaray"
+   ],
+   "leagues": [
+    "bundesliga",
+    "ligue1",
+    "seriea"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p062",
+   "name": "Jamal Musiala",
+   "aliases": [
+    "Musiala"
+   ],
+   "nation": "Germany",
+   "clubs": [
+    "Bayern Munich"
+   ],
+   "leagues": [
+    "bundesliga"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p063",
+   "name": "Florian Wirtz",
+   "aliases": [
+    "Wirtz"
+   ],
+   "nation": "Germany",
+   "clubs": [
+    "Bayer Leverkusen",
+    "Liverpool"
+   ],
+   "leagues": [
+    "bundesliga",
+    "pl"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p064",
+   "name": "Raphinha",
+   "aliases": [],
+   "nation": "Brazil",
+   "clubs": [
+    "Vitória Guimarães",
+    "Sporting CP",
+    "Rennes",
+    "Leeds United",
+    "Barcelona"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1",
+    "pl"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p065",
+   "name": "Federico Valverde",
+   "aliases": [
+    "Valverde",
+    "Fede Valverde"
+   ],
+   "nation": "Uruguay",
+   "clubs": [
+    "Peñarol",
+    "Deportivo",
+    "Real Madrid"
+   ],
+   "leagues": [
+    "laliga"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p066",
+   "name": "Bruno Fernandes",
+   "aliases": [
+    "Bruno"
+   ],
+   "nation": "Portugal",
+   "clubs": [
+    "Udinese",
+    "Sampdoria",
+    "Sporting CP",
+    "Manchester United"
+   ],
+   "leagues": [
+    "pl",
+    "seriea"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p067",
+   "name": "Casemiro",
+   "aliases": [],
+   "nation": "Brazil",
+   "clubs": [
+    "São Paulo",
+    "Real Madrid",
+    "Porto",
+    "Manchester United"
+   ],
+   "leagues": [
+    "laliga",
+    "pl"
+   ],
+   "trophies": [
+    "ucl",
+    "copa"
+   ]
+  },
+  {
+   "id": "p068",
+   "name": "Iker Casillas",
+   "aliases": [
+    "Casillas"
+   ],
+   "nation": "Spain",
+   "clubs": [
+    "Real Madrid",
+    "Porto"
+   ],
+   "leagues": [
+    "laliga"
+   ],
+   "trophies": [
+    "wc",
+    "euro",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p069",
+   "name": "Carles Puyol",
+   "aliases": [
+    "Puyol"
+   ],
+   "nation": "Spain",
+   "clubs": [
+    "Barcelona"
+   ],
+   "leagues": [
+    "laliga"
+   ],
+   "trophies": [
+    "wc",
+    "euro",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p070",
+   "name": "Rio Ferdinand",
+   "aliases": [
+    "Ferdinand"
+   ],
+   "nation": "England",
+   "clubs": [
+    "West Ham",
+    "Leeds United",
+    "Manchester United",
+    "QPR"
+   ],
+   "leagues": [
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p071",
+   "name": "John Terry",
+   "aliases": [
+    "Terry"
+   ],
+   "nation": "England",
+   "clubs": [
+    "Chelsea",
+    "Aston Villa"
+   ],
+   "leagues": [
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p072",
+   "name": "Cesc Fàbregas",
+   "aliases": [
+    "Fabregas",
+    "Cesc"
+   ],
+   "nation": "Spain",
+   "clubs": [
+    "Arsenal",
+    "Barcelona",
+    "Chelsea",
+    "Monaco",
+    "Como"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1",
+    "pl"
+   ],
+   "trophies": [
+    "wc",
+    "euro"
+   ]
+  },
+  {
+   "id": "p073",
+   "name": "Alessandro Del Piero",
+   "aliases": [
+    "Del Piero"
+   ],
+   "nation": "Italy",
+   "clubs": [
+    "Padova",
+    "Juventus",
+    "Sydney FC"
+   ],
+   "leagues": [
+    "seriea"
+   ],
+   "trophies": [
+    "wc",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p074",
+   "name": "Raúl",
+   "aliases": [
+    "Raul"
+   ],
+   "nation": "Spain",
+   "clubs": [
+    "Real Madrid",
+    "Schalke 04",
+    "Al Sadd"
+   ],
+   "leagues": [
+    "bundesliga",
+    "laliga"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p075",
+   "name": "Luís Figo",
+   "aliases": [
+    "Figo"
+   ],
+   "nation": "Portugal",
+   "clubs": [
+    "Sporting CP",
+    "Barcelona",
+    "Real Madrid",
+    "Inter"
+   ],
+   "leagues": [
+    "laliga",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl",
+    "bdo"
+   ]
+  },
+  {
+   "id": "p076",
+   "name": "Rivaldo",
+   "aliases": [],
+   "nation": "Brazil",
+   "clubs": [
+    "Palmeiras",
+    "Deportivo",
+    "Barcelona",
+    "AC Milan",
+    "Olympiacos"
+   ],
+   "leagues": [
+    "laliga",
+    "seriea"
+   ],
+   "trophies": [
+    "wc",
+    "ucl",
+    "bdo",
+    "copa"
+   ]
+  },
+  {
+   "id": "p077",
+   "name": "Roberto Carlos",
+   "aliases": [],
+   "nation": "Brazil",
+   "clubs": [
+    "Palmeiras",
+    "Inter",
+    "Real Madrid",
+    "Fenerbahçe",
+    "Corinthians"
+   ],
+   "leagues": [
+    "laliga",
+    "seriea"
+   ],
+   "trophies": [
+    "wc",
+    "ucl",
+    "copa"
+   ]
+  },
+  {
+   "id": "p078",
+   "name": "Cafu",
+   "aliases": [],
+   "nation": "Brazil",
+   "clubs": [
+    "São Paulo",
+    "Real Zaragoza",
+    "Palmeiras",
+    "Roma",
+    "AC Milan"
+   ],
+   "leagues": [
+    "laliga",
+    "seriea"
+   ],
+   "trophies": [
+    "wc",
+    "ucl",
+    "copa"
+   ]
+  },
+  {
+   "id": "p079",
+   "name": "George Weah",
+   "aliases": [
+    "Weah"
+   ],
+   "nation": "Liberia",
+   "clubs": [
+    "Monaco",
+    "Paris Saint-Germain",
+    "AC Milan",
+    "Chelsea",
+    "Manchester City",
+    "Marseille"
+   ],
+   "leagues": [
+    "ligue1",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "bdo"
+   ]
+  },
+  {
+   "id": "p080",
+   "name": "Hakim Ziyech",
+   "aliases": [
+    "Ziyech"
+   ],
+   "nation": "Morocco",
+   "clubs": [
+    "Heerenveen",
+    "Twente",
+    "Ajax",
+    "Chelsea",
+    "Galatasaray"
+   ],
+   "leagues": [
+    "eredivisie",
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p081",
+   "name": "Yassine Bounou",
+   "aliases": [
+    "Bounou",
+    "Bono"
+   ],
+   "nation": "Morocco",
+   "clubs": [
+    "Atlético Madrid",
+    "Girona",
+    "Sevilla",
+    "Al Hilal"
+   ],
+   "leagues": [
+    "laliga",
+    "saudi"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p082",
+   "name": "Edinson Cavani",
+   "aliases": [
+    "Cavani"
+   ],
+   "nation": "Uruguay",
+   "clubs": [
+    "Danubio",
+    "Palermo",
+    "Napoli",
+    "Paris Saint-Germain",
+    "Manchester United",
+    "Valencia",
+    "Boca Juniors"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "copa"
+   ]
+  },
+  {
+   "id": "p083",
+   "name": "Sergio Agüero",
+   "aliases": [
+    "Aguero",
+    "Kun Aguero"
+   ],
+   "nation": "Argentina",
+   "clubs": [
+    "Independiente",
+    "Atlético Madrid",
+    "Manchester City",
+    "Barcelona"
+   ],
+   "leagues": [
+    "laliga",
+    "pl"
+   ],
+   "trophies": [
+    "copa"
+   ]
+  },
+  {
+   "id": "p084",
+   "name": "Ángel Di María",
+   "aliases": [
+    "Di Maria"
+   ],
+   "nation": "Argentina",
+   "clubs": [
+    "Rosario Central",
+    "Benfica",
+    "Real Madrid",
+    "Manchester United",
+    "Paris Saint-Germain",
+    "Juventus"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "wc",
+    "ucl",
+    "copa"
+   ]
+  },
+  {
+   "id": "p085",
+   "name": "Emiliano Martínez",
+   "aliases": [
+    "Emi Martinez",
+    "Dibu Martinez"
+   ],
+   "nation": "Argentina",
+   "clubs": [
+    "Arsenal",
+    "Aston Villa"
+   ],
+   "leagues": [
+    "pl"
+   ],
+   "trophies": [
+    "wc",
+    "copa"
+   ]
+  },
+  {
+   "id": "p086",
+   "name": "Julián Álvarez",
+   "aliases": [
+    "Julian Alvarez"
+   ],
+   "nation": "Argentina",
+   "clubs": [
+    "River Plate",
+    "Manchester City",
+    "Atlético Madrid"
+   ],
+   "leagues": [
+    "laliga",
+    "pl"
+   ],
+   "trophies": [
+    "wc",
+    "ucl",
+    "copa"
+   ]
+  },
+  {
+   "id": "p087",
+   "name": "Lautaro Martínez",
+   "aliases": [
+    "Lautaro"
+   ],
+   "nation": "Argentina",
+   "clubs": [
+    "Racing Club",
+    "Inter"
+   ],
+   "leagues": [
+    "seriea"
+   ],
+   "trophies": [
+    "wc",
+    "copa"
+   ]
+  },
+  {
+   "id": "p088",
+   "name": "Paulo Dybala",
+   "aliases": [
+    "Dybala"
+   ],
+   "nation": "Argentina",
+   "clubs": [
+    "Palermo",
+    "Juventus",
+    "Roma"
+   ],
+   "leagues": [
+    "seriea"
+   ],
+   "trophies": [
+    "wc"
+   ]
+  },
+  {
+   "id": "p089",
+   "name": "Gonzalo Higuaín",
+   "aliases": [
+    "Higuain"
+   ],
+   "nation": "Argentina",
+   "clubs": [
+    "River Plate",
+    "Real Madrid",
+    "Napoli",
+    "Juventus",
+    "AC Milan",
+    "Chelsea",
+    "Inter Miami"
+   ],
+   "leagues": [
+    "laliga",
+    "mls",
+    "pl",
+    "seriea"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p090",
+   "name": "Javier Mascherano",
+   "aliases": [
+    "Mascherano"
+   ],
+   "nation": "Argentina",
+   "clubs": [
+    "River Plate",
+    "Corinthians",
+    "West Ham",
+    "Liverpool",
+    "Barcelona"
+   ],
+   "leagues": [
+    "laliga",
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p091",
+   "name": "Diego Forlán",
+   "aliases": [
+    "Forlan"
+   ],
+   "nation": "Uruguay",
+   "clubs": [
+    "Independiente",
+    "Manchester United",
+    "Villarreal",
+    "Atlético Madrid",
+    "Inter"
+   ],
+   "leagues": [
+    "laliga",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "copa"
+   ]
+  },
+  {
+   "id": "p092",
+   "name": "Thomas Müller",
+   "aliases": [
+    "Muller",
+    "Thomas Muller"
+   ],
+   "nation": "Germany",
+   "clubs": [
+    "Bayern Munich",
+    "Vancouver Whitecaps"
+   ],
+   "leagues": [
+    "bundesliga",
+    "mls"
+   ],
+   "trophies": [
+    "wc",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p093",
+   "name": "Philipp Lahm",
+   "aliases": [
+    "Lahm"
+   ],
+   "nation": "Germany",
+   "clubs": [
+    "Stuttgart",
+    "Bayern Munich"
+   ],
+   "leagues": [
+    "bundesliga"
+   ],
+   "trophies": [
+    "wc",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p094",
+   "name": "Bastian Schweinsteiger",
+   "aliases": [
+    "Schweinsteiger"
+   ],
+   "nation": "Germany",
+   "clubs": [
+    "Bayern Munich",
+    "Manchester United",
+    "Chicago Fire"
+   ],
+   "leagues": [
+    "bundesliga",
+    "mls",
+    "pl"
+   ],
+   "trophies": [
+    "wc",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p095",
+   "name": "Miroslav Klose",
+   "aliases": [
+    "Klose"
+   ],
+   "nation": "Germany",
+   "clubs": [
+    "Kaiserslautern",
+    "Werder Bremen",
+    "Bayern Munich",
+    "Lazio"
+   ],
+   "leagues": [
+    "bundesliga",
+    "seriea"
+   ],
+   "trophies": [
+    "wc"
+   ]
+  },
+  {
+   "id": "p096",
+   "name": "Michael Ballack",
+   "aliases": [
+    "Ballack"
+   ],
+   "nation": "Germany",
+   "clubs": [
+    "Kaiserslautern",
+    "Bayer Leverkusen",
+    "Bayern Munich",
+    "Chelsea"
+   ],
+   "leagues": [
+    "bundesliga",
+    "pl"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p097",
+   "name": "Mats Hummels",
+   "aliases": [
+    "Hummels"
+   ],
+   "nation": "Germany",
+   "clubs": [
+    "Bayern Munich",
+    "Borussia Dortmund",
+    "Roma"
+   ],
+   "leagues": [
+    "bundesliga",
+    "seriea"
+   ],
+   "trophies": [
+    "wc"
+   ]
+  },
+  {
+   "id": "p098",
+   "name": "İlkay Gündoğan",
+   "aliases": [
+    "Gundogan",
+    "Ilkay Gundogan"
+   ],
+   "nation": "Germany",
+   "clubs": [
+    "Nürnberg",
+    "Borussia Dortmund",
+    "Manchester City",
+    "Barcelona",
+    "Galatasaray"
+   ],
+   "leagues": [
+    "bundesliga",
+    "laliga",
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p099",
+   "name": "Antonio Rüdiger",
+   "aliases": [
+    "Rudiger",
+    "Rüdiger"
+   ],
+   "nation": "Germany",
+   "clubs": [
+    "Stuttgart",
+    "Roma",
+    "Chelsea",
+    "Real Madrid"
+   ],
+   "leagues": [
+    "bundesliga",
+    "laliga",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p100",
+   "name": "Joshua Kimmich",
+   "aliases": [
+    "Kimmich"
+   ],
+   "nation": "Germany",
+   "clubs": [
+    "RB Leipzig",
+    "Bayern Munich"
+   ],
+   "leagues": [
+    "bundesliga"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p101",
+   "name": "Leroy Sané",
+   "aliases": [
+    "Sane"
+   ],
+   "nation": "Germany",
+   "clubs": [
+    "Schalke 04",
+    "Manchester City",
+    "Bayern Munich",
+    "Galatasaray"
+   ],
+   "leagues": [
+    "bundesliga",
+    "pl"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p102",
+   "name": "Kai Havertz",
+   "aliases": [
+    "Havertz"
+   ],
+   "nation": "Germany",
+   "clubs": [
+    "Bayer Leverkusen",
+    "Chelsea",
+    "Arsenal"
+   ],
+   "leagues": [
+    "bundesliga",
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p103",
+   "name": "Olivier Giroud",
+   "aliases": [
+    "Giroud"
+   ],
+   "nation": "France",
+   "clubs": [
+    "Grenoble",
+    "Tours",
+    "Montpellier",
+    "Arsenal",
+    "Chelsea",
+    "AC Milan",
+    "LAFC",
+    "Lille"
+   ],
+   "leagues": [
+    "ligue1",
+    "mls",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "wc",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p104",
+   "name": "Hugo Lloris",
+   "aliases": [
+    "Lloris"
+   ],
+   "nation": "France",
+   "clubs": [
+    "Nice",
+    "Lyon",
+    "Tottenham",
+    "LAFC"
+   ],
+   "leagues": [
+    "ligue1",
+    "mls",
+    "pl"
+   ],
+   "trophies": [
+    "wc"
+   ]
+  },
+  {
+   "id": "p105",
+   "name": "Raphaël Varane",
+   "aliases": [
+    "Varane"
+   ],
+   "nation": "France",
+   "clubs": [
+    "Lens",
+    "Real Madrid",
+    "Manchester United",
+    "Como"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "wc",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p106",
+   "name": "Ousmane Dembélé",
+   "aliases": [
+    "Dembele"
+   ],
+   "nation": "France",
+   "clubs": [
+    "Rennes",
+    "Borussia Dortmund",
+    "Barcelona",
+    "Paris Saint-Germain"
+   ],
+   "leagues": [
+    "bundesliga",
+    "laliga",
+    "ligue1"
+   ],
+   "trophies": [
+    "wc",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p107",
+   "name": "Patrick Vieira",
+   "aliases": [
+    "Vieira"
+   ],
+   "nation": "France",
+   "clubs": [
+    "Cannes",
+    "AC Milan",
+    "Arsenal",
+    "Juventus",
+    "Inter",
+    "Manchester City"
+   ],
+   "leagues": [
+    "ligue1",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "wc",
+    "euro"
+   ]
+  },
+  {
+   "id": "p108",
+   "name": "Claude Makélélé",
+   "aliases": [
+    "Makelele"
+   ],
+   "nation": "France",
+   "clubs": [
+    "Nantes",
+    "Marseille",
+    "Celta Vigo",
+    "Real Madrid",
+    "Chelsea",
+    "Paris Saint-Germain"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1",
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p109",
+   "name": "Robert Pirès",
+   "aliases": [
+    "Pires"
+   ],
+   "nation": "France",
+   "clubs": [
+    "Metz",
+    "Marseille",
+    "Arsenal",
+    "Villarreal",
+    "Aston Villa"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1",
+    "pl"
+   ],
+   "trophies": [
+    "wc",
+    "euro"
+   ]
+  },
+  {
+   "id": "p110",
+   "name": "Nicolas Anelka",
+   "aliases": [
+    "Anelka"
+   ],
+   "nation": "France",
+   "clubs": [
+    "Paris Saint-Germain",
+    "Arsenal",
+    "Real Madrid",
+    "Liverpool",
+    "Manchester City",
+    "Fenerbahçe",
+    "Bolton",
+    "Chelsea",
+    "Juventus"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "euro",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p111",
+   "name": "Ruud van Nistelrooy",
+   "aliases": [
+    "Van Nistelrooy",
+    "RVN"
+   ],
+   "nation": "Netherlands",
+   "clubs": [
+    "PSV",
+    "Manchester United",
+    "Real Madrid",
+    "Hamburg",
+    "Málaga"
+   ],
+   "leagues": [
+    "bundesliga",
+    "eredivisie",
+    "laliga",
+    "pl"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p112",
+   "name": "Dennis Bergkamp",
+   "aliases": [
+    "Bergkamp"
+   ],
+   "nation": "Netherlands",
+   "clubs": [
+    "Ajax",
+    "Inter",
+    "Arsenal"
+   ],
+   "leagues": [
+    "eredivisie",
+    "pl",
+    "seriea"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p113",
+   "name": "Clarence Seedorf",
+   "aliases": [
+    "Seedorf"
+   ],
+   "nation": "Netherlands",
+   "clubs": [
+    "Ajax",
+    "Sampdoria",
+    "Real Madrid",
+    "Inter",
+    "AC Milan",
+    "Botafogo"
+   ],
+   "leagues": [
+    "eredivisie",
+    "laliga",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p114",
+   "name": "Frenkie de Jong",
+   "aliases": [
+    "De Jong"
+   ],
+   "nation": "Netherlands",
+   "clubs": [
+    "Willem II",
+    "Ajax",
+    "Barcelona"
+   ],
+   "leagues": [
+    "eredivisie",
+    "laliga"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p115",
+   "name": "Robin van Persie",
+   "aliases": [
+    "Van Persie",
+    "RVP"
+   ],
+   "nation": "Netherlands",
+   "clubs": [
+    "Feyenoord",
+    "Arsenal",
+    "Manchester United",
+    "Fenerbahçe"
+   ],
+   "leagues": [
+    "eredivisie",
+    "pl"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p116",
+   "name": "Edwin van der Sar",
+   "aliases": [
+    "Van der Sar"
+   ],
+   "nation": "Netherlands",
+   "clubs": [
+    "Ajax",
+    "Juventus",
+    "Fulham",
+    "Manchester United"
+   ],
+   "leagues": [
+    "eredivisie",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p117",
+   "name": "Marco van Basten",
+   "aliases": [
+    "Van Basten"
+   ],
+   "nation": "Netherlands",
+   "clubs": [
+    "Ajax",
+    "AC Milan"
+   ],
+   "leagues": [
+    "eredivisie",
+    "seriea"
+   ],
+   "trophies": [
+    "euro",
+    "ucl",
+    "bdo"
+   ]
+  },
+  {
+   "id": "p118",
+   "name": "Ruud Gullit",
+   "aliases": [
+    "Gullit"
+   ],
+   "nation": "Netherlands",
+   "clubs": [
+    "Feyenoord",
+    "PSV",
+    "AC Milan",
+    "Sampdoria",
+    "Chelsea"
+   ],
+   "leagues": [
+    "eredivisie",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "euro",
+    "ucl",
+    "bdo"
+   ]
+  },
+  {
+   "id": "p119",
+   "name": "Johan Cruyff",
+   "aliases": [
+    "Cruyff"
+   ],
+   "nation": "Netherlands",
+   "clubs": [
+    "Ajax",
+    "Barcelona",
+    "Feyenoord"
+   ],
+   "leagues": [
+    "eredivisie",
+    "laliga"
+   ],
+   "trophies": [
+    "ucl",
+    "bdo"
+   ]
+  },
+  {
+   "id": "p120",
+   "name": "Pelé",
+   "aliases": [
+    "Pele"
+   ],
+   "nation": "Brazil",
+   "clubs": [
+    "Santos",
+    "New York Cosmos"
+   ],
+   "leagues": [],
+   "trophies": [
+    "wc"
+   ]
+  },
+  {
+   "id": "p121",
+   "name": "Diego Maradona",
+   "aliases": [
+    "Maradona"
+   ],
+   "nation": "Argentina",
+   "clubs": [
+    "Argentinos Juniors",
+    "Boca Juniors",
+    "Barcelona",
+    "Napoli",
+    "Sevilla",
+    "Newell's Old Boys"
+   ],
+   "leagues": [
+    "laliga",
+    "seriea"
+   ],
+   "trophies": [
+    "wc"
+   ]
+  },
+  {
+   "id": "p122",
+   "name": "Eusébio",
+   "aliases": [
+    "Eusebio"
+   ],
+   "nation": "Portugal",
+   "clubs": [
+    "Benfica"
+   ],
+   "leagues": [],
+   "trophies": [
+    "ucl",
+    "bdo"
+   ]
+  },
+  {
+   "id": "p123",
+   "name": "Franz Beckenbauer",
+   "aliases": [
+    "Beckenbauer"
+   ],
+   "nation": "Germany",
+   "clubs": [
+    "Bayern Munich",
+    "New York Cosmos",
+    "Hamburg"
+   ],
+   "leagues": [
+    "bundesliga"
+   ],
+   "trophies": [
+    "wc",
+    "euro",
+    "ucl",
+    "bdo"
+   ]
+  },
+  {
+   "id": "p124",
+   "name": "Michel Platini",
+   "aliases": [
+    "Platini"
+   ],
+   "nation": "France",
+   "clubs": [
+    "Nancy",
+    "Saint-Étienne",
+    "Juventus"
+   ],
+   "leagues": [
+    "ligue1",
+    "seriea"
+   ],
+   "trophies": [
+    "euro",
+    "ucl",
+    "bdo"
+   ]
+  },
+  {
+   "id": "p125",
+   "name": "Roberto Baggio",
+   "aliases": [
+    "Baggio"
+   ],
+   "nation": "Italy",
+   "clubs": [
+    "Fiorentina",
+    "Juventus",
+    "AC Milan",
+    "Bologna",
+    "Inter",
+    "Brescia"
+   ],
+   "leagues": [
+    "seriea"
+   ],
+   "trophies": [
+    "bdo"
+   ]
+  },
+  {
+   "id": "p126",
+   "name": "Alessandro Nesta",
+   "aliases": [
+    "Nesta"
+   ],
+   "nation": "Italy",
+   "clubs": [
+    "Lazio",
+    "AC Milan"
+   ],
+   "leagues": [
+    "seriea"
+   ],
+   "trophies": [
+    "wc",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p127",
+   "name": "Fabio Cannavaro",
+   "aliases": [
+    "Cannavaro"
+   ],
+   "nation": "Italy",
+   "clubs": [
+    "Napoli",
+    "Parma",
+    "Inter",
+    "Juventus",
+    "Real Madrid"
+   ],
+   "leagues": [
+    "laliga",
+    "seriea"
+   ],
+   "trophies": [
+    "wc",
+    "bdo"
+   ]
+  },
+  {
+   "id": "p128",
+   "name": "Leonardo Bonucci",
+   "aliases": [
+    "Bonucci"
+   ],
+   "nation": "Italy",
+   "clubs": [
+    "Inter",
+    "Bari",
+    "Juventus",
+    "Union Berlin",
+    "Fenerbahçe"
+   ],
+   "leagues": [
+    "bundesliga",
+    "seriea"
+   ],
+   "trophies": [
+    "euro"
+   ]
+  },
+  {
+   "id": "p129",
+   "name": "Gianluigi Donnarumma",
+   "aliases": [
+    "Donnarumma"
+   ],
+   "nation": "Italy",
+   "clubs": [
+    "AC Milan",
+    "Paris Saint-Germain",
+    "Manchester City"
+   ],
+   "leagues": [
+    "ligue1",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "euro",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p130",
+   "name": "Giorgio Chiellini",
+   "aliases": [
+    "Chiellini"
+   ],
+   "nation": "Italy",
+   "clubs": [
+    "Livorno",
+    "Fiorentina",
+    "Juventus",
+    "LAFC"
+   ],
+   "leagues": [
+    "mls",
+    "seriea"
+   ],
+   "trophies": [
+    "euro"
+   ]
+  },
+  {
+   "id": "p131",
+   "name": "Jorginho",
+   "aliases": [],
+   "nation": "Italy",
+   "clubs": [
+    "Hellas Verona",
+    "Napoli",
+    "Chelsea",
+    "Arsenal",
+    "Flamengo"
+   ],
+   "leagues": [
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "euro",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p132",
+   "name": "Michael Essien",
+   "aliases": [
+    "Essien"
+   ],
+   "nation": "Ghana",
+   "clubs": [
+    "Bastia",
+    "Lyon",
+    "Chelsea",
+    "Real Madrid",
+    "AC Milan"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p133",
+   "name": "Nwankwo Kanu",
+   "aliases": [
+    "Kanu"
+   ],
+   "nation": "Nigeria",
+   "clubs": [
+    "Ajax",
+    "Inter",
+    "Arsenal",
+    "West Brom",
+    "Portsmouth"
+   ],
+   "leagues": [
+    "eredivisie",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p134",
+   "name": "Kalidou Koulibaly",
+   "aliases": [
+    "Koulibaly"
+   ],
+   "nation": "Senegal",
+   "clubs": [
+    "Metz",
+    "Genk",
+    "Napoli",
+    "Chelsea",
+    "Al Hilal"
+   ],
+   "leagues": [
+    "pl",
+    "saudi",
+    "seriea"
+   ],
+   "trophies": [
+    "afcon"
+   ]
+  },
+  {
+   "id": "p135",
+   "name": "Pierre-Emerick Aubameyang",
+   "aliases": [
+    "Aubameyang",
+    "Auba"
+   ],
+   "nation": "Gabon",
+   "clubs": [
+    "Saint-Étienne",
+    "Borussia Dortmund",
+    "Arsenal",
+    "Barcelona",
+    "Chelsea",
+    "Marseille"
+   ],
+   "leagues": [
+    "bundesliga",
+    "laliga",
+    "ligue1",
+    "pl"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p136",
+   "name": "Christian Pulisic",
+   "aliases": [
+    "Pulisic"
+   ],
+   "nation": "United States",
+   "clubs": [
+    "Borussia Dortmund",
+    "Chelsea",
+    "AC Milan"
+   ],
+   "leagues": [
+    "bundesliga",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p137",
+   "name": "Ivan Rakitić",
+   "aliases": [
+    "Rakitic"
+   ],
+   "nation": "Croatia",
+   "clubs": [
+    "Basel",
+    "Schalke 04",
+    "Sevilla",
+    "Barcelona"
+   ],
+   "leagues": [
+    "bundesliga",
+    "laliga"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p138",
+   "name": "Mateo Kovačić",
+   "aliases": [
+    "Kovacic"
+   ],
+   "nation": "Croatia",
+   "clubs": [
+    "Dinamo Zagreb",
+    "Inter",
+    "Real Madrid",
+    "Chelsea",
+    "Manchester City"
+   ],
+   "leagues": [
+    "laliga",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p139",
+   "name": "Ivan Perišić",
+   "aliases": [
+    "Perisic"
+   ],
+   "nation": "Croatia",
+   "clubs": [
+    "Club Brugge",
+    "Borussia Dortmund",
+    "Wolfsburg",
+    "Inter",
+    "Bayern Munich",
+    "Tottenham",
+    "PSV"
+   ],
+   "leagues": [
+    "bundesliga",
+    "eredivisie",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p140",
+   "name": "James Rodríguez",
+   "aliases": [
+    "James",
+    "James Rodriguez"
+   ],
+   "nation": "Colombia",
+   "clubs": [
+    "Banfield",
+    "Porto",
+    "Monaco",
+    "Real Madrid",
+    "Bayern Munich",
+    "Everton"
+   ],
+   "leagues": [
+    "bundesliga",
+    "laliga",
+    "ligue1",
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p141",
+   "name": "Radamel Falcao",
+   "aliases": [
+    "Falcao"
+   ],
+   "nation": "Colombia",
+   "clubs": [
+    "River Plate",
+    "Porto",
+    "Atlético Madrid",
+    "Monaco",
+    "Manchester United",
+    "Chelsea",
+    "Galatasaray",
+    "Rayo Vallecano"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1",
+    "pl"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p142",
+   "name": "Alexis Sánchez",
+   "aliases": [
+    "Alexis",
+    "Alexis Sanchez"
+   ],
+   "nation": "Chile",
+   "clubs": [
+    "Udinese",
+    "Barcelona",
+    "Arsenal",
+    "Manchester United",
+    "Inter",
+    "Marseille"
+   ],
+   "leagues": [
+    "laliga",
+    "ligue1",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "copa"
+   ]
+  },
+  {
+   "id": "p143",
+   "name": "Arturo Vidal",
+   "aliases": [
+    "Vidal"
+   ],
+   "nation": "Chile",
+   "clubs": [
+    "Bayer Leverkusen",
+    "Juventus",
+    "Bayern Munich",
+    "Barcelona",
+    "Inter",
+    "Flamengo"
+   ],
+   "leagues": [
+    "bundesliga",
+    "laliga",
+    "seriea"
+   ],
+   "trophies": [
+    "copa"
+   ]
+  },
+  {
+   "id": "p144",
+   "name": "Nemanja Vidić",
+   "aliases": [
+    "Vidic"
+   ],
+   "nation": "Serbia",
+   "clubs": [
+    "Red Star Belgrade",
+    "Spartak Moscow",
+    "Manchester United",
+    "Inter"
+   ],
+   "leagues": [
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p145",
+   "name": "Petr Čech",
+   "aliases": [
+    "Cech",
+    "Petr Cech"
+   ],
+   "nation": "Czech Republic",
+   "clubs": [
+    "Rennes",
+    "Chelsea",
+    "Arsenal"
+   ],
+   "leagues": [
+    "ligue1",
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p146",
+   "name": "Jan Oblak",
+   "aliases": [
+    "Oblak"
+   ],
+   "nation": "Slovenia",
+   "clubs": [
+    "Benfica",
+    "Atlético Madrid"
+   ],
+   "leagues": [
+    "laliga"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p147",
+   "name": "Gerard Piqué",
+   "aliases": [
+    "Pique"
+   ],
+   "nation": "Spain",
+   "clubs": [
+    "Manchester United",
+    "Real Zaragoza",
+    "Barcelona"
+   ],
+   "leagues": [
+    "laliga",
+    "pl"
+   ],
+   "trophies": [
+    "wc",
+    "euro",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p148",
+   "name": "Sergio Busquets",
+   "aliases": [
+    "Busquets"
+   ],
+   "nation": "Spain",
+   "clubs": [
+    "Barcelona",
+    "Inter Miami"
+   ],
+   "leagues": [
+    "laliga",
+    "mls"
+   ],
+   "trophies": [
+    "wc",
+    "euro",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p149",
+   "name": "David Villa",
+   "aliases": [
+    "Villa"
+   ],
+   "nation": "Spain",
+   "clubs": [
+    "Sporting Gijón",
+    "Real Zaragoza",
+    "Valencia",
+    "Barcelona",
+    "Atlético Madrid",
+    "New York City FC",
+    "Vissel Kobe"
+   ],
+   "leagues": [
+    "laliga",
+    "mls"
+   ],
+   "trophies": [
+    "wc",
+    "euro",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p150",
+   "name": "David Silva",
+   "aliases": [],
+   "nation": "Spain",
+   "clubs": [
+    "Valencia",
+    "Eibar",
+    "Celta Vigo",
+    "Manchester City",
+    "Real Sociedad"
+   ],
+   "leagues": [
+    "laliga",
+    "pl"
+   ],
+   "trophies": [
+    "wc",
+    "euro"
+   ]
+  },
+  {
+   "id": "p151",
+   "name": "Dani Carvajal",
+   "aliases": [
+    "Carvajal"
+   ],
+   "nation": "Spain",
+   "clubs": [
+    "Bayer Leverkusen",
+    "Real Madrid"
+   ],
+   "leagues": [
+    "bundesliga",
+    "laliga"
+   ],
+   "trophies": [
+    "euro",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p152",
+   "name": "Álvaro Morata",
+   "aliases": [
+    "Morata"
+   ],
+   "nation": "Spain",
+   "clubs": [
+    "Real Madrid",
+    "Juventus",
+    "Chelsea",
+    "Atlético Madrid",
+    "AC Milan",
+    "Galatasaray",
+    "Como"
+   ],
+   "leagues": [
+    "laliga",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "euro",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p153",
+   "name": "Dani Olmo",
+   "aliases": [
+    "Olmo"
+   ],
+   "nation": "Spain",
+   "clubs": [
+    "Dinamo Zagreb",
+    "RB Leipzig",
+    "Barcelona"
+   ],
+   "leagues": [
+    "bundesliga",
+    "laliga"
+   ],
+   "trophies": [
+    "euro"
+   ]
+  },
+  {
+   "id": "p154",
+   "name": "Nico Williams",
+   "aliases": [],
+   "nation": "Spain",
+   "clubs": [
+    "Athletic Bilbao"
+   ],
+   "leagues": [
+    "laliga"
+   ],
+   "trophies": [
+    "euro"
+   ]
+  },
+  {
+   "id": "p155",
+   "name": "Trent Alexander-Arnold",
+   "aliases": [
+    "Trent",
+    "Alexander-Arnold",
+    "TAA"
+   ],
+   "nation": "England",
+   "clubs": [
+    "Liverpool",
+    "Real Madrid"
+   ],
+   "leagues": [
+    "laliga",
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p156",
+   "name": "Jordan Henderson",
+   "aliases": [
+    "Henderson"
+   ],
+   "nation": "England",
+   "clubs": [
+    "Sunderland",
+    "Liverpool",
+    "Al-Ettifaq",
+    "Ajax"
+   ],
+   "leagues": [
+    "eredivisie",
+    "pl",
+    "saudi"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p157",
+   "name": "Raheem Sterling",
+   "aliases": [
+    "Sterling"
+   ],
+   "nation": "England",
+   "clubs": [
+    "Liverpool",
+    "Manchester City",
+    "Chelsea",
+    "Arsenal"
+   ],
+   "leagues": [
+    "pl"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p158",
+   "name": "Jack Grealish",
+   "aliases": [
+    "Grealish"
+   ],
+   "nation": "England",
+   "clubs": [
+    "Aston Villa",
+    "Manchester City",
+    "Everton"
+   ],
+   "leagues": [
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p159",
+   "name": "Bernardo Silva",
+   "aliases": [],
+   "nation": "Portugal",
+   "clubs": [
+    "Benfica",
+    "Monaco",
+    "Manchester City"
+   ],
+   "leagues": [
+    "ligue1",
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p160",
+   "name": "Rúben Dias",
+   "aliases": [
+    "Ruben Dias"
+   ],
+   "nation": "Portugal",
+   "clubs": [
+    "Benfica",
+    "Manchester City"
+   ],
+   "leagues": [
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p161",
+   "name": "João Cancelo",
+   "aliases": [
+    "Cancelo",
+    "Joao Cancelo"
+   ],
+   "nation": "Portugal",
+   "clubs": [
+    "Benfica",
+    "Valencia",
+    "Inter",
+    "Juventus",
+    "Manchester City",
+    "Bayern Munich",
+    "Barcelona",
+    "Al Hilal"
+   ],
+   "leagues": [
+    "bundesliga",
+    "laliga",
+    "pl",
+    "saudi",
+    "seriea"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p162",
+   "name": "Pepe",
+   "aliases": [],
+   "nation": "Portugal",
+   "clubs": [
+    "Marítimo",
+    "Porto",
+    "Real Madrid",
+    "Beşiktaş"
+   ],
+   "leagues": [
+    "laliga"
+   ],
+   "trophies": [
+    "euro",
+    "ucl"
+   ]
+  },
+  {
+   "id": "p163",
+   "name": "Ederson",
+   "aliases": [],
+   "nation": "Brazil",
+   "clubs": [
+    "Benfica",
+    "Manchester City",
+    "Fenerbahçe"
+   ],
+   "leagues": [
+    "pl"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p164",
+   "name": "Thiago Silva",
+   "aliases": [],
+   "nation": "Brazil",
+   "clubs": [
+    "Fluminense",
+    "AC Milan",
+    "Paris Saint-Germain",
+    "Chelsea"
+   ],
+   "leagues": [
+    "ligue1",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl",
+    "copa"
+   ]
+  },
+  {
+   "id": "p165",
+   "name": "Marcelo",
+   "aliases": [],
+   "nation": "Brazil",
+   "clubs": [
+    "Fluminense",
+    "Real Madrid",
+    "Olympiacos"
+   ],
+   "leagues": [
+    "laliga"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p166",
+   "name": "Philippe Coutinho",
+   "aliases": [
+    "Coutinho"
+   ],
+   "nation": "Brazil",
+   "clubs": [
+    "Vasco da Gama",
+    "Inter",
+    "Espanyol",
+    "Liverpool",
+    "Barcelona",
+    "Bayern Munich",
+    "Aston Villa"
+   ],
+   "leagues": [
+    "bundesliga",
+    "laliga",
+    "pl",
+    "seriea"
+   ],
+   "trophies": [
+    "ucl",
+    "copa"
+   ]
+  },
+  {
+   "id": "p167",
+   "name": "Roberto Firmino",
+   "aliases": [
+    "Firmino"
+   ],
+   "nation": "Brazil",
+   "clubs": [
+    "Figueirense",
+    "Hoffenheim",
+    "Liverpool",
+    "Al-Ahli"
+   ],
+   "leagues": [
+    "bundesliga",
+    "pl",
+    "saudi"
+   ],
+   "trophies": [
+    "ucl",
+    "copa"
+   ]
+  },
+  {
+   "id": "p168",
+   "name": "Gabriel Jesus",
+   "aliases": [
+    "Jesus"
+   ],
+   "nation": "Brazil",
+   "clubs": [
+    "Palmeiras",
+    "Manchester City",
+    "Arsenal"
+   ],
+   "leagues": [
+    "pl"
+   ],
+   "trophies": [
+    "copa"
+   ]
+  },
+  {
+   "id": "p169",
+   "name": "Rodrygo",
+   "aliases": [],
+   "nation": "Brazil",
+   "clubs": [
+    "Santos",
+    "Real Madrid"
+   ],
+   "leagues": [
+    "laliga"
+   ],
+   "trophies": [
+    "ucl"
+   ]
+  },
+  {
+   "id": "p170",
+   "name": "André Onana",
+   "aliases": [
+    "Onana"
+   ],
+   "nation": "Cameroon",
+   "clubs": [
+    "Ajax",
+    "Inter",
+    "Manchester United"
+   ],
+   "leagues": [
+    "eredivisie",
+    "pl",
+    "seriea"
+   ],
+   "trophies": []
+  },
+  {
+   "id": "p171",
+   "name": "Ademola Lookman",
+   "aliases": [
+    "Lookman"
+   ],
+   "nation": "Nigeria",
+   "clubs": [
+    "Charlton Athletic",
+    "Everton",
+    "RB Leipzig",
+    "Fulham",
+    "Leicester City",
+    "Atalanta"
+   ],
+   "leagues": [
+    "bundesliga",
+    "pl",
+    "seriea"
+   ],
+   "trophies": []
+  }
+ ]
+}

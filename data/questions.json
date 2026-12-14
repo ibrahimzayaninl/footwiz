@@ -1,0 +1,2842 @@
+{
+ "meta": {
+  "name": "FootWiz question bank",
+  "version": 1,
+  "updated": "2026-12-14",
+  "factsUpTo": "Finished seasons and tournaments up to 2024–25",
+  "note": "Edit this file to add questions. The app reads it at start-up; later this can be swapped for an API that returns the same shape. French country names are included as aliases so French players can answer in French."
+ },
+ "categories": [
+  {
+   "id": "country",
+   "name": "Country",
+   "description": "National teams and nations"
+  },
+  {
+   "id": "league",
+   "name": "League",
+   "description": "Domestic league champions"
+  },
+  {
+   "id": "worldcup",
+   "name": "World Cup",
+   "description": "Hosts, winners, finalists, teams"
+  },
+  {
+   "id": "trophies",
+   "name": "Trophies",
+   "description": "Cups, continental titles, Ballon d'Or"
+  },
+  {
+   "id": "all",
+   "name": "All categories",
+   "description": "Everything mixed together"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q001",
+   "topic": "Grounds",
+   "question": "Which club plays its home games at Anfield?",
+   "answer": "Liverpool",
+   "wrong": [
+    "Everton",
+    "Manchester City",
+    "Leeds United"
+   ]
+  },
+  {
+   "id": "q002",
+   "topic": "Grounds",
+   "question": "La Bombonera is the home of which club?",
+   "answer": "Boca Juniors",
+   "wrong": [
+    "River Plate",
+    "Racing Club",
+    "Independiente"
+   ]
+  },
+  {
+   "id": "q003",
+   "topic": "Grounds",
+   "question": "Signal Iduna Park is home to which club?",
+   "answer": "Borussia Dortmund",
+   "wrong": [
+    "Bayern Munich",
+    "Schalke 04",
+    "Bayer Leverkusen"
+   ]
+  },
+  {
+   "id": "q004",
+   "topic": "Grounds",
+   "question": "Which two clubs share the San Siro?",
+   "answer": "AC Milan and Inter",
+   "wrong": [
+    "Roma and Lazio",
+    "Juventus and Torino",
+    "Genoa and Sampdoria"
+   ]
+  },
+  {
+   "id": "q005",
+   "topic": "Derbies",
+   "question": "El Clásico is played between Real Madrid and…",
+   "answer": "Barcelona",
+   "wrong": [
+    "Atlético Madrid",
+    "Sevilla",
+    "Valencia"
+   ]
+  },
+  {
+   "id": "q006",
+   "topic": "Derbies",
+   "question": "The Old Firm derby is Celtic against…",
+   "answer": "Rangers",
+   "wrong": [
+    "Hearts",
+    "Aberdeen",
+    "Hibernian"
+   ]
+  },
+  {
+   "id": "q007",
+   "topic": "Derbies",
+   "question": "De Klassieker in the Netherlands is Ajax against…",
+   "answer": "Feyenoord",
+   "wrong": [
+    "PSV",
+    "AZ",
+    "Twente"
+   ]
+  },
+  {
+   "id": "q008",
+   "topic": "Derbies",
+   "question": "Argentina's Superclásico is Boca Juniors against…",
+   "answer": "River Plate",
+   "wrong": [
+    "San Lorenzo",
+    "Racing Club",
+    "Estudiantes"
+   ]
+  },
+  {
+   "id": "q009",
+   "topic": "Premier League",
+   "question": "Which club went a whole Premier League season unbeaten in 2003–04?",
+   "answer": "Arsenal",
+   "wrong": [
+    "Chelsea",
+    "Manchester United",
+    "Liverpool"
+   ]
+  },
+  {
+   "id": "q010",
+   "topic": "Premier League",
+   "question": "Leicester City's shock Premier League title came in which season?",
+   "answer": "2015–16",
+   "wrong": [
+    "2013–14",
+    "2016–17",
+    "2011–12"
+   ]
+  },
+  {
+   "id": "q011",
+   "topic": "Premier League",
+   "question": "Who is the Premier League's all-time top scorer?",
+   "answer": "Alan Shearer",
+   "wrong": [
+    "Wayne Rooney",
+    "Harry Kane",
+    "Thierry Henry"
+   ]
+  },
+  {
+   "id": "q012",
+   "topic": "Premier League",
+   "question": "Which club is nicknamed the Toffees?",
+   "answer": "Everton",
+   "wrong": [
+    "Fulham",
+    "West Ham",
+    "Wolves"
+   ]
+  },
+  {
+   "id": "q013",
+   "topic": "Premier League",
+   "question": "Sir Alex Ferguson managed Manchester United from 1986 until…",
+   "answer": "2013",
+   "wrong": [
+    "2010",
+    "2015",
+    "2008"
+   ]
+  },
+  {
+   "id": "q014",
+   "topic": "Leagues",
+   "question": "Which club has won the most Bundesliga titles?",
+   "answer": "Bayern Munich",
+   "wrong": [
+    "Borussia Dortmund",
+    "Hamburg",
+    "Werder Bremen"
+   ]
+  },
+  {
+   "id": "q015",
+   "topic": "Leagues",
+   "question": "Which club won the 2023–24 Bundesliga without losing a game?",
+   "answer": "Bayer Leverkusen",
+   "wrong": [
+    "Bayern Munich",
+    "RB Leipzig",
+    "Stuttgart"
+   ]
+  },
+  {
+   "id": "q016",
+   "topic": "Leagues",
+   "question": "Juventus are famously nicknamed…",
+   "answer": "The Old Lady",
+   "wrong": [
+    "The Red Devils",
+    "The Gunners",
+    "The Blues"
+   ]
+  },
+  {
+   "id": "q017",
+   "topic": "Leagues",
+   "question": "AC Milan's Italian nickname is…",
+   "answer": "I Rossoneri",
+   "wrong": [
+    "I Nerazzurri",
+    "I Giallorossi",
+    "I Viola"
+   ]
+  },
+  {
+   "id": "q018",
+   "topic": "Champions League",
+   "question": "Which club has won the European Cup / Champions League the most times?",
+   "answer": "Real Madrid",
+   "wrong": [
+    "AC Milan",
+    "Bayern Munich",
+    "Liverpool"
+   ]
+  },
+  {
+   "id": "q019",
+   "topic": "Champions League",
+   "question": "In the 2005 final in Istanbul, Liverpool came back from 3–0 down against…",
+   "answer": "AC Milan",
+   "wrong": [
+    "Juventus",
+    "Barcelona",
+    "Bayern Munich"
+   ]
+  },
+  {
+   "id": "q020",
+   "topic": "Champions League",
+   "question": "Which club won three European Cups in a row from 1971 to 1973?",
+   "answer": "Ajax",
+   "wrong": [
+    "Bayern Munich",
+    "Liverpool",
+    "Benfica"
+   ]
+  },
+  {
+   "id": "q021",
+   "topic": "Champions League",
+   "question": "Which club won its first Champions League in 2025?",
+   "answer": "Paris Saint-Germain",
+   "wrong": [
+    "Manchester City",
+    "Arsenal",
+    "Inter"
+   ]
+  },
+  {
+   "id": "q022",
+   "topic": "World Cup",
+   "question": "Who hosted the first World Cup in 1930?",
+   "answer": "Uruguay",
+   "wrong": [
+    "Brazil",
+    "Italy",
+    "France"
+   ]
+  },
+  {
+   "id": "q023",
+   "topic": "World Cup",
+   "question": "Which nation has won the most men's World Cups?",
+   "answer": "Brazil",
+   "wrong": [
+    "Germany",
+    "Italy",
+    "Argentina"
+   ]
+  },
+  {
+   "id": "q024",
+   "topic": "World Cup",
+   "question": "Who won the 2010 World Cup in South Africa?",
+   "answer": "Spain",
+   "wrong": [
+    "Netherlands",
+    "Germany",
+    "Brazil"
+   ]
+  },
+  {
+   "id": "q025",
+   "topic": "World Cup",
+   "question": "Who is the men's World Cup all-time top scorer with 16 goals?",
+   "answer": "Miroslav Klose",
+   "wrong": [
+    "Ronaldo Nazário",
+    "Lionel Messi",
+    "Pelé"
+   ]
+  },
+  {
+   "id": "q026",
+   "topic": "World Cup",
+   "question": "In 2022, which nation became the first African side to reach a World Cup semi-final?",
+   "answer": "Morocco",
+   "wrong": [
+    "Senegal",
+    "Ghana",
+    "Cameroon"
+   ]
+  },
+  {
+   "id": "q027",
+   "topic": "World Cup",
+   "question": "Diego Maradona's 'Hand of God' goal in 1986 came against…",
+   "answer": "England",
+   "wrong": [
+    "West Germany",
+    "Belgium",
+    "Italy"
+   ]
+  },
+  {
+   "id": "q028",
+   "topic": "World Cup",
+   "question": "Zinedine Zidane was sent off in the 2006 final against…",
+   "answer": "Italy",
+   "wrong": [
+    "Brazil",
+    "Portugal",
+    "Germany"
+   ]
+  },
+  {
+   "id": "q029",
+   "topic": "Euros & Copa",
+   "question": "Which nation surprised everyone by winning Euro 2004?",
+   "answer": "Greece",
+   "wrong": [
+    "Portugal",
+    "Czech Republic",
+    "Denmark"
+   ]
+  },
+  {
+   "id": "q030",
+   "topic": "Euros & Copa",
+   "question": "Who won Euro 2016?",
+   "answer": "Portugal",
+   "wrong": [
+    "France",
+    "Germany",
+    "Wales"
+   ]
+  },
+  {
+   "id": "q031",
+   "topic": "Euros & Copa",
+   "question": "Who won Euro 2024 in Germany?",
+   "answer": "Spain",
+   "wrong": [
+    "England",
+    "France",
+    "Netherlands"
+   ]
+  },
+  {
+   "id": "q032",
+   "topic": "Euros & Copa",
+   "question": "Which nation has the most Copa América titles (as of 2024)?",
+   "answer": "Argentina",
+   "wrong": [
+    "Uruguay",
+    "Brazil",
+    "Chile"
+   ]
+  },
+  {
+   "id": "q033",
+   "topic": "Africa",
+   "question": "Which nation has won the Africa Cup of Nations the most times?",
+   "answer": "Egypt",
+   "wrong": [
+    "Cameroon",
+    "Ghana",
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "q034",
+   "topic": "Africa",
+   "question": "Who won the AFCON played in early 2024 in Ivory Coast?",
+   "answer": "Ivory Coast",
+   "wrong": [
+    "Nigeria",
+    "Senegal",
+    "South Africa"
+   ]
+  },
+  {
+   "id": "q035",
+   "topic": "Africa",
+   "question": "Mohamed Salah plays for which national team?",
+   "answer": "Egypt",
+   "wrong": [
+    "Morocco",
+    "Tunisia",
+    "Algeria"
+   ]
+  },
+  {
+   "id": "q036",
+   "topic": "Legends",
+   "question": "Who has won the most Ballon d'Or awards?",
+   "answer": "Lionel Messi",
+   "wrong": [
+    "Cristiano Ronaldo",
+    "Michel Platini",
+    "Johan Cruyff"
+   ]
+  },
+  {
+   "id": "q037",
+   "topic": "Legends",
+   "question": "Which player is most linked with 'Total Football' and the Netherlands of the 1970s?",
+   "answer": "Johan Cruyff",
+   "wrong": [
+    "Marco van Basten",
+    "Ruud Gullit",
+    "Dennis Bergkamp"
+   ]
+  },
+  {
+   "id": "q038",
+   "topic": "Legends",
+   "question": "Eusébio starred for which national team?",
+   "answer": "Portugal",
+   "wrong": [
+    "Brazil",
+    "Spain",
+    "Mozambique"
+   ]
+  },
+  {
+   "id": "q039",
+   "topic": "Legends",
+   "question": "Lionel Messi left Barcelona in 2021 to join…",
+   "answer": "Paris Saint-Germain",
+   "wrong": [
+    "Inter Miami",
+    "Manchester City",
+    "Juventus"
+   ]
+  },
+  {
+   "id": "q040",
+   "topic": "Legends",
+   "question": "Erling Haaland plays for which national team?",
+   "answer": "Norway",
+   "wrong": [
+    "Denmark",
+    "Sweden",
+    "Iceland"
+   ]
+  }
+ ],
+ "lists": [
+  {
+   "id": "l01",
+   "title": "Nations that have won the men's World Cup (to 2022)",
+   "categories": [
+    "worldcup",
+    "country",
+    "trophies"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Brazil",
+     "aliases": [
+      "Brésil"
+     ],
+     "points": null
+    },
+    {
+     "name": "Germany",
+     "aliases": [
+      "West Germany",
+      "Allemagne",
+      "Allemagne de l'Ouest",
+      "RFA"
+     ],
+     "points": null
+    },
+    {
+     "name": "Italy",
+     "aliases": [
+      "Italie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Argentina",
+     "aliases": [
+      "Argentine"
+     ],
+     "points": null
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Uruguay",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "Angleterre"
+     ],
+     "points": null
+    },
+    {
+     "name": "Spain",
+     "aliases": [
+      "Espagne"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l02",
+   "title": "Clubs that have won the Premier League (to 2024–25)",
+   "categories": [
+    "league",
+    "trophies"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Manchester United",
+     "aliases": [
+      "Man United",
+      "Man Utd",
+      "United"
+     ],
+     "points": null
+    },
+    {
+     "name": "Blackburn Rovers",
+     "aliases": [
+      "Blackburn"
+     ],
+     "points": null
+    },
+    {
+     "name": "Arsenal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Chelsea",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Manchester City",
+     "aliases": [
+      "Man City",
+      "City"
+     ],
+     "points": null
+    },
+    {
+     "name": "Leicester City",
+     "aliases": [
+      "Leicester"
+     ],
+     "points": null
+    },
+    {
+     "name": "Liverpool",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l03",
+   "title": "Countries that hosted a men's World Cup (1930–2022)",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": "Last time they hosted: 1994 or later = 1, 1970 to 1990 = 2, before 1970 = 3",
+   "answers": [
+    {
+     "name": "Uruguay",
+     "aliases": [],
+     "points": 3
+    },
+    {
+     "name": "Italy",
+     "aliases": [
+      "Italie"
+     ],
+     "points": 2
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "points": 1
+    },
+    {
+     "name": "Brazil",
+     "aliases": [
+      "Brésil"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [
+      "Suisse"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Sweden",
+     "aliases": [
+      "Suède"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Chile",
+     "aliases": [
+      "Chili"
+     ],
+     "points": 3
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "Angleterre"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Mexico",
+     "aliases": [
+      "Mexique"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Germany",
+     "aliases": [
+      "West Germany",
+      "Allemagne",
+      "Allemagne de l'Ouest",
+      "RFA"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Argentina",
+     "aliases": [
+      "Argentine"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Spain",
+     "aliases": [
+      "Espagne"
+     ],
+     "points": 2
+    },
+    {
+     "name": "United States",
+     "aliases": [
+      "USA",
+      "US",
+      "America",
+      "États-Unis"
+     ],
+     "points": 1
+    },
+    {
+     "name": "South Korea",
+     "aliases": [
+      "Korea",
+      "Corée du Sud"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Japan",
+     "aliases": [
+      "Japon"
+     ],
+     "points": 1
+    },
+    {
+     "name": "South Africa",
+     "aliases": [
+      "Afrique du Sud"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Russia",
+     "aliases": [
+      "Russie"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Qatar",
+     "aliases": [],
+     "points": 1
+    }
+   ],
+   "traps": [
+    "Portugal",
+    "Netherlands"
+   ]
+  },
+  {
+   "id": "l04",
+   "title": "Nations that have won the Euros (to 2024)",
+   "categories": [
+    "country",
+    "trophies"
+   ],
+   "pointsRule": "Euros won: 3 or more = 1, two = 2, one = 3",
+   "answers": [
+    {
+     "name": "Spain",
+     "aliases": [
+      "Espagne"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Germany",
+     "aliases": [
+      "West Germany",
+      "Allemagne",
+      "Allemagne de l'Ouest",
+      "RFA"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Italy",
+     "aliases": [
+      "Italie"
+     ],
+     "points": 2
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "points": 2
+    },
+    {
+     "name": "Soviet Union",
+     "aliases": [
+      "USSR",
+      "Union soviétique",
+      "URSS"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Czechoslovakia",
+     "aliases": [
+      "Tchécoslovaquie"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "Pays-Bas",
+      "Hollande"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Denmark",
+     "aliases": [
+      "Danemark"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Greece",
+     "aliases": [
+      "Grèce"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Portugal",
+     "aliases": [],
+     "points": 3
+    }
+   ],
+   "traps": [
+    "England",
+    "Croatia"
+   ]
+  },
+  {
+   "id": "l05",
+   "title": "Clubs Zlatan Ibrahimović played for",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Malmö",
+     "aliases": [
+      "Malmo",
+      "Malmo FF"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ajax",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Juventus",
+     "aliases": [
+      "Juve"
+     ],
+     "points": null
+    },
+    {
+     "name": "Inter",
+     "aliases": [
+      "Inter Milan",
+      "Internazionale"
+     ],
+     "points": null
+    },
+    {
+     "name": "Barcelona",
+     "aliases": [
+      "Barca"
+     ],
+     "points": null
+    },
+    {
+     "name": "AC Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paris Saint-Germain",
+     "aliases": [
+      "PSG",
+      "Paris"
+     ],
+     "points": null
+    },
+    {
+     "name": "Manchester United",
+     "aliases": [
+      "Man United",
+      "Man Utd"
+     ],
+     "points": null
+    },
+    {
+     "name": "LA Galaxy",
+     "aliases": [
+      "Galaxy",
+      "Los Angeles Galaxy"
+     ],
+     "points": null
+    }
+   ],
+   "traps": [
+    "Real Madrid",
+    "Chelsea"
+   ]
+  },
+  {
+   "id": "l06",
+   "title": "Clubs that have won the European Cup / Champions League (to 2025)",
+   "categories": [
+    "trophies"
+   ],
+   "pointsRule": "European Cups won: 3 or more = 1, two = 2, one = 3",
+   "answers": [
+    {
+     "name": "Real Madrid",
+     "aliases": [],
+     "points": 1
+    },
+    {
+     "name": "Benfica",
+     "aliases": [],
+     "points": 2
+    },
+    {
+     "name": "AC Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Inter",
+     "aliases": [
+      "Inter Milan",
+      "Internazionale"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Celtic",
+     "aliases": [],
+     "points": 3
+    },
+    {
+     "name": "Manchester United",
+     "aliases": [
+      "Man United",
+      "Man Utd"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Feyenoord",
+     "aliases": [],
+     "points": 3
+    },
+    {
+     "name": "Ajax",
+     "aliases": [],
+     "points": 1
+    },
+    {
+     "name": "Bayern Munich",
+     "aliases": [
+      "Bayern"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Liverpool",
+     "aliases": [],
+     "points": 1
+    },
+    {
+     "name": "Nottingham Forest",
+     "aliases": [
+      "Forest"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Aston Villa",
+     "aliases": [],
+     "points": 3
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [
+      "Hamburger SV",
+      "HSV"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Juventus",
+     "aliases": [
+      "Juve"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Steaua Bucharest",
+     "aliases": [
+      "Steaua",
+      "FCSB"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Porto",
+     "aliases": [
+      "FC Porto"
+     ],
+     "points": 2
+    },
+    {
+     "name": "PSV",
+     "aliases": [
+      "PSV Eindhoven"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Red Star Belgrade",
+     "aliases": [
+      "Red Star",
+      "Crvena Zvezda"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Barcelona",
+     "aliases": [
+      "Barca"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Marseille",
+     "aliases": [
+      "Olympique de Marseille",
+      "OM"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Borussia Dortmund",
+     "aliases": [
+      "Dortmund",
+      "BVB"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Chelsea",
+     "aliases": [],
+     "points": 2
+    },
+    {
+     "name": "Manchester City",
+     "aliases": [
+      "Man City"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Paris Saint-Germain",
+     "aliases": [
+      "PSG",
+      "Paris"
+     ],
+     "points": 3
+    }
+   ],
+   "traps": [
+    "Arsenal",
+    "Atlético Madrid"
+   ]
+  },
+  {
+   "id": "l07",
+   "title": "Nations that have won AFCON (to the 2023 edition)",
+   "categories": [
+    "country",
+    "trophies"
+   ],
+   "pointsRule": "AFCON titles: 3 or more = 1, two = 2, one = 3",
+   "answers": [
+    {
+     "name": "Egypt",
+     "aliases": [
+      "Égypte"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Cameroon",
+     "aliases": [
+      "Cameroun"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Ghana",
+     "aliases": [],
+     "points": 1
+    },
+    {
+     "name": "Nigeria",
+     "aliases": [
+      "Nigéria"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Ivory Coast",
+     "aliases": [
+      "Cote d'Ivoire",
+      "Côte d'Ivoire"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Algeria",
+     "aliases": [
+      "Algérie"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Senegal",
+     "aliases": [
+      "Sénégal"
+     ],
+     "points": 3
+    },
+    {
+     "name": "DR Congo",
+     "aliases": [
+      "Zaire",
+      "Congo DR",
+      "DRC",
+      "RD Congo",
+      "République démocratique du Congo"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Zambia",
+     "aliases": [
+      "Zambie"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Tunisia",
+     "aliases": [
+      "Tunisie"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Morocco",
+     "aliases": [
+      "Maroc"
+     ],
+     "points": 3
+    },
+    {
+     "name": "South Africa",
+     "aliases": [
+      "Afrique du Sud"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Sudan",
+     "aliases": [
+      "Soudan"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Ethiopia",
+     "aliases": [
+      "Éthiopie"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Congo",
+     "aliases": [
+      "Republic of Congo",
+      "Congo-Brazzaville"
+     ],
+     "points": 3
+    }
+   ],
+   "traps": [
+    "Mali",
+    "Burkina Faso"
+   ]
+  },
+  {
+   "id": "l08",
+   "title": "Ballon d'Or winners from 2000 to 2024",
+   "categories": [
+    "trophies"
+   ],
+   "pointsRule": "Most recent win: 2010 or later = 1, 2005 to 2009 = 2, 2000 to 2004 = 3",
+   "answers": [
+    {
+     "name": "Luís Figo",
+     "aliases": [
+      "Figo"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Michael Owen",
+     "aliases": [
+      "Owen"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Ronaldo Nazário",
+     "aliases": [
+      "Ronaldo",
+      "R9",
+      "Ronaldo Nazario"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Pavel Nedvěd",
+     "aliases": [
+      "Nedved"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Andriy Shevchenko",
+     "aliases": [
+      "Shevchenko"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Ronaldinho",
+     "aliases": [],
+     "points": 2
+    },
+    {
+     "name": "Fabio Cannavaro",
+     "aliases": [
+      "Cannavaro"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Kaká",
+     "aliases": [
+      "Kaka"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Cristiano Ronaldo",
+     "aliases": [
+      "Cristiano",
+      "CR7"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Lionel Messi",
+     "aliases": [
+      "Messi"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Luka Modrić",
+     "aliases": [
+      "Modric"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Karim Benzema",
+     "aliases": [
+      "Benzema"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Rodri",
+     "aliases": [
+      "Rodrigo Hernandez"
+     ],
+     "points": 1
+    }
+   ],
+   "traps": [
+    "Xavi",
+    "Andrés Iniesta"
+   ]
+  },
+  {
+   "id": "l09",
+   "title": "Clubs that have won La Liga",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": "League titles: 3 or more = 1, two = 2, one = 3",
+   "answers": [
+    {
+     "name": "Real Madrid",
+     "aliases": [],
+     "points": 1
+    },
+    {
+     "name": "Barcelona",
+     "aliases": [
+      "Barca"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Atlético Madrid",
+     "aliases": [
+      "Atletico",
+      "Atleti"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Athletic Bilbao",
+     "aliases": [
+      "Athletic Club",
+      "Bilbao"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Valencia",
+     "aliases": [],
+     "points": 1
+    },
+    {
+     "name": "Real Sociedad",
+     "aliases": [],
+     "points": 2
+    },
+    {
+     "name": "Deportivo La Coruña",
+     "aliases": [
+      "Deportivo",
+      "Depor"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Sevilla",
+     "aliases": [],
+     "points": 3
+    },
+    {
+     "name": "Real Betis",
+     "aliases": [
+      "Betis"
+     ],
+     "points": 3
+    }
+   ],
+   "traps": [
+    "Villarreal",
+    "Espanyol"
+   ]
+  },
+  {
+   "id": "l10",
+   "title": "Clubs that have won the Bundesliga",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": "Bundesliga titles: 3 or more = 1, two = 2, one = 3",
+   "answers": [
+    {
+     "name": "Bayern Munich",
+     "aliases": [
+      "Bayern"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Borussia Dortmund",
+     "aliases": [
+      "Dortmund",
+      "BVB"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Borussia Mönchengladbach",
+     "aliases": [
+      "Gladbach",
+      "Monchengladbach"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Werder Bremen",
+     "aliases": [
+      "Bremen"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [
+      "Hamburger SV",
+      "HSV"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Stuttgart",
+     "aliases": [
+      "VfB Stuttgart"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Köln",
+     "aliases": [
+      "Koln",
+      "Cologne",
+      "FC Koln"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Kaiserslautern",
+     "aliases": [],
+     "points": 2
+    },
+    {
+     "name": "Wolfsburg",
+     "aliases": [
+      "VfL Wolfsburg"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Bayer Leverkusen",
+     "aliases": [
+      "Leverkusen"
+     ],
+     "points": 3
+    },
+    {
+     "name": "1860 Munich",
+     "aliases": [
+      "1860"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Nürnberg",
+     "aliases": [
+      "Nurnberg",
+      "Nuremberg"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Eintracht Braunschweig",
+     "aliases": [
+      "Braunschweig"
+     ],
+     "points": 3
+    }
+   ],
+   "traps": [
+    "Schalke 04",
+    "Eintracht Frankfurt"
+   ]
+  },
+  {
+   "id": "l11",
+   "title": "Nations at Euro 2024",
+   "categories": [
+    "country"
+   ],
+   "pointsRule": "How far they went: quarter-finals or better = 1, last 16 = 2, out in the groups = 3",
+   "answers": [
+    {
+     "name": "Germany",
+     "aliases": [
+      "Allemagne",
+      "Allemagne de l'Ouest",
+      "RFA"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Scotland",
+     "aliases": [
+      "Écosse"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Hungary",
+     "aliases": [
+      "Hongrie"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [
+      "Suisse"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Spain",
+     "aliases": [
+      "Espagne"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Croatia",
+     "aliases": [
+      "Croatie"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Italy",
+     "aliases": [
+      "Italie"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Albania",
+     "aliases": [
+      "Albanie"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Slovenia",
+     "aliases": [
+      "Slovénie"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Denmark",
+     "aliases": [
+      "Danemark"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Serbia",
+     "aliases": [
+      "Serbie"
+     ],
+     "points": 3
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "Angleterre"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Poland",
+     "aliases": [
+      "Pologne"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "Pays-Bas",
+      "Hollande"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Austria",
+     "aliases": [
+      "Autriche"
+     ],
+     "points": 2
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "points": 1
+    },
+    {
+     "name": "Belgium",
+     "aliases": [
+      "Belgique"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Slovakia",
+     "aliases": [
+      "Slovaquie"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Romania",
+     "aliases": [
+      "Roumanie"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Ukraine",
+     "aliases": [],
+     "points": 3
+    },
+    {
+     "name": "Turkey",
+     "aliases": [
+      "Turkiye",
+      "Turquie"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Georgia",
+     "aliases": [
+      "Géorgie"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Portugal",
+     "aliases": [],
+     "points": 1
+    },
+    {
+     "name": "Czech Republic",
+     "aliases": [
+      "Czechia",
+      "République tchèque",
+      "Tchéquie"
+     ],
+     "points": 3
+    }
+   ],
+   "traps": [
+    "Wales",
+    "Norway"
+   ]
+  },
+  {
+   "id": "l12",
+   "title": "Ligue 1 champions since 2000",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Monaco",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Nantes",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Lyon",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Bordeaux",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Marseille",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Lille",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Montpellier",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Paris Saint-Germain",
+     "aliases": [
+      "PSG",
+      "Paris"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l13",
+   "title": "FA Cup winners since 2000",
+   "categories": [
+    "trophies"
+   ],
+   "pointsRule": "FA Cups won since 2000: 3 or more = 1, two = 2, one = 3",
+   "answers": [
+    {
+     "name": "Chelsea",
+     "aliases": [],
+     "points": 1
+    },
+    {
+     "name": "Liverpool",
+     "aliases": [],
+     "points": 1
+    },
+    {
+     "name": "Arsenal",
+     "aliases": [],
+     "points": 1
+    },
+    {
+     "name": "Manchester United",
+     "aliases": [
+      "Man United",
+      "Man Utd"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Portsmouth",
+     "aliases": [],
+     "points": 3
+    },
+    {
+     "name": "Manchester City",
+     "aliases": [
+      "Man City"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Wigan Athletic",
+     "aliases": [
+      "Wigan"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Leicester City",
+     "aliases": [
+      "Leicester"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Crystal Palace",
+     "aliases": [
+      "Palace"
+     ],
+     "points": 3
+    }
+   ],
+   "traps": [
+    "Tottenham",
+    "Everton"
+   ]
+  },
+  {
+   "id": "l14",
+   "title": "Nations that have reached a men's World Cup final (to 2022)",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": "World Cup finals reached: 3 or more = 1, two = 2, one = 3",
+   "answers": [
+    {
+     "name": "Uruguay",
+     "aliases": [],
+     "points": 2
+    },
+    {
+     "name": "Argentina",
+     "aliases": [
+      "Argentine"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Italy",
+     "aliases": [
+      "Italie"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Czechoslovakia",
+     "aliases": [
+      "Tchécoslovaquie"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Hungary",
+     "aliases": [
+      "Hongrie"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Brazil",
+     "aliases": [
+      "Brésil"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Germany",
+     "aliases": [
+      "West Germany",
+      "Allemagne",
+      "Allemagne de l'Ouest",
+      "RFA"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Sweden",
+     "aliases": [
+      "Suède"
+     ],
+     "points": 3
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "Angleterre"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "Pays-Bas",
+      "Hollande"
+     ],
+     "points": 1
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "points": 1
+    },
+    {
+     "name": "Spain",
+     "aliases": [
+      "Espagne"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Croatia",
+     "aliases": [
+      "Croatie"
+     ],
+     "points": 3
+    }
+   ],
+   "traps": [
+    "Portugal",
+    "Belgium"
+   ]
+  },
+  {
+   "id": "l15",
+   "title": "Nations at the 2022 World Cup",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": "How far they went: quarter-finals or better = 1, last 16 = 2, out in the groups = 3",
+   "answers": [
+    {
+     "name": "Qatar",
+     "aliases": [],
+     "points": 3
+    },
+    {
+     "name": "Ecuador",
+     "aliases": [
+      "Équateur"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Senegal",
+     "aliases": [
+      "Sénégal"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "Pays-Bas",
+      "Hollande"
+     ],
+     "points": 1
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "Angleterre"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Iran",
+     "aliases": [],
+     "points": 3
+    },
+    {
+     "name": "United States",
+     "aliases": [
+      "USA",
+      "US",
+      "America",
+      "États-Unis"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Wales",
+     "aliases": [
+      "Pays de Galles"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Argentina",
+     "aliases": [
+      "Argentine"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Saudi Arabia",
+     "aliases": [
+      "Arabie saoudite"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Mexico",
+     "aliases": [
+      "Mexique"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Poland",
+     "aliases": [
+      "Pologne"
+     ],
+     "points": 2
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "points": 1
+    },
+    {
+     "name": "Australia",
+     "aliases": [
+      "Australie"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Denmark",
+     "aliases": [
+      "Danemark"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Tunisia",
+     "aliases": [
+      "Tunisie"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Spain",
+     "aliases": [
+      "Espagne"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Costa Rica",
+     "aliases": [],
+     "points": 3
+    },
+    {
+     "name": "Germany",
+     "aliases": [
+      "Allemagne",
+      "Allemagne de l'Ouest",
+      "RFA"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Japan",
+     "aliases": [
+      "Japon"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Belgium",
+     "aliases": [
+      "Belgique"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Canada",
+     "aliases": [],
+     "points": 3
+    },
+    {
+     "name": "Morocco",
+     "aliases": [
+      "Maroc"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Croatia",
+     "aliases": [
+      "Croatie"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Brazil",
+     "aliases": [
+      "Brésil"
+     ],
+     "points": 1
+    },
+    {
+     "name": "Serbia",
+     "aliases": [
+      "Serbie"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [
+      "Suisse"
+     ],
+     "points": 2
+    },
+    {
+     "name": "Cameroon",
+     "aliases": [
+      "Cameroun"
+     ],
+     "points": 3
+    },
+    {
+     "name": "Portugal",
+     "aliases": [],
+     "points": 1
+    },
+    {
+     "name": "Ghana",
+     "aliases": [],
+     "points": 3
+    },
+    {
+     "name": "Uruguay",
+     "aliases": [],
+     "points": 3
+    },
+    {
+     "name": "South Korea",
+     "aliases": [
+      "Korea",
+      "Corée du Sud"
+     ],
+     "points": 2
+    }
+   ],
+   "traps": [
+    "Italy",
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "l16",
+   "title": "Clubs that have won Serie A since 1990",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Napoli",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "AC Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sampdoria",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Juventus",
+     "aliases": [
+      "Juve"
+     ],
+     "points": null
+    },
+    {
+     "name": "Inter",
+     "aliases": [
+      "Inter Milan",
+      "Internazionale"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lazio",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Roma",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  }
+ ],
+ "careers": [
+  {
+   "id": "c01",
+   "player": "Thierry Henry",
+   "aliases": [
+    "Henry"
+   ],
+   "clubs": [
+    "Monaco",
+    "Juventus",
+    "Arsenal",
+    "Barcelona",
+    "New York Red Bulls"
+   ]
+  },
+  {
+   "id": "c02",
+   "player": "Didier Drogba",
+   "aliases": [
+    "Drogba"
+   ],
+   "clubs": [
+    "Le Mans",
+    "Guingamp",
+    "Marseille",
+    "Chelsea",
+    "Shanghai Shenhua",
+    "Galatasaray",
+    "Chelsea",
+    "Montreal Impact",
+    "Phoenix Rising"
+   ]
+  },
+  {
+   "id": "c03",
+   "player": "Andrea Pirlo",
+   "aliases": [
+    "Pirlo"
+   ],
+   "clubs": [
+    "Brescia",
+    "Inter",
+    "Reggina",
+    "AC Milan",
+    "Juventus",
+    "New York City FC"
+   ]
+  },
+  {
+   "id": "c04",
+   "player": "Luis Suárez",
+   "aliases": [
+    "Suarez"
+   ],
+   "clubs": [
+    "Nacional",
+    "Groningen",
+    "Ajax",
+    "Liverpool",
+    "Barcelona",
+    "Atlético Madrid",
+    "Nacional",
+    "Grêmio",
+    "Inter Miami"
+   ]
+  },
+  {
+   "id": "c05",
+   "player": "Samuel Eto'o",
+   "aliases": [
+    "Eto'o",
+    "Etoo"
+   ],
+   "clubs": [
+    "Real Madrid",
+    "Mallorca",
+    "Barcelona",
+    "Inter",
+    "Anzhi Makhachkala",
+    "Chelsea",
+    "Everton",
+    "Sampdoria",
+    "Antalyaspor"
+   ]
+  },
+  {
+   "id": "c06",
+   "player": "Robert Lewandowski",
+   "aliases": [
+    "Lewandowski",
+    "Lewy"
+   ],
+   "clubs": [
+    "Znicz Pruszków",
+    "Lech Poznań",
+    "Borussia Dortmund",
+    "Bayern Munich",
+    "Barcelona"
+   ]
+  },
+  {
+   "id": "c07",
+   "player": "Ronaldo Nazário",
+   "aliases": [
+    "Ronaldo",
+    "R9",
+    "Ronaldo Nazario"
+   ],
+   "clubs": [
+    "Cruzeiro",
+    "PSV",
+    "Barcelona",
+    "Inter",
+    "Real Madrid",
+    "AC Milan",
+    "Corinthians"
+   ]
+  },
+  {
+   "id": "c08",
+   "player": "David Beckham",
+   "aliases": [
+    "Beckham"
+   ],
+   "clubs": [
+    "Manchester United",
+    "Preston North End",
+    "Real Madrid",
+    "LA Galaxy",
+    "AC Milan",
+    "Paris Saint-Germain"
+   ]
+  },
+  {
+   "id": "c09",
+   "player": "Gareth Bale",
+   "aliases": [
+    "Bale"
+   ],
+   "clubs": [
+    "Southampton",
+    "Tottenham",
+    "Real Madrid",
+    "Tottenham",
+    "LAFC"
+   ]
+  },
+  {
+   "id": "c10",
+   "player": "Fernando Torres",
+   "aliases": [
+    "Torres"
+   ],
+   "clubs": [
+    "Atlético Madrid",
+    "Liverpool",
+    "Chelsea",
+    "AC Milan",
+    "Atlético Madrid",
+    "Sagan Tosu"
+   ]
+  },
+  {
+   "id": "c11",
+   "player": "Mohamed Salah",
+   "aliases": [
+    "Salah",
+    "Mo Salah"
+   ],
+   "clubs": [
+    "El Mokawloon",
+    "Basel",
+    "Chelsea",
+    "Fiorentina",
+    "Roma",
+    "Liverpool"
+   ]
+  },
+  {
+   "id": "c12",
+   "player": "Wesley Sneijder",
+   "aliases": [
+    "Sneijder"
+   ],
+   "clubs": [
+    "Ajax",
+    "Real Madrid",
+    "Inter",
+    "Galatasaray",
+    "Nice",
+    "Al-Gharafa"
+   ]
+  },
+  {
+   "id": "c13",
+   "player": "Edinson Cavani",
+   "aliases": [
+    "Cavani"
+   ],
+   "clubs": [
+    "Danubio",
+    "Palermo",
+    "Napoli",
+    "Paris Saint-Germain",
+    "Manchester United",
+    "Valencia",
+    "Boca Juniors"
+   ]
+  },
+  {
+   "id": "c14",
+   "player": "Riyad Mahrez",
+   "aliases": [
+    "Mahrez"
+   ],
+   "clubs": [
+    "Quimper",
+    "Le Havre",
+    "Leicester City",
+    "Manchester City",
+    "Al-Ahli"
+   ]
+  },
+  {
+   "id": "c15",
+   "player": "Sadio Mané",
+   "aliases": [
+    "Mane"
+   ],
+   "clubs": [
+    "Metz",
+    "Red Bull Salzburg",
+    "Southampton",
+    "Liverpool",
+    "Bayern Munich",
+    "Al Nassr"
+   ]
+  },
+  {
+   "id": "c16",
+   "player": "Achraf Hakimi",
+   "aliases": [
+    "Hakimi"
+   ],
+   "clubs": [
+    "Real Madrid",
+    "Borussia Dortmund",
+    "Inter",
+    "Paris Saint-Germain"
+   ]
+  }
+ ],
+ "players": [
+  "Lionel Messi",
+  "Cristiano Ronaldo",
+  "Kylian Mbappé",
+  "Erling Haaland",
+  "Neymar",
+  "Mohamed Salah",
+  "Kevin De Bruyne",
+  "Luka Modrić",
+  "Robert Lewandowski",
+  "Harry Kane",
+  "Jude Bellingham",
+  "Vinícius Júnior",
+  "Virgil van Dijk",
+  "Karim Benzema",
+  "Antoine Griezmann",
+  "Son Heung-min",
+  "Sadio Mané",
+  "Riyad Mahrez",
+  "Achraf Hakimi",
+  "Lamine Yamal",
+  "Pedri",
+  "Bukayo Saka",
+  "Rodri",
+  "Thibaut Courtois",
+  "Manuel Neuer",
+  "Sergio Ramos",
+  "Toni Kroos",
+  "Luis Suárez",
+  "Zlatan Ibrahimović",
+  "Gareth Bale",
+  "Andrés Iniesta",
+  "Xavi",
+  "Wayne Rooney",
+  "Steven Gerrard",
+  "Frank Lampard",
+  "Thierry Henry",
+  "Zinedine Zidane",
+  "Ronaldinho",
+  "Ronaldo Nazário",
+  "Kaká",
+  "David Beckham",
+  "Paolo Maldini",
+  "Andrea Pirlo",
+  "Francesco Totti",
+  "Gianluigi Buffon",
+  "Didier Drogba",
+  "Samuel Eto'o",
+  "Yaya Touré",
+  "Wesley Sneijder",
+  "Arjen Robben",
+  "Franck Ribéry",
+  "Johan Cruyff",
+  "Pelé",
+  "Diego Maradona",
+  "Eusébio",
+  "Franz Beckenbauer",
+  "Michel Platini",
+  "Roberto Baggio",
+  "Fernando Torres",
+  "Mesut Özil",
+  "Eden Hazard",
+  "N'Golo Kanté",
+  "Paul Pogba",
+  "Alisson",
+  "Marcus Rashford",
+  "Phil Foden",
+  "Declan Rice",
+  "Victor Osimhen",
+  "Jamal Musiala",
+  "Florian Wirtz",
+  "Raphinha",
+  "Federico Valverde",
+  "Bruno Fernandes",
+  "Casemiro",
+  "Iker Casillas",
+  "Carles Puyol",
+  "Rio Ferdinand",
+  "John Terry",
+  "Cesc Fàbregas",
+  "Alessandro Del Piero",
+  "Raúl",
+  "Luís Figo",
+  "Rivaldo",
+  "Roberto Carlos",
+  "Cafu",
+  "George Weah",
+  "Hakim Ziyech",
+  "Yassine Bounou",
+  "Edinson Cavani",
+  "Sergio Agüero"
+ ],
+ "matches": [
+  {
+   "id": "m01",
+   "competition": "World Cup semi-final",
+   "home": "Brazil",
+   "away": "Germany",
+   "homeGoals": 1,
+   "awayGoals": 7,
+   "year": 2014,
+   "note": "",
+   "theme": "World Cup"
+  },
+  {
+   "id": "m02",
+   "competition": "Champions League final in Istanbul",
+   "home": "Liverpool",
+   "away": "AC Milan",
+   "homeGoals": 3,
+   "awayGoals": 3,
+   "year": 2005,
+   "note": "Liverpool won on penalties after being 3–0 down",
+   "theme": "Champions League"
+  },
+  {
+   "id": "m03",
+   "competition": "Champions League final",
+   "home": "Manchester United",
+   "away": "Bayern Munich",
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "year": 1999,
+   "note": "Two goals in stoppage time",
+   "theme": "Champions League"
+  },
+  {
+   "id": "m04",
+   "competition": "World Cup final",
+   "home": "Argentina",
+   "away": "France",
+   "homeGoals": 3,
+   "awayGoals": 3,
+   "year": 2022,
+   "note": "After extra time. Argentina won on penalties",
+   "theme": "World Cup"
+  },
+  {
+   "id": "m05",
+   "competition": "World Cup final",
+   "home": "Spain",
+   "away": "Netherlands",
+   "homeGoals": 1,
+   "awayGoals": 0,
+   "year": 2010,
+   "note": "Iniesta scored in extra time",
+   "theme": "World Cup"
+  },
+  {
+   "id": "m06",
+   "competition": "World Cup final",
+   "home": "Italy",
+   "away": "France",
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "year": 2006,
+   "note": "Italy won on penalties",
+   "theme": "World Cup"
+  },
+  {
+   "id": "m07",
+   "competition": "World Cup final",
+   "home": "France",
+   "away": "Brazil",
+   "homeGoals": 3,
+   "awayGoals": 0,
+   "year": 1998,
+   "note": "",
+   "theme": "World Cup"
+  },
+  {
+   "id": "m08",
+   "competition": "Champions League last 16, second leg",
+   "home": "Barcelona",
+   "away": "Paris Saint-Germain",
+   "homeGoals": 6,
+   "awayGoals": 1,
+   "year": 2017,
+   "note": "Barcelona had lost the first leg 4–0",
+   "theme": "Champions League"
+  },
+  {
+   "id": "m09",
+   "competition": "Champions League semi-final, second leg",
+   "home": "Liverpool",
+   "away": "Barcelona",
+   "homeGoals": 4,
+   "awayGoals": 0,
+   "year": 2019,
+   "note": "Liverpool had lost the first leg 3–0",
+   "theme": "Champions League"
+  },
+  {
+   "id": "m10",
+   "competition": "Champions League quarter-final in Lisbon",
+   "home": "Barcelona",
+   "away": "Bayern Munich",
+   "homeGoals": 2,
+   "awayGoals": 8,
+   "year": 2020,
+   "note": "",
+   "theme": "Champions League"
+  },
+  {
+   "id": "m11",
+   "competition": "Premier League, final day",
+   "home": "Manchester City",
+   "away": "QPR",
+   "homeGoals": 3,
+   "awayGoals": 2,
+   "year": 2012,
+   "note": "Agüero's last-minute title winner",
+   "theme": "League classics"
+  },
+  {
+   "id": "m12",
+   "competition": "Premier League",
+   "home": "Manchester United",
+   "away": "Arsenal",
+   "homeGoals": 8,
+   "awayGoals": 2,
+   "year": 2011,
+   "note": "",
+   "theme": "League classics"
+  },
+  {
+   "id": "m13",
+   "competition": "Euro final",
+   "home": "Portugal",
+   "away": "France",
+   "homeGoals": 1,
+   "awayGoals": 0,
+   "year": 2016,
+   "note": "Éder scored in extra time",
+   "theme": "Euros"
+  },
+  {
+   "id": "m14",
+   "competition": "Euro final",
+   "home": "Greece",
+   "away": "Portugal",
+   "homeGoals": 1,
+   "awayGoals": 0,
+   "year": 2004,
+   "note": "",
+   "theme": "Euros"
+  },
+  {
+   "id": "m15",
+   "competition": "World Cup quarter-final",
+   "home": "Argentina",
+   "away": "England",
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "year": 1986,
+   "note": "The Hand of God game",
+   "theme": "World Cup"
+  },
+  {
+   "id": "m16",
+   "competition": "World Cup final",
+   "home": "Brazil",
+   "away": "Italy",
+   "homeGoals": 4,
+   "awayGoals": 1,
+   "year": 1970,
+   "note": "",
+   "theme": "World Cup"
+  },
+  {
+   "id": "m17",
+   "competition": "Champions League final",
+   "home": "Manchester City",
+   "away": "Inter",
+   "homeGoals": 1,
+   "awayGoals": 0,
+   "year": 2023,
+   "note": "",
+   "theme": "Champions League"
+  },
+  {
+   "id": "m18",
+   "competition": "Euro final",
+   "home": "Spain",
+   "away": "England",
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "year": 2024,
+   "note": "",
+   "theme": "Euros"
+  },
+  {
+   "id": "m19",
+   "competition": "Euro final at Wembley",
+   "home": "Italy",
+   "away": "England",
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "year": 2021,
+   "note": "Italy won on penalties",
+   "theme": "Euros"
+  },
+  {
+   "id": "m20",
+   "competition": "World Cup final",
+   "home": "Germany",
+   "away": "Argentina",
+   "homeGoals": 1,
+   "awayGoals": 0,
+   "year": 2014,
+   "note": "Götze scored in extra time",
+   "theme": "World Cup"
+  },
+  {
+   "id": "m21",
+   "competition": "World Cup final",
+   "home": "France",
+   "away": "Croatia",
+   "homeGoals": 4,
+   "awayGoals": 2,
+   "year": 2018,
+   "note": "",
+   "theme": "World Cup"
+  },
+  {
+   "id": "m22",
+   "competition": "Champions League final in Munich",
+   "home": "Chelsea",
+   "away": "Bayern Munich",
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "year": 2012,
+   "note": "Chelsea won on penalties",
+   "theme": "Champions League"
+  },
+  {
+   "id": "m23",
+   "competition": "World Cup final",
+   "home": "Brazil",
+   "away": "Germany",
+   "homeGoals": 2,
+   "awayGoals": 0,
+   "year": 2002,
+   "note": "",
+   "theme": "World Cup"
+  },
+  {
+   "id": "m24",
+   "competition": "Champions League final in Moscow",
+   "home": "Manchester United",
+   "away": "Chelsea",
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "year": 2008,
+   "note": "United won on penalties",
+   "theme": "Champions League"
+  },
+  {
+   "id": "m25",
+   "competition": "Champions League final",
+   "home": "Paris Saint-Germain",
+   "away": "Inter",
+   "homeGoals": 5,
+   "awayGoals": 0,
+   "year": 2025,
+   "note": "",
+   "theme": "Champions League"
+  },
+  {
+   "id": "m26",
+   "competition": "La Liga at the Bernabéu",
+   "home": "Real Madrid",
+   "away": "Barcelona",
+   "homeGoals": 2,
+   "awayGoals": 6,
+   "year": 2009,
+   "note": "",
+   "theme": "League classics"
+  },
+  {
+   "id": "m27",
+   "competition": "World Cup group stage",
+   "home": "Saudi Arabia",
+   "away": "Argentina",
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "year": 2022,
+   "note": "",
+   "theme": "World Cup"
+  }
+ ]
+}
