@@ -15,7 +15,7 @@
   {
    "id": "league",
    "name": "League",
-   "description": "Domestic league champions"
+   "description": "Leagues: champions, clubs, top scorers"
   },
   {
    "id": "worldcup",
@@ -2194,6 +2194,3231 @@
     }
    ],
    "traps": []
+  },
+  {
+   "id": "l17",
+   "title": "Premier League Golden Boot winners, 2009–10 to 2024–25",
+   "categories": [
+    "league",
+    "trophies"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Didier Drogba",
+     "aliases": [
+      "Drogba"
+     ],
+     "points": null
+    },
+    {
+     "name": "Dimitar Berbatov",
+     "aliases": [
+      "Berbatov"
+     ],
+     "points": null
+    },
+    {
+     "name": "Carlos Tevez",
+     "aliases": [
+      "Tevez"
+     ],
+     "points": null
+    },
+    {
+     "name": "Robin van Persie",
+     "aliases": [
+      "Van Persie",
+      "RVP"
+     ],
+     "points": null
+    },
+    {
+     "name": "Luis Suárez",
+     "aliases": [
+      "Suarez"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sergio Agüero",
+     "aliases": [
+      "Aguero",
+      "Kun Aguero"
+     ],
+     "points": null
+    },
+    {
+     "name": "Harry Kane",
+     "aliases": [
+      "Kane"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mohamed Salah",
+     "aliases": [
+      "Salah",
+      "Mo Salah"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sadio Mané",
+     "aliases": [
+      "Mane"
+     ],
+     "points": null
+    },
+    {
+     "name": "Pierre-Emerick Aubameyang",
+     "aliases": [
+      "Aubameyang"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jamie Vardy",
+     "aliases": [
+      "Vardy"
+     ],
+     "points": null
+    },
+    {
+     "name": "Son Heung-min",
+     "aliases": [
+      "Son",
+      "Heung-min Son"
+     ],
+     "points": null
+    },
+    {
+     "name": "Erling Haaland",
+     "aliases": [
+      "Haaland"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l18",
+   "title": "Premier League clubs in 2024–25",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Arsenal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Aston Villa",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Bournemouth",
+     "aliases": [
+      "AFC Bournemouth"
+     ],
+     "points": null
+    },
+    {
+     "name": "Brentford",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Brighton",
+     "aliases": [
+      "Brighton & Hove Albion",
+      "Brighton and Hove Albion"
+     ],
+     "points": null
+    },
+    {
+     "name": "Chelsea",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Crystal Palace",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Everton",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Fulham",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Ipswich Town",
+     "aliases": [
+      "Ipswich"
+     ],
+     "points": null
+    },
+    {
+     "name": "Leicester City",
+     "aliases": [
+      "Leicester"
+     ],
+     "points": null
+    },
+    {
+     "name": "Liverpool",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Manchester City",
+     "aliases": [
+      "Man City",
+      "City"
+     ],
+     "points": null
+    },
+    {
+     "name": "Manchester United",
+     "aliases": [
+      "Man United",
+      "Man Utd",
+      "United"
+     ],
+     "points": null
+    },
+    {
+     "name": "Newcastle United",
+     "aliases": [
+      "Newcastle"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nottingham Forest",
+     "aliases": [
+      "Forest",
+      "Nottm Forest"
+     ],
+     "points": null
+    },
+    {
+     "name": "Southampton",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Tottenham",
+     "aliases": [
+      "Tottenham Hotspur",
+      "Spurs"
+     ],
+     "points": null
+    },
+    {
+     "name": "West Ham",
+     "aliases": [
+      "West Ham United"
+     ],
+     "points": null
+    },
+    {
+     "name": "Wolves",
+     "aliases": [
+      "Wolverhampton",
+      "Wolverhampton Wanderers"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l19",
+   "title": "La Liga clubs in 2024–25",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Alavés",
+     "aliases": [
+      "Alaves",
+      "Deportivo Alavés"
+     ],
+     "points": null
+    },
+    {
+     "name": "Athletic Club",
+     "aliases": [
+      "Athletic Bilbao",
+      "Bilbao"
+     ],
+     "points": null
+    },
+    {
+     "name": "Atlético Madrid",
+     "aliases": [
+      "Atletico Madrid",
+      "Atletico",
+      "Atleti"
+     ],
+     "points": null
+    },
+    {
+     "name": "Barcelona",
+     "aliases": [
+      "Barça",
+      "Barca",
+      "FC Barcelona"
+     ],
+     "points": null
+    },
+    {
+     "name": "Celta Vigo",
+     "aliases": [
+      "Celta"
+     ],
+     "points": null
+    },
+    {
+     "name": "Espanyol",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Getafe",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Girona",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Las Palmas",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Leganés",
+     "aliases": [
+      "Leganes"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mallorca",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Osasuna",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Rayo Vallecano",
+     "aliases": [
+      "Rayo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Real Betis",
+     "aliases": [
+      "Betis"
+     ],
+     "points": null
+    },
+    {
+     "name": "Real Madrid",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Real Sociedad",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Sevilla",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Valencia",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Valladolid",
+     "aliases": [
+      "Real Valladolid"
+     ],
+     "points": null
+    },
+    {
+     "name": "Villarreal",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l20",
+   "title": "Serie A clubs in 2024–25",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Atalanta",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Bologna",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Cagliari",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Como",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Empoli",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Fiorentina",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Genoa",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Hellas Verona",
+     "aliases": [
+      "Verona"
+     ],
+     "points": null
+    },
+    {
+     "name": "Inter",
+     "aliases": [
+      "Inter Milan",
+      "Internazionale"
+     ],
+     "points": null
+    },
+    {
+     "name": "Juventus",
+     "aliases": [
+      "Juve"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lazio",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Lecce",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "AC Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "points": null
+    },
+    {
+     "name": "Monza",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Napoli",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Parma",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Roma",
+     "aliases": [
+      "AS Roma"
+     ],
+     "points": null
+    },
+    {
+     "name": "Torino",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Udinese",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Venezia",
+     "aliases": [
+      "Venice"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l21",
+   "title": "Bundesliga clubs in 2024–25",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Augsburg",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Bayer Leverkusen",
+     "aliases": [
+      "Leverkusen"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bayern Munich",
+     "aliases": [
+      "Bayern",
+      "Bayern München"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bochum",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Borussia Dortmund",
+     "aliases": [
+      "Dortmund",
+      "BVB"
+     ],
+     "points": null
+    },
+    {
+     "name": "Borussia Mönchengladbach",
+     "aliases": [
+      "Gladbach",
+      "Monchengladbach",
+      "Mönchengladbach"
+     ],
+     "points": null
+    },
+    {
+     "name": "Eintracht Frankfurt",
+     "aliases": [
+      "Frankfurt"
+     ],
+     "points": null
+    },
+    {
+     "name": "Freiburg",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Heidenheim",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Hoffenheim",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Holstein Kiel",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Mainz",
+     "aliases": [
+      "Mainz 05"
+     ],
+     "points": null
+    },
+    {
+     "name": "RB Leipzig",
+     "aliases": [
+      "Leipzig"
+     ],
+     "points": null
+    },
+    {
+     "name": "St. Pauli",
+     "aliases": [
+      "St Pauli"
+     ],
+     "points": null
+    },
+    {
+     "name": "Stuttgart",
+     "aliases": [
+      "VfB Stuttgart"
+     ],
+     "points": null
+    },
+    {
+     "name": "Union Berlin",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Werder Bremen",
+     "aliases": [
+      "Bremen"
+     ],
+     "points": null
+    },
+    {
+     "name": "Wolfsburg",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l22",
+   "title": "Ligue 1 clubs in 2024–25",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Angers",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Auxerre",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Brest",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Le Havre",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Lens",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Lille",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Lyon",
+     "aliases": [
+      "OL",
+      "Olympique Lyonnais"
+     ],
+     "points": null
+    },
+    {
+     "name": "Marseille",
+     "aliases": [
+      "OM",
+      "Olympique de Marseille"
+     ],
+     "points": null
+    },
+    {
+     "name": "Monaco",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Montpellier",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Nantes",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Nice",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Paris Saint-Germain",
+     "aliases": [
+      "PSG",
+      "Paris"
+     ],
+     "points": null
+    },
+    {
+     "name": "Reims",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Rennes",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Saint-Étienne",
+     "aliases": [
+      "Saint-Etienne",
+      "ASSE"
+     ],
+     "points": null
+    },
+    {
+     "name": "Strasbourg",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Toulouse",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l23",
+   "title": "Eredivisie clubs in 2024–25",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Ajax",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "AZ",
+     "aliases": [
+      "AZ Alkmaar"
+     ],
+     "points": null
+    },
+    {
+     "name": "Feyenoord",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "FC Twente",
+     "aliases": [
+      "Twente"
+     ],
+     "points": null
+    },
+    {
+     "name": "FC Utrecht",
+     "aliases": [
+      "Utrecht"
+     ],
+     "points": null
+    },
+    {
+     "name": "PSV",
+     "aliases": [
+      "PSV Eindhoven"
+     ],
+     "points": null
+    },
+    {
+     "name": "Go Ahead Eagles",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Heerenveen",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "NEC",
+     "aliases": [
+      "NEC Nijmegen"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fortuna Sittard",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Sparta Rotterdam",
+     "aliases": [
+      "Sparta"
+     ],
+     "points": null
+    },
+    {
+     "name": "Heracles",
+     "aliases": [
+      "Heracles Almelo"
+     ],
+     "points": null
+    },
+    {
+     "name": "PEC Zwolle",
+     "aliases": [
+      "Zwolle"
+     ],
+     "points": null
+    },
+    {
+     "name": "Groningen",
+     "aliases": [
+      "FC Groningen"
+     ],
+     "points": null
+    },
+    {
+     "name": "NAC Breda",
+     "aliases": [
+      "NAC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Willem II",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "RKC Waalwijk",
+     "aliases": [
+      "RKC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Almere City",
+     "aliases": [
+      "Almere"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l24",
+   "title": "London clubs in the Premier League 2024–25",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Arsenal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Chelsea",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Tottenham",
+     "aliases": [
+      "Spurs",
+      "Tottenham Hotspur"
+     ],
+     "points": null
+    },
+    {
+     "name": "West Ham",
+     "aliases": [
+      "West Ham United"
+     ],
+     "points": null
+    },
+    {
+     "name": "Crystal Palace",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Fulham",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Brentford",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l25",
+   "title": "Managers who have won the Premier League (to 2024–25)",
+   "categories": [
+    "league",
+    "trophies"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Alex Ferguson",
+     "aliases": [
+      "Ferguson",
+      "Sir Alex Ferguson"
+     ],
+     "points": null
+    },
+    {
+     "name": "Kenny Dalglish",
+     "aliases": [
+      "Dalglish"
+     ],
+     "points": null
+    },
+    {
+     "name": "Arsène Wenger",
+     "aliases": [
+      "Wenger",
+      "Arsene Wenger"
+     ],
+     "points": null
+    },
+    {
+     "name": "José Mourinho",
+     "aliases": [
+      "Mourinho",
+      "Jose Mourinho"
+     ],
+     "points": null
+    },
+    {
+     "name": "Carlo Ancelotti",
+     "aliases": [
+      "Ancelotti"
+     ],
+     "points": null
+    },
+    {
+     "name": "Roberto Mancini",
+     "aliases": [
+      "Mancini"
+     ],
+     "points": null
+    },
+    {
+     "name": "Manuel Pellegrini",
+     "aliases": [
+      "Pellegrini"
+     ],
+     "points": null
+    },
+    {
+     "name": "Claudio Ranieri",
+     "aliases": [
+      "Ranieri"
+     ],
+     "points": null
+    },
+    {
+     "name": "Antonio Conte",
+     "aliases": [
+      "Conte"
+     ],
+     "points": null
+    },
+    {
+     "name": "Pep Guardiola",
+     "aliases": [
+      "Guardiola"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jürgen Klopp",
+     "aliases": [
+      "Klopp",
+      "Jurgen Klopp"
+     ],
+     "points": null
+    },
+    {
+     "name": "Arne Slot",
+     "aliases": [
+      "Slot"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l26",
+   "title": "Managers who have won the Champions League since 2000",
+   "categories": [
+    "trophies"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Vicente del Bosque",
+     "aliases": [
+      "Del Bosque"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ottmar Hitzfeld",
+     "aliases": [
+      "Hitzfeld"
+     ],
+     "points": null
+    },
+    {
+     "name": "Carlo Ancelotti",
+     "aliases": [
+      "Ancelotti"
+     ],
+     "points": null
+    },
+    {
+     "name": "José Mourinho",
+     "aliases": [
+      "Mourinho",
+      "Jose Mourinho"
+     ],
+     "points": null
+    },
+    {
+     "name": "Rafael Benítez",
+     "aliases": [
+      "Benitez",
+      "Rafa Benitez"
+     ],
+     "points": null
+    },
+    {
+     "name": "Frank Rijkaard",
+     "aliases": [
+      "Rijkaard"
+     ],
+     "points": null
+    },
+    {
+     "name": "Alex Ferguson",
+     "aliases": [
+      "Ferguson"
+     ],
+     "points": null
+    },
+    {
+     "name": "Pep Guardiola",
+     "aliases": [
+      "Guardiola"
+     ],
+     "points": null
+    },
+    {
+     "name": "Roberto Di Matteo",
+     "aliases": [
+      "Di Matteo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jupp Heynckes",
+     "aliases": [
+      "Heynckes"
+     ],
+     "points": null
+    },
+    {
+     "name": "Luis Enrique",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Zinedine Zidane",
+     "aliases": [
+      "Zidane"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jürgen Klopp",
+     "aliases": [
+      "Klopp",
+      "Jurgen Klopp"
+     ],
+     "points": null
+    },
+    {
+     "name": "Hansi Flick",
+     "aliases": [
+      "Flick"
+     ],
+     "points": null
+    },
+    {
+     "name": "Thomas Tuchel",
+     "aliases": [
+      "Tuchel"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l27",
+   "title": "Clubs that have won the UEFA Cup / Europa League since 2000 (to 2025)",
+   "categories": [
+    "trophies"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Galatasaray",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Liverpool",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Feyenoord",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Porto",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Valencia",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "CSKA Moscow",
+     "aliases": [
+      "CSKA"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sevilla",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Zenit",
+     "aliases": [
+      "Zenit Saint Petersburg",
+      "Zenit St Petersburg"
+     ],
+     "points": null
+    },
+    {
+     "name": "Shakhtar Donetsk",
+     "aliases": [
+      "Shakhtar"
+     ],
+     "points": null
+    },
+    {
+     "name": "Atlético Madrid",
+     "aliases": [
+      "Atletico Madrid",
+      "Atletico"
+     ],
+     "points": null
+    },
+    {
+     "name": "Chelsea",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Manchester United",
+     "aliases": [
+      "Man United",
+      "Man Utd"
+     ],
+     "points": null
+    },
+    {
+     "name": "Villarreal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Eintracht Frankfurt",
+     "aliases": [
+      "Frankfurt"
+     ],
+     "points": null
+    },
+    {
+     "name": "Atalanta",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Tottenham",
+     "aliases": [
+      "Spurs",
+      "Tottenham Hotspur"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l28",
+   "title": "Nations that have won the Copa América (to 2024)",
+   "categories": [
+    "country",
+    "trophies"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Uruguay",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Argentina",
+     "aliases": [
+      "Argentine"
+     ],
+     "points": null
+    },
+    {
+     "name": "Brazil",
+     "aliases": [
+      "Brésil"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paraguay",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Peru",
+     "aliases": [
+      "Pérou"
+     ],
+     "points": null
+    },
+    {
+     "name": "Colombia",
+     "aliases": [
+      "Colombie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bolivia",
+     "aliases": [
+      "Bolivie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Chile",
+     "aliases": [
+      "Chili"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l29",
+   "title": "Nations at the 2014 World Cup",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Brazil",
+     "aliases": [
+      "Brésil"
+     ],
+     "points": null
+    },
+    {
+     "name": "Croatia",
+     "aliases": [
+      "Croatie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mexico",
+     "aliases": [
+      "Mexique"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cameroon",
+     "aliases": [
+      "Cameroun"
+     ],
+     "points": null
+    },
+    {
+     "name": "Spain",
+     "aliases": [
+      "Espagne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "Pays-Bas",
+      "Hollande"
+     ],
+     "points": null
+    },
+    {
+     "name": "Chile",
+     "aliases": [
+      "Chili"
+     ],
+     "points": null
+    },
+    {
+     "name": "Australia",
+     "aliases": [
+      "Australie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Colombia",
+     "aliases": [
+      "Colombie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Greece",
+     "aliases": [
+      "Grèce"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ivory Coast",
+     "aliases": [
+      "Cote d'Ivoire",
+      "Côte d'Ivoire"
+     ],
+     "points": null
+    },
+    {
+     "name": "Japan",
+     "aliases": [
+      "Japon"
+     ],
+     "points": null
+    },
+    {
+     "name": "Uruguay",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Costa Rica",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "Angleterre"
+     ],
+     "points": null
+    },
+    {
+     "name": "Italy",
+     "aliases": [
+      "Italie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [
+      "Suisse"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ecuador",
+     "aliases": [
+      "Équateur"
+     ],
+     "points": null
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Honduras",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Argentina",
+     "aliases": [
+      "Argentine"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "aliases": [
+      "Bosnia",
+      "Bosnie-Herzégovine",
+      "Bosnie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Iran",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Nigeria",
+     "aliases": [
+      "Nigéria"
+     ],
+     "points": null
+    },
+    {
+     "name": "Germany",
+     "aliases": [
+      "Allemagne",
+      "Allemagne de l'Ouest",
+      "RFA"
+     ],
+     "points": null
+    },
+    {
+     "name": "Portugal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Ghana",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "United States",
+     "aliases": [
+      "USA",
+      "US",
+      "États-Unis"
+     ],
+     "points": null
+    },
+    {
+     "name": "Belgium",
+     "aliases": [
+      "Belgique"
+     ],
+     "points": null
+    },
+    {
+     "name": "Algeria",
+     "aliases": [
+      "Algérie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Russia",
+     "aliases": [
+      "Russie"
+     ],
+     "points": null
+    },
+    {
+     "name": "South Korea",
+     "aliases": [
+      "Korea",
+      "Corée du Sud"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l30",
+   "title": "Nations at the 2018 World Cup",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Russia",
+     "aliases": [
+      "Russie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Saudi Arabia",
+     "aliases": [
+      "Arabie saoudite"
+     ],
+     "points": null
+    },
+    {
+     "name": "Egypt",
+     "aliases": [
+      "Égypte"
+     ],
+     "points": null
+    },
+    {
+     "name": "Uruguay",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Portugal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Spain",
+     "aliases": [
+      "Espagne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Morocco",
+     "aliases": [
+      "Maroc"
+     ],
+     "points": null
+    },
+    {
+     "name": "Iran",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Australia",
+     "aliases": [
+      "Australie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Peru",
+     "aliases": [
+      "Pérou"
+     ],
+     "points": null
+    },
+    {
+     "name": "Denmark",
+     "aliases": [
+      "Danemark"
+     ],
+     "points": null
+    },
+    {
+     "name": "Argentina",
+     "aliases": [
+      "Argentine"
+     ],
+     "points": null
+    },
+    {
+     "name": "Iceland",
+     "aliases": [
+      "Islande"
+     ],
+     "points": null
+    },
+    {
+     "name": "Croatia",
+     "aliases": [
+      "Croatie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nigeria",
+     "aliases": [
+      "Nigéria"
+     ],
+     "points": null
+    },
+    {
+     "name": "Brazil",
+     "aliases": [
+      "Brésil"
+     ],
+     "points": null
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [
+      "Suisse"
+     ],
+     "points": null
+    },
+    {
+     "name": "Costa Rica",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Serbia",
+     "aliases": [
+      "Serbie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Germany",
+     "aliases": [
+      "Allemagne",
+      "Allemagne de l'Ouest",
+      "RFA"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mexico",
+     "aliases": [
+      "Mexique"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sweden",
+     "aliases": [
+      "Suède"
+     ],
+     "points": null
+    },
+    {
+     "name": "South Korea",
+     "aliases": [
+      "Korea",
+      "Corée du Sud"
+     ],
+     "points": null
+    },
+    {
+     "name": "Belgium",
+     "aliases": [
+      "Belgique"
+     ],
+     "points": null
+    },
+    {
+     "name": "Panama",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Tunisia",
+     "aliases": [
+      "Tunisie"
+     ],
+     "points": null
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "Angleterre"
+     ],
+     "points": null
+    },
+    {
+     "name": "Poland",
+     "aliases": [
+      "Pologne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Senegal",
+     "aliases": [
+      "Sénégal"
+     ],
+     "points": null
+    },
+    {
+     "name": "Colombia",
+     "aliases": [
+      "Colombie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Japan",
+     "aliases": [
+      "Japon"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l31",
+   "title": "World Cup Golden Boot winners, 1990–2022",
+   "categories": [
+    "worldcup",
+    "trophies"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Salvatore Schillaci",
+     "aliases": [
+      "Schillaci",
+      "Toto Schillaci"
+     ],
+     "points": null
+    },
+    {
+     "name": "Hristo Stoichkov",
+     "aliases": [
+      "Stoichkov"
+     ],
+     "points": null
+    },
+    {
+     "name": "Oleg Salenko",
+     "aliases": [
+      "Salenko"
+     ],
+     "points": null
+    },
+    {
+     "name": "Davor Šuker",
+     "aliases": [
+      "Suker",
+      "Davor Suker"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ronaldo Nazário",
+     "aliases": [
+      "Ronaldo",
+      "R9"
+     ],
+     "points": null
+    },
+    {
+     "name": "Miroslav Klose",
+     "aliases": [
+      "Klose"
+     ],
+     "points": null
+    },
+    {
+     "name": "Thomas Müller",
+     "aliases": [
+      "Muller",
+      "Thomas Muller"
+     ],
+     "points": null
+    },
+    {
+     "name": "James Rodríguez",
+     "aliases": [
+      "James",
+      "James Rodriguez"
+     ],
+     "points": null
+    },
+    {
+     "name": "Harry Kane",
+     "aliases": [
+      "Kane"
+     ],
+     "points": null
+    },
+    {
+     "name": "Kylian Mbappé",
+     "aliases": [
+      "Mbappe"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l32",
+   "title": "Nations that have hosted the Euros (not counting the multi-country Euro 2020)",
+   "categories": [
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "France",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Spain",
+     "aliases": [
+      "Espagne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Italy",
+     "aliases": [
+      "Italie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Belgium",
+     "aliases": [
+      "Belgique"
+     ],
+     "points": null
+    },
+    {
+     "name": "Yugoslavia",
+     "aliases": [
+      "Yougoslavie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Germany",
+     "aliases": [
+      "West Germany",
+      "Allemagne",
+      "Allemagne de l'Ouest",
+      "RFA"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sweden",
+     "aliases": [
+      "Suède"
+     ],
+     "points": null
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "Angleterre"
+     ],
+     "points": null
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "Pays-Bas",
+      "Hollande"
+     ],
+     "points": null
+    },
+    {
+     "name": "Portugal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Austria",
+     "aliases": [
+      "Autriche"
+     ],
+     "points": null
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [
+      "Suisse"
+     ],
+     "points": null
+    },
+    {
+     "name": "Poland",
+     "aliases": [
+      "Pologne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ukraine",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l33",
+   "title": "Nations at AFCON 2023 (played in 2024)",
+   "categories": [
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Ivory Coast",
+     "aliases": [
+      "Cote d'Ivoire",
+      "Côte d'Ivoire"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nigeria",
+     "aliases": [
+      "Nigéria"
+     ],
+     "points": null
+    },
+    {
+     "name": "Equatorial Guinea",
+     "aliases": [
+      "Guinée équatoriale"
+     ],
+     "points": null
+    },
+    {
+     "name": "Guinea-Bissau",
+     "aliases": [
+      "Guinée-Bissau"
+     ],
+     "points": null
+    },
+    {
+     "name": "Egypt",
+     "aliases": [
+      "Égypte"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ghana",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Cape Verde",
+     "aliases": [
+      "Cap-Vert"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mozambique",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Senegal",
+     "aliases": [
+      "Sénégal"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cameroon",
+     "aliases": [
+      "Cameroun"
+     ],
+     "points": null
+    },
+    {
+     "name": "Guinea",
+     "aliases": [
+      "Guinée"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gambia",
+     "aliases": [
+      "The Gambia",
+      "Gambie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Algeria",
+     "aliases": [
+      "Algérie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Burkina Faso",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Mauritania",
+     "aliases": [
+      "Mauritanie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Angola",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Tunisia",
+     "aliases": [
+      "Tunisie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mali",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "South Africa",
+     "aliases": [
+      "Afrique du Sud"
+     ],
+     "points": null
+    },
+    {
+     "name": "Namibia",
+     "aliases": [
+      "Namibie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Morocco",
+     "aliases": [
+      "Maroc"
+     ],
+     "points": null
+    },
+    {
+     "name": "DR Congo",
+     "aliases": [
+      "Congo DR",
+      "DRC",
+      "RD Congo",
+      "République démocratique du Congo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Zambia",
+     "aliases": [
+      "Zambie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Tanzania",
+     "aliases": [
+      "Tanzanie"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l34",
+   "title": "World Cup-winning captains, 1970–2022",
+   "categories": [
+    "worldcup",
+    "trophies"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Carlos Alberto",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Franz Beckenbauer",
+     "aliases": [
+      "Beckenbauer"
+     ],
+     "points": null
+    },
+    {
+     "name": "Daniel Passarella",
+     "aliases": [
+      "Passarella"
+     ],
+     "points": null
+    },
+    {
+     "name": "Dino Zoff",
+     "aliases": [
+      "Zoff"
+     ],
+     "points": null
+    },
+    {
+     "name": "Diego Maradona",
+     "aliases": [
+      "Maradona"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lothar Matthäus",
+     "aliases": [
+      "Matthaus",
+      "Matthäus"
+     ],
+     "points": null
+    },
+    {
+     "name": "Dunga",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Didier Deschamps",
+     "aliases": [
+      "Deschamps"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cafu",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Fabio Cannavaro",
+     "aliases": [
+      "Cannavaro"
+     ],
+     "points": null
+    },
+    {
+     "name": "Iker Casillas",
+     "aliases": [
+      "Casillas"
+     ],
+     "points": null
+    },
+    {
+     "name": "Philipp Lahm",
+     "aliases": [
+      "Lahm"
+     ],
+     "points": null
+    },
+    {
+     "name": "Hugo Lloris",
+     "aliases": [
+      "Lloris"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lionel Messi",
+     "aliases": [
+      "Messi"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l35",
+   "title": "Managers who have won the World Cup, 1990–2022",
+   "categories": [
+    "worldcup",
+    "trophies"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Franz Beckenbauer",
+     "aliases": [
+      "Beckenbauer"
+     ],
+     "points": null
+    },
+    {
+     "name": "Carlos Alberto Parreira",
+     "aliases": [
+      "Parreira"
+     ],
+     "points": null
+    },
+    {
+     "name": "Aimé Jacquet",
+     "aliases": [
+      "Jacquet",
+      "Aime Jacquet"
+     ],
+     "points": null
+    },
+    {
+     "name": "Luiz Felipe Scolari",
+     "aliases": [
+      "Scolari",
+      "Felipao"
+     ],
+     "points": null
+    },
+    {
+     "name": "Marcello Lippi",
+     "aliases": [
+      "Lippi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Vicente del Bosque",
+     "aliases": [
+      "Del Bosque"
+     ],
+     "points": null
+    },
+    {
+     "name": "Joachim Löw",
+     "aliases": [
+      "Low",
+      "Löw",
+      "Joachim Low"
+     ],
+     "points": null
+    },
+    {
+     "name": "Didier Deschamps",
+     "aliases": [
+      "Deschamps"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lionel Scaloni",
+     "aliases": [
+      "Scaloni"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l36",
+   "title": "Clubs David Beckham played for (loans included)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Manchester United",
+     "aliases": [
+      "Man United",
+      "Man Utd"
+     ],
+     "points": null
+    },
+    {
+     "name": "Preston North End",
+     "aliases": [
+      "Preston"
+     ],
+     "points": null
+    },
+    {
+     "name": "Real Madrid",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "LA Galaxy",
+     "aliases": [
+      "Galaxy",
+      "Los Angeles Galaxy"
+     ],
+     "points": null
+    },
+    {
+     "name": "AC Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paris Saint-Germain",
+     "aliases": [
+      "PSG"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l37",
+   "title": "Clubs Nicolas Anelka played for (loans included)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Paris Saint-Germain",
+     "aliases": [
+      "PSG"
+     ],
+     "points": null
+    },
+    {
+     "name": "Arsenal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Real Madrid",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Liverpool",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Manchester City",
+     "aliases": [
+      "Man City"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fenerbahçe",
+     "aliases": [
+      "Fenerbahce"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bolton Wanderers",
+     "aliases": [
+      "Bolton"
+     ],
+     "points": null
+    },
+    {
+     "name": "Chelsea",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Shanghai Shenhua",
+     "aliases": [
+      "Shenhua"
+     ],
+     "points": null
+    },
+    {
+     "name": "Juventus",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "West Bromwich Albion",
+     "aliases": [
+      "West Brom"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mumbai City",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l38",
+   "title": "Clubs that have played in a Champions League final, 2000–2025",
+   "categories": [
+    "trophies"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Real Madrid",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Valencia",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Bayern Munich",
+     "aliases": [
+      "Bayern"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bayer Leverkusen",
+     "aliases": [
+      "Leverkusen"
+     ],
+     "points": null
+    },
+    {
+     "name": "AC Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "points": null
+    },
+    {
+     "name": "Juventus",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Porto",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Monaco",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Liverpool",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Barcelona",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Arsenal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Manchester United",
+     "aliases": [
+      "Man United",
+      "Man Utd"
+     ],
+     "points": null
+    },
+    {
+     "name": "Chelsea",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Inter",
+     "aliases": [
+      "Inter Milan"
+     ],
+     "points": null
+    },
+    {
+     "name": "Borussia Dortmund",
+     "aliases": [
+      "Dortmund"
+     ],
+     "points": null
+    },
+    {
+     "name": "Atlético Madrid",
+     "aliases": [
+      "Atletico Madrid",
+      "Atletico"
+     ],
+     "points": null
+    },
+    {
+     "name": "Tottenham",
+     "aliases": [
+      "Spurs"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paris Saint-Germain",
+     "aliases": [
+      "PSG"
+     ],
+     "points": null
+    },
+    {
+     "name": "Manchester City",
+     "aliases": [
+      "Man City"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l39",
+   "title": "CONMEBOL nations (South America)",
+   "categories": [
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Argentina",
+     "aliases": [
+      "Argentine"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bolivia",
+     "aliases": [
+      "Bolivie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Brazil",
+     "aliases": [
+      "Brésil"
+     ],
+     "points": null
+    },
+    {
+     "name": "Chile",
+     "aliases": [
+      "Chili"
+     ],
+     "points": null
+    },
+    {
+     "name": "Colombia",
+     "aliases": [
+      "Colombie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ecuador",
+     "aliases": [
+      "Équateur"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paraguay",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Peru",
+     "aliases": [
+      "Pérou"
+     ],
+     "points": null
+    },
+    {
+     "name": "Uruguay",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Venezuela",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l40",
+   "title": "English clubs that have won the European Cup / Champions League (to 2025)",
+   "categories": [
+    "trophies"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Liverpool",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Manchester United",
+     "aliases": [
+      "Man United",
+      "Man Utd"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nottingham Forest",
+     "aliases": [
+      "Forest"
+     ],
+     "points": null
+    },
+    {
+     "name": "Aston Villa",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Chelsea",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Manchester City",
+     "aliases": [
+      "Man City"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l41",
+   "title": "Clubs that have played every Premier League season (1992–93 to 2024–25)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Arsenal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Chelsea",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Everton",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Liverpool",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Manchester United",
+     "aliases": [
+      "Man United",
+      "Man Utd"
+     ],
+     "points": null
+    },
+    {
+     "name": "Tottenham",
+     "aliases": [
+      "Spurs"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l42",
+   "title": "Nations that have reached a Euros final (to 2024)",
+   "categories": [
+    "country",
+    "trophies"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Soviet Union",
+     "aliases": [
+      "USSR",
+      "Union soviétique",
+      "URSS"
+     ],
+     "points": null
+    },
+    {
+     "name": "Yugoslavia",
+     "aliases": [
+      "Yougoslavie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Spain",
+     "aliases": [
+      "Espagne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Italy",
+     "aliases": [
+      "Italie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Germany",
+     "aliases": [
+      "West Germany",
+      "Allemagne",
+      "Allemagne de l'Ouest",
+      "RFA"
+     ],
+     "points": null
+    },
+    {
+     "name": "Czechoslovakia",
+     "aliases": [
+      "Tchécoslovaquie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Belgium",
+     "aliases": [
+      "Belgique"
+     ],
+     "points": null
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "Pays-Bas",
+      "Hollande"
+     ],
+     "points": null
+    },
+    {
+     "name": "Denmark",
+     "aliases": [
+      "Danemark"
+     ],
+     "points": null
+    },
+    {
+     "name": "Czech Republic",
+     "aliases": [
+      "République tchèque",
+      "Tchéquie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Greece",
+     "aliases": [
+      "Grèce"
+     ],
+     "points": null
+    },
+    {
+     "name": "Portugal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "Angleterre"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l43",
+   "title": "France's 2018 World Cup squad",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Hugo Lloris",
+     "aliases": [
+      "Lloris"
+     ],
+     "points": null
+    },
+    {
+     "name": "Steve Mandanda",
+     "aliases": [
+      "Mandanda"
+     ],
+     "points": null
+    },
+    {
+     "name": "Alphonse Areola",
+     "aliases": [
+      "Areola"
+     ],
+     "points": null
+    },
+    {
+     "name": "Benjamin Pavard",
+     "aliases": [
+      "Pavard"
+     ],
+     "points": null
+    },
+    {
+     "name": "Raphaël Varane",
+     "aliases": [
+      "Varane"
+     ],
+     "points": null
+    },
+    {
+     "name": "Samuel Umtiti",
+     "aliases": [
+      "Umtiti"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lucas Hernández",
+     "aliases": [
+      "Lucas Hernandez"
+     ],
+     "points": null
+    },
+    {
+     "name": "Presnel Kimpembe",
+     "aliases": [
+      "Kimpembe"
+     ],
+     "points": null
+    },
+    {
+     "name": "Benjamin Mendy",
+     "aliases": [
+      "Mendy"
+     ],
+     "points": null
+    },
+    {
+     "name": "Djibril Sidibé",
+     "aliases": [
+      "Sidibe"
+     ],
+     "points": null
+    },
+    {
+     "name": "Adil Rami",
+     "aliases": [
+      "Rami"
+     ],
+     "points": null
+    },
+    {
+     "name": "N'Golo Kanté",
+     "aliases": [
+      "Kante"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paul Pogba",
+     "aliases": [
+      "Pogba"
+     ],
+     "points": null
+    },
+    {
+     "name": "Blaise Matuidi",
+     "aliases": [
+      "Matuidi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Corentin Tolisso",
+     "aliases": [
+      "Tolisso"
+     ],
+     "points": null
+    },
+    {
+     "name": "Steven Nzonzi",
+     "aliases": [
+      "Nzonzi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Thomas Lemar",
+     "aliases": [
+      "Lemar"
+     ],
+     "points": null
+    },
+    {
+     "name": "Antoine Griezmann",
+     "aliases": [
+      "Griezmann"
+     ],
+     "points": null
+    },
+    {
+     "name": "Kylian Mbappé",
+     "aliases": [
+      "Mbappe"
+     ],
+     "points": null
+    },
+    {
+     "name": "Olivier Giroud",
+     "aliases": [
+      "Giroud"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ousmane Dembélé",
+     "aliases": [
+      "Dembele"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nabil Fekir",
+     "aliases": [
+      "Fekir"
+     ],
+     "points": null
+    },
+    {
+     "name": "Florian Thauvin",
+     "aliases": [
+      "Thauvin"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l44",
+   "title": "Argentina's starting XI in the 2022 World Cup final",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Emiliano Martínez",
+     "aliases": [
+      "Dibu Martinez",
+      "Emiliano Martinez"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nahuel Molina",
+     "aliases": [
+      "Molina"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cristian Romero",
+     "aliases": [
+      "Romero",
+      "Cuti Romero"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nicolás Otamendi",
+     "aliases": [
+      "Otamendi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nicolás Tagliafico",
+     "aliases": [
+      "Tagliafico"
+     ],
+     "points": null
+    },
+    {
+     "name": "Rodrigo De Paul",
+     "aliases": [
+      "De Paul"
+     ],
+     "points": null
+    },
+    {
+     "name": "Enzo Fernández",
+     "aliases": [
+      "Enzo",
+      "Enzo Fernandez"
+     ],
+     "points": null
+    },
+    {
+     "name": "Alexis Mac Allister",
+     "aliases": [
+      "Mac Allister"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lionel Messi",
+     "aliases": [
+      "Messi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Julián Álvarez",
+     "aliases": [
+      "Julian Alvarez",
+      "Alvarez"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ángel Di María",
+     "aliases": [
+      "Di Maria",
+      "Angel Di Maria"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l45",
+   "title": "France's starting XI in the 2018 World Cup final",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Hugo Lloris",
+     "aliases": [
+      "Lloris"
+     ],
+     "points": null
+    },
+    {
+     "name": "Benjamin Pavard",
+     "aliases": [
+      "Pavard"
+     ],
+     "points": null
+    },
+    {
+     "name": "Raphaël Varane",
+     "aliases": [
+      "Varane"
+     ],
+     "points": null
+    },
+    {
+     "name": "Samuel Umtiti",
+     "aliases": [
+      "Umtiti"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lucas Hernández",
+     "aliases": [
+      "Lucas Hernandez"
+     ],
+     "points": null
+    },
+    {
+     "name": "N'Golo Kanté",
+     "aliases": [
+      "Kante"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paul Pogba",
+     "aliases": [
+      "Pogba"
+     ],
+     "points": null
+    },
+    {
+     "name": "Blaise Matuidi",
+     "aliases": [
+      "Matuidi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Antoine Griezmann",
+     "aliases": [
+      "Griezmann"
+     ],
+     "points": null
+    },
+    {
+     "name": "Kylian Mbappé",
+     "aliases": [
+      "Mbappe"
+     ],
+     "points": null
+    },
+    {
+     "name": "Olivier Giroud",
+     "aliases": [
+      "Giroud"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
   }
  ],
  "careers": [
@@ -2538,7 +5763,108 @@
   "Hakim Ziyech",
   "Yassine Bounou",
   "Edinson Cavani",
-  "Sergio Agüero"
+  "Sergio Agüero",
+  "Marco van Basten",
+  "Ruud Gullit",
+  "Dennis Bergkamp",
+  "Eric Cantona",
+  "Paolo Rossi",
+  "George Best",
+  "Bobby Charlton",
+  "Ferenc Puskás",
+  "Lev Yashin",
+  "Gerd Müller",
+  "Karl-Heinz Rummenigge",
+  "Lothar Matthäus",
+  "Romário",
+  "Bebeto",
+  "Hristo Stoichkov",
+  "Gheorghe Hagi",
+  "Michael Laudrup",
+  "Peter Schmeichel",
+  "Alan Shearer",
+  "Michael Owen",
+  "Paul Scholes",
+  "Ryan Giggs",
+  "Patrick Vieira",
+  "Robert Pirès",
+  "Claude Makélélé",
+  "Lilian Thuram",
+  "Marcel Desailly",
+  "Fabien Barthez",
+  "Alessandro Nesta",
+  "Fabio Cannavaro",
+  "Christian Vieri",
+  "Filippo Inzaghi",
+  "Gennaro Gattuso",
+  "Clarence Seedorf",
+  "Edgar Davids",
+  "Patrick Kluivert",
+  "Ruud van Nistelrooy",
+  "Michael Ballack",
+  "Oliver Kahn",
+  "Miroslav Klose",
+  "Bastian Schweinsteiger",
+  "Philipp Lahm",
+  "Thomas Müller",
+  "Xabi Alonso",
+  "David Villa",
+  "David Silva",
+  "Sergio Busquets",
+  "Gerard Piqué",
+  "Jordi Alba",
+  "Dani Alves",
+  "Marcelo",
+  "Thiago Silva",
+  "Javier Zanetti",
+  "Juan Román Riquelme",
+  "Gabriel Batistuta",
+  "Hernán Crespo",
+  "Carlos Tevez",
+  "Ángel Di María",
+  "Diego Forlán",
+  "Radamel Falcao",
+  "James Rodríguez",
+  "Alexis Sánchez",
+  "Arturo Vidal",
+  "Petr Čech",
+  "Jan Oblak",
+  "Marc-André ter Stegen",
+  "Gianluigi Donnarumma",
+  "Joshua Kimmich",
+  "Leroy Sané",
+  "İlkay Gündoğan",
+  "Antonio Rüdiger",
+  "Rúben Dias",
+  "João Cancelo",
+  "Bernardo Silva",
+  "Rafael Leão",
+  "Khvicha Kvaratskhelia",
+  "Lautaro Martínez",
+  "Paulo Dybala",
+  "Dušan Vlahović",
+  "Alexander Isak",
+  "Martin Ødegaard",
+  "Cole Palmer",
+  "Ollie Watkins",
+  "Jack Grealish",
+  "Trent Alexander-Arnold",
+  "Kevin Keegan",
+  "Gary Lineker",
+  "Paul Gascoigne",
+  "Jay-Jay Okocha",
+  "Abedi Pelé",
+  "Roger Milla",
+  "Youssef En-Nesyri",
+  "Mohamed Aboutrika",
+  "Wahbi Khazri",
+  "Arda Güler",
+  "Hakan Çalhanoğlu",
+  "Kenan Yıldız",
+  "Frenkie de Jong",
+  "Memphis Depay",
+  "Cody Gakpo",
+  "Xavi Simons"
  ],
  "matches": [
   {

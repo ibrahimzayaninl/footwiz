@@ -182,7 +182,7 @@ button.gc:hover{border-color:var(--lime)}
 </header>
 <nav class="modes" id="gamebar" aria-label="Game controls"><button id="home">← Games</button><b id="gtitle" class="disp"></b><button id="reset">Reset score</button></nav>
 <main><div class="pitch" id="stage"><p class="tapline">Loading questions…</p></div>
-<p class="note">Prototype question bank: facts are fixed to finished seasons and tournaments (up to 2024–25), so answers don't go stale mid-season.</p></main>
+</main>
 <script>
 {
 /* Question bank: loaded from data/questions.json (swap BANK_URL for an API that returns the same shape) */
@@ -221,6 +221,39 @@ const FR_EXACT={
 "Football games to play with friends, on one phone.":"Des jeux de foot à jouer entre amis, sur un seul téléphone.",
 "← Games":"← Jeux","Reset score":"Remettre à zéro","Play together":"Jouer ensemble","Play online":"Jouer en ligne","Coming soon":"Bientôt","Account":"Compte","Daily":"Défi du jour",
 "Tap a panel to play":"Touche une case pour jouer","Loading questions…":"Chargement des questions…",
+"Premier League Golden Boot winners, 2009–10 to 2024–25":"Meilleurs buteurs de Premier League (Soulier d'or), de 2009–10 à 2024–25",
+"Premier League clubs in 2024–25":"Clubs de Premier League en 2024–25",
+"La Liga clubs in 2024–25":"Clubs de Liga en 2024–25",
+"Serie A clubs in 2024–25":"Clubs de Serie A en 2024–25",
+"Bundesliga clubs in 2024–25":"Clubs de Bundesliga en 2024–25",
+"Ligue 1 clubs in 2024–25":"Clubs de Ligue 1 en 2024–25",
+"Eredivisie clubs in 2024–25":"Clubs d'Eredivisie en 2024–25",
+"London clubs in the Premier League 2024–25":"Clubs londoniens en Premier League 2024–25",
+"Managers who have won the Premier League (to 2024–25)":"Entraîneurs vainqueurs de la Premier League (jusqu'à 2024–25)",
+"Managers who have won the Champions League since 2000":"Entraîneurs vainqueurs de la Ligue des champions depuis 2000",
+"Clubs that have won the UEFA Cup / Europa League since 2000 (to 2025)":"Clubs vainqueurs de la Coupe UEFA / Ligue Europa depuis 2000 (jusqu'à 2025)",
+"Nations that have won the Copa América (to 2024)":"Pays vainqueurs de la Copa América (jusqu'à 2024)",
+"Nations at the 2014 World Cup":"Pays présents à la Coupe du monde 2014",
+"Nations at the 2018 World Cup":"Pays présents à la Coupe du monde 2018",
+"World Cup Golden Boot winners, 1990–2022":"Meilleurs buteurs de Coupe du monde, 1990–2022",
+"Nations that have hosted the Euros (not counting the multi-country Euro 2020)":"Pays hôtes de l'Euro (sans l'Euro 2020 multi-pays)",
+"Nations at AFCON 2023 (played in 2024)":"Pays présents à la CAN 2023 (jouée en 2024)",
+"World Cup-winning captains, 1970–2022":"Capitaines vainqueurs de la Coupe du monde, 1970–2022",
+"Managers who have won the World Cup, 1990–2022":"Sélectionneurs vainqueurs de la Coupe du monde, 1990–2022",
+"Clubs David Beckham played for (loans included)":"Clubs où a joué David Beckham (prêts compris)",
+"Clubs Nicolas Anelka played for (loans included)":"Clubs où a joué Nicolas Anelka (prêts compris)",
+"Clubs that have played in a Champions League final, 2000–2025":"Clubs ayant joué une finale de Ligue des champions, 2000–2025",
+"CONMEBOL nations (South America)":"Pays de la CONMEBOL (Amérique du Sud)",
+"English clubs that have won the European Cup / Champions League (to 2025)":"Clubs anglais vainqueurs de la Coupe des champions / Ligue des champions (jusqu'à 2025)",
+"Clubs that have played every Premier League season (1992–93 to 2024–25)":"Clubs présents à chaque saison de Premier League (1992–93 à 2024–25)",
+"Nations that have reached a Euros final (to 2024)":"Pays ayant atteint une finale de l'Euro (jusqu'à 2024)",
+"France's 2018 World Cup squad":"Liste des Bleus pour la Coupe du monde 2018",
+"Argentina's starting XI in the 2022 World Cup final":"Le onze de départ de l'Argentine en finale de la Coupe du monde 2022",
+"France's starting XI in the 2018 World Cup final":"Le onze de départ de la France en finale de la Coupe du monde 2018",
+"Footballers from:":"Footballeurs tirés de :",
+"Choose a theme each round":"Choisir un thème à chaque manche",
+"Pick this round's theme":"Choisissez le thème de la manche",
+"Everyone's footballer, the imposter's too, comes from it.":"Le footballeur de chacun, imposteur compris, vient de ce thème.",
 "Prototype question bank: facts are fixed to finished seasons and tournaments (up to 2024–25), so answers don't go stale mid-season.":"Les questions portent sur des saisons et tournois terminés (jusqu'à 2024–25), pour que les réponses restent justes.",
 "Player 1 name":"Nom du joueur 1","Player 2 name":"Nom du joueur 2","Game controls":"Commandes du jeu","Football menu":"Menu ballon",
 "← Home":"← Accueil","A daily challenge for everyone. The game is still to be chosen, so this door opens in a later step.":"Un défi quotidien pour tout le monde. Le jeu reste à choisir : cette porte ouvrira plus tard.",
@@ -248,7 +281,7 @@ const FR_EXACT={
 "Name the footballer who fits the most of these themes":"Cite le footballeur qui coche le plus de ces thèmes","Lock in":"Valider","Footballer":"Footballeur","Nobody scored":"Personne n'a marqué","Answer":"Réponse","Pts":"Pts",
 "Bid how many answers you can name from a list. Outbid each other until someone says \"prove it\". The top bidder then has to deliver against the clock, and three wrong answers knock them out.":"Annonce combien de réponses tu peux citer dans une liste. Surenchérissez jusqu'à ce que quelqu'un dise « prouve-le ». Le meilleur enchérisseur doit alors tenir parole contre la montre, et trois erreurs l'éliminent.",
 "Choose the lists":"Choisir les listes","🎲 Random":"🎲 Au hasard","Or choose a category:":"Ou choisis une catégorie :",
-"National teams and nations":"Sélections et pays","Domestic league champions":"Champions nationaux","World Cup":"Coupe du monde","Hosts, winners, finalists, teams":"Hôtes, vainqueurs, finalistes, équipes","Trophies":"Trophées","Cups, continental titles, Ballon d'Or":"Coupes, titres continentaux, Ballon d'Or","All categories":"Toutes les catégories",
+"National teams and nations":"Sélections et pays","Leagues: champions, clubs, top scorers":"Championnats : champions, clubs, buteurs","World Cup":"Coupe du monde","Hosts, winners, finalists, teams":"Hôtes, vainqueurs, finalistes, équipes","Trophies":"Trophées","Cups, continental titles, Ballon d'Or":"Coupes, titres continentaux, Ballon d'Or","All categories":"Toutes les catégories",
 "Current bid":"Enchère actuelle","Nobody has bid yet":"Personne n'a encore enchéri","Enter":"Valider","Type an answer":"Tape une réponse","Your answer":"Ta réponse",
 "Dashed answers were not named.":"Les réponses en pointillés n'ont pas été citées.","Next question":"Question suivante","Change category":"Changer de catégorie","Finish this game":"Terminer ce jeu",
 "Kick off":"Coup d'envoi","Enter both names.":"Entre les deux noms.","Use two different names.":"Utilise deux noms différents.","Use different names.":"Utilise des noms différents.","Enter two different names.":"Entre deux noms différents.","Pick at least 2 games.":"Choisis au moins 2 jeux.",
@@ -332,6 +365,7 @@ const FR_RX=[
 [/^Secret player · round (\d+)$/,"Joueur secret · manche $1"],
 [/^This game (\d+)–(\d+)$/,"Cette partie $1–$2"],
 [/^(.+), pick this round's theme$/,"$1, choisis le thème de cette manche"],
+[/^Theme: ([^.]+)\. (One player in the group .+)$/,(m,a,b)=>`Thème : ${tr(a)}. ${tr(b)}`],
 [/^Theme: (.+?)\. (.+) has to guess this one\.$/,(m,a,b)=>`Thème : ${tr(a)}. ${b} doit deviner celui-ci.`],
 [/^Theme: (.+?)\. (.+) had (.+)\. (.+) had (.+)\.$/,(m,a,b,c,d,e)=>`Thème : ${tr(a)}. ${b} avait ${c}. ${d} avait ${e}.`],
 [/^(.+) got it$/,"$1 a trouvé"],
@@ -423,7 +457,7 @@ function ballSVG(){
   return `<svg viewBox="0 0 500 520" role="img" aria-label="Football menu"><defs><clipPath id="bc"><circle cx="${c}" cy="${c}" r="${R}"/></clipPath><radialGradient id="sh" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#06140c" stop-opacity=".45"/></radialGradient></defs><ellipse cx="${c}" cy="${c+R+14}" rx="${R*.75}" ry="12" fill="#000" opacity=".35"/><g class="spin"><g clip-path="url(#bc)"><circle cx="${c}" cy="${c}" r="${R}" fill="#f6f7f3"/>${pents}${hex}<polygon points="${f(v)}" class="pent"/><circle cx="${c}" cy="${c}" r="${R}" fill="url(#sh)" pointer-events="none"/>${labels}</g><circle cx="${c}" cy="${c}" r="${R}" fill="none" stroke="#06140c" stroke-width="3"/></g></svg>`;
 }
 function home(){stop();G=null;S.comp=null;S.mode="home";const b=document.body;b.classList.add("home");b.classList.remove("solo","grp");
-  stage.innerHTML=`<div class="ballwrap">${ballSVG()}</div><p class="tapline">Tap a panel to play</p>${(()=>{const c=bankCounts();return `<p class="bankline">Question bank: ${c.quiz} quiz questions · ${c.lists} lists with ${c.answers} answers · ${c.careers} career paths · ${c.matches} matches · ${c.players} players · player database of ${c.pdb}</p>`})()}`;
+  stage.innerHTML=`<div class="ballwrap">${ballSVG()}</div><p class="tapline">Tap a panel to play</p>`;
   stage.querySelectorAll(".hex.live").forEach(g=>{g.onclick=()=>showSection(g.dataset.sec);g.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();showSection(g.dataset.sec)}}});
   window.scrollTo?.(0,0);
 }
@@ -755,18 +789,39 @@ function secretEnd(){
 /* Imposter: group game, 3 to 8 players */
 function impSetup(){
   G=null;const n=S.grp.length;
-  stage.innerHTML=`<div class="q">Everyone gets the same footballer except the imposter, who gets a different one and doesn't know they're the imposter. Go round giving one clue each about your player, then vote out whoever seems to have a different one.</div><p>How many players?</p><div class="row">${[3,4,5,6,7,8].map(k=>`<button class="btn ${k===n?"lime":"ghost"}" data-k="${k}">${k}</button>`).join("")}</div><div class="names">${S.grp.map((g,i)=>`<input id="g${i}" value="${esc(g)}" maxlength="16" aria-label="Player ${i+1} name">`).join("")}</div><div class="row"><button class="btn lime" id="go">Deal the cards</button></div>`;
+  stage.innerHTML=`<div class="q">Everyone gets the same footballer except the imposter, who gets a different one and doesn't know they're the imposter. Go round giving one clue each about your player, then vote out whoever seems to have a different one.</div><p>How many players?</p><div class="row">${[3,4,5,6,7,8].map(k=>`<button class="btn ${k===n?"lime":"ghost"}" data-k="${k}">${k}</button>`).join("")}</div><div class="names">${S.grp.map((g,i)=>`<input id="g${i}" value="${esc(g)}" maxlength="16" aria-label="Player ${i+1} name">`).join("")}</div><p>Footballers from:</p><div class="row"><button class="btn ${S.impMode==="pick"?"ghost":"lime"}" data-m="rand">🎲 Random</button><button class="btn ${S.impMode==="pick"?"lime":"ghost"}" data-m="pick">Choose a theme each round</button></div><div class="row"><button class="btn lime" id="go">Deal the cards</button></div>`;
+  stage.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{impRead();S.impMode=b.dataset.m;impSetup()});
   stage.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{impRead();const k=+b.dataset.k;while(S.grp.length<k)S.grp.push("Player "+(S.grp.length+1));S.grp.length=k;impSetup()});
-  $("#go").onclick=()=>{impRead();S.gpts=S.grp.map((_,i)=>S.gpts[i]||0);impDeal()};
+  $("#go").onclick=()=>{impRead();S.gpts=S.grp.map((_,i)=>S.gpts[i]||0);S.impCount=null;S.impLast=-1;impDeal()};
 }
 function impRead(){S.grp=S.grp.map((g,i)=>{const e=$("#g"+i);return e&&e.value.trim()||g})}
 function gname(i){return esc(S.grp[i])}
 function impTable(){return `<div class="scroll"><table class="tbl"><thead><tr><th>Player</th><th class="num">Points</th></tr></thead><tbody>${S.grp.map((g,i)=>[g,S.gpts[i]||0,i]).sort((a,b)=>b[1]-a[1]).map(r=>`<tr><td>${esc(r[0])}</td><td class="num">${r[1]}</td></tr>`).join("")}</tbody></table></div>`}
+/* Fair imposter: never the same player twice in a row, and players who have been imposter less often are more likely to be picked */
+function impNext(){
+  const n=S.grp.length;if(!S.impCount||S.impCount.length!==n)S.impCount=Array(n).fill(0);
+  const c=S.impCount,low=Math.min(...c),w=c.map((x,i)=>i===S.impLast&&n>1?0:1/(1+2*(x-low)));
+  let r=Math.random()*w.reduce((a,b)=>a+b,0),k=0;while(k<n-1&&(r-=w[k])>0)k++;
+  if(!w[k])k=w.findIndex(x=>x>0);
+  c[k]++;S.impLast=k;return k;
+}
 function impDeal(){
-  const who=fresh("players",POOL,1)[0];
-  G={who,decoy:impDecoy(who),imp:Math.floor(Math.random()*S.grp.length)};
+  if(S.impMode==="pick"){
+    const opts=shuffle(THEMES.filter(t=>PDB.filter(p=>fits(p,t)).length>=4)).slice(0,5);
+    stage.innerHTML=`<div class="q">Pick this round's theme</div><p>Everyone's footballer, the imposter's too, comes from it.</p><div class="pick">${opts.map((t,i)=>`<button data-t="${i}"><b>${esc(t.label)}</b></button>`).join("")}<button data-t="r"><b>🎲 Random</b></button></div>`;
+    stage.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>impDealWith(b.dataset.t==="r"?null:opts[+b.dataset.t]));
+    return;
+  }
+  impDealWith(null);
+}
+function impDealWith(theme){
+  let who,decoy;
+  if(theme){const names=PDB.filter(p=>fits(p,theme)).map(p=>p.name);who=fresh("players",names,1)[0];decoy=shuffle(names.filter(x=>x!==who))[0]}
+  else{const all=[...new Set([...PDB.map(p=>p.name),...POOL])];who=fresh("players",all,1)[0];decoy=impDecoy(who)}
+  G={who,decoy,theme,imp:impNext()};
+  const th=theme?`Theme: ${esc(theme.label)}. `:"";
   const step=i=>{if(i>=S.grp.length)return impClues();
-    hand(gname(i),"",`<b>${esc(i===G.imp?G.decoy:G.who)}</b><small>One player in the group has a different footballer, and it might be you. Give clues without saying the name.</small>`,()=>step(i+1))};
+    hand(gname(i),"",`<b>${esc(i===G.imp?G.decoy:G.who)}</b><small>${th}One player in the group has a different footballer, and it might be you. Give clues without saying the name.</small>`,()=>step(i+1))};
   step(0);
 }
 /* The imposter's player: someone close to the real one (shared nation, club or league) so the clues overlap */
