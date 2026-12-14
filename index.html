@@ -264,6 +264,7 @@ const FR_EXACT={
 "2 players":"2 joueurs","pass the phone":"passez-vous le téléphone","Party games":"Jeux de groupe","2 to 8 players":"2 à 8 joueurs",
 "Anyone can go first. Type your answer, lock it in, then pass the phone.":"N'importe qui peut commencer. Écrivez votre réponse, validez-la, puis passez le téléphone.","Locked in ✓ (hidden)":"Validé ✓ (caché)",
 "Who's playing?":"Qui joue ?","Enter the names once. Every game uses them, and they stay saved on this phone.":"Entrez les noms une seule fois. Tous les jeux les utilisent, et ils restent enregistrés sur ce téléphone.","Choose a game":"Choisir un jeu","Edit players":"Modifier les joueurs","Tap two players.":"Touchez deux joueurs.","Change the two":"Changer les deux","Players:":"Joueurs :",
+"Everyone else, look away. Themes stay hidden until everyone has picked.":"Les autres, ne regardez pas. Les thèmes restent cachés jusqu'à ce que tout le monde ait choisi.","Keep it secret. Everyone sees all the themes once the last player has picked.":"Gardez-le secret. Tout le monde voit les thèmes une fois que le dernier a choisi.",
 "Secret player":"Joueur secret","Bidding war":"Enchères","Perfect match":"Match parfait","Imposter":"Imposteur","Grid":"Grille","Back and forth":"Chacun son tour","Name 7":"Cite 7","Guess the year or score":"Devine l'année ou le score",
 "Pick 1 of 5 themes, each get a secret footballer from it, and ask yes or no questions against the clock. Choose the rounds or play infinite.":"Choisissez 1 thème parmi 5, chacun reçoit un footballeur secret de ce thème, puis posez des questions oui ou non contre la montre. Nombre de manches au choix, ou infini.",
 "2 to 5 players. Outbid each other on how many you can name, then prove it against the clock. Three wrong answers and you're out.":"2 à 5 joueurs. Surenchérissez sur le nombre de réponses que vous pouvez citer, puis prouvez-le contre la montre. Trois erreurs et c'est perdu.",
@@ -329,7 +330,7 @@ const FR_RX=[
 [/^They named (.+)$/,"A trouvé $1"],
 [/^(.+) was caught but stole the round by naming the player: \+2\.$/,"$1 a été démasqué mais vole la manche en trouvant le joueur : +2."],
 [/^Perfect match · round (\d+)$/,"Match parfait · manche $1"],
-[/^(\d+) themes$/,"$1 thèmes"],[/^Needs (\d)\+ players$/,"Il faut $1 joueurs ou plus"],[/^Up to (\d) players$/,"$1 joueurs maximum"],[/^(.+)'s footballer$/,"Footballeur de $1"],
+[/^(\d+) themes$/,"$1 thèmes"],[/^I'm (.+), let me pick$/,"Je suis $1, je choisis"],[/^−1 for (.+)$/,"−1 pour $1"],[/^Needs (\d)\+ players$/,"Il faut $1 joueurs ou plus"],[/^Up to (\d) players$/,"$1 joueurs maximum"],[/^(.+)'s footballer$/,"Footballeur de $1"],
 [/^Theme (\d+) of (\d+)$/,"Thème $1 sur $2"],
 [/^(.+), pick a theme$/,"$1, choisis un thème"],
 [/^(.+) answering$/,"$1 répond"],
@@ -742,9 +743,9 @@ function bidScore(w){if(S.comp)goal(w);else G.pts[w]++}
 function bidProve(){
   const p=G.bidder,secs=10+5*G.bid,cl=G.caller;
   nameRun({p,who:bn(p),list:G.list,target:G.bid,secs,strikes:BIDSTRIKES,tag:`Bidding war · ${secs}s to name ${G.bid}`,done:(ok,got,why)=>{
-    const w=ok?p:cl;bidScore(w);
+    const w=ok?p:cl;if(ok||S.comp)bidScore(w);else G.pts[p]--;
     const sub=ok?`${bn(p)} named all ${G.bid}.`:why==="strikes"?`${bn(p)} got ${BIDSTRIKES} strikes after ${got.length} of ${G.bid}.`:`${bn(p)} only got ${got.length} of ${G.bid}.`;
-    runResult(`Point for ${bn(w)}`,sub,G.list,got,p%2,S.comp?(compRound()?[["Finish this game",()=>compGameEnd("Bidding war done","")]]:[[`Next question (${S.comp.r} of 3 played)`,bidNext]]):[["Next question",bidNext],["Change category",bidPick],["Change players",bidMenu]]);
+    runResult(ok||S.comp?`Point for ${bn(w)}`:`−1 for ${bn(p)}`,sub,G.list,got,p%2,S.comp?(compRound()?[["Finish this game",()=>compGameEnd("Bidding war done","")]]:[[`Next question (${S.comp.r} of 3 played)`,bidNext]]):[["Next question",bidNext],["Change category",bidPick],["Change players",bidMenu]]);
     if(!S.comp)stage.insertAdjacentHTML("beforeend",bidTable());
   }});
 }
@@ -964,9 +965,10 @@ function themePicker(taken,tab,title,onPick,onTab){
     bind(){stage.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>onTab(b.dataset.tab));stage.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>onPick(THEMES.find(t=>t.id===b.dataset.t)));$("#rnd").onclick=()=>{const all=THEMES.filter(t=>!taken.includes(t.id));onPick(all[Math.floor(Math.random()*all.length)])}}};
 }
 function pmThemeList(){return `<div class="chips">${G.themes.map((t,i)=>`<span class="chip">${esc(t.label)} <em class="pt">${esc(S.pmN[i])}</em></span>`).join("")}</div>`}
-function pmPick(i,tab){
-  const tp=themePicker(G.themes.map(t=>t.id),tab,"",t=>{G.themes[i]=t;i+1<S.pmN.length?pmPick(i+1,"club"):pmAnswer()},tb=>pmPick(i,tb));
-  stage.innerHTML=`<div class="meta"><span class="tag">Perfect match · round ${G.round}</span><span>Theme ${i+1} of ${S.pmN.length}</span></div><div class="turn">${esc(S.pmN[i])}, pick a theme</div>${G.themes.length?`<p>Picked so far:</p>${pmThemeList()}`:""}${tp.html}`;
+function pmPick(i,tab,shown){
+  if(!shown){const nm=esc(S.pmN[i]);stage.innerHTML=`<div class="result"><div class="turn">Pass to ${nm}</div><p>Everyone else, look away. Themes stay hidden until everyone has picked.</p><button class="btn lime" id="show">I'm ${nm}, let me pick</button></div>`;$("#show").onclick=()=>pmPick(i,tab,true);return}
+  const tp=themePicker([],tab,"",t=>{G.themes[i]=t;i+1<S.pmN.length?pmPick(i+1,"club"):pmAnswer()},tb=>pmPick(i,tb,true));
+  stage.innerHTML=`<div class="meta"><span class="tag">Perfect match · round ${G.round}</span><span>Theme ${i+1} of ${S.pmN.length}</span></div><div class="turn">${esc(S.pmN[i])}, pick a theme</div><p>Keep it secret. Everyone sees all the themes once the last player has picked.</p>${tp.html}`;
   tp.bind();
 }
 function pmAnswer(){
