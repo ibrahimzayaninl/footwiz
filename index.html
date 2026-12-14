@@ -55,6 +55,7 @@ body.solo .score{grid-template-columns:minmax(0,1fr) auto}
 .lab{pointer-events:none}.hl.sm{font-size:22px}.lab.next .hs{fill:#a0471f}.lab.soon .hl{fill:#7d877f}.lab.soon .hs{fill:#8f9991}
 .spin{transform-origin:250px 250px;animation:roll .9s cubic-bezier(.2,.8,.2,1)}
 @keyframes roll{from{transform:translateX(-60px) rotate(-120deg);opacity:0}}
+.pmbox{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}.pmbox label{min-width:90px}.pmbox .msg{flex-basis:100%;margin:0}
 .bankline{text-align:center;color:var(--dim);font-size:13px;margin:4px 0 0}
 .tapline{text-align:center;color:var(--dim);margin:6px 0 0}
 body.home .pitch::before,body.home .pitch::after{opacity:.5}
@@ -260,6 +261,7 @@ const FR_EXACT={
 "Play your friends from different phones. This door is ready; online games come in the next step.":"Affronte tes amis depuis des téléphones différents. La porte est prête, les jeux en ligne arrivent bientôt.",
 "Create a competition":"Créer une compétition","Pick several 2-player games and play them back to back for one winner.":"Choisis plusieurs jeux à 2 et enchaîne-les pour désigner un seul vainqueur.",
 "2 players":"2 joueurs","pass the phone":"passez-vous le téléphone","Party games":"Jeux de groupe","2 to 8 players":"2 à 8 joueurs",
+"Anyone can go first. Type your answer, lock it in, then pass the phone.":"N'importe qui peut commencer. Écrivez votre réponse, validez-la, puis passez le téléphone.","Locked in ✓ (hidden)":"Validé ✓ (caché)",
 "Secret player":"Joueur secret","Bidding war":"Enchères","Perfect match":"Match parfait","Imposter":"Imposteur","Grid":"Grille","Back and forth":"Chacun son tour","Name 7":"Cite 7","Guess the year or score":"Devine l'année ou le score",
 "Pick 1 of 5 themes, each get a secret footballer from it, and ask yes or no questions against the clock. Choose the rounds or play infinite.":"Choisissez 1 thème parmi 5, chacun reçoit un footballeur secret de ce thème, puis posez des questions oui ou non contre la montre. Nombre de manches au choix, ou infini.",
 "2 to 5 players. Outbid each other on how many you can name, then prove it against the clock. Three wrong answers and you're out.":"2 à 5 joueurs. Surenchérissez sur le nombre de réponses que vous pouvez citer, puis prouvez-le contre la montre. Trois erreurs et c'est perdu.",
@@ -325,6 +327,7 @@ const FR_RX=[
 [/^They named (.+)$/,"A trouvé $1"],
 [/^(.+) was caught but stole the round by naming the player: \+2\.$/,"$1 a été démasqué mais vole la manche en trouvant le joueur : +2."],
 [/^Perfect match · round (\d+)$/,"Match parfait · manche $1"],
+[/^(\d+) themes$/,"$1 thèmes"],[/^(.+)'s footballer$/,"Footballeur de $1"],
 [/^Theme (\d+) of (\d+)$/,"Thème $1 sur $2"],
 [/^(.+), pick a theme$/,"$1, choisis un thème"],
 [/^(.+) answering$/,"$1 répond"],
@@ -935,21 +938,17 @@ function themePicker(taken,tab,title,onPick,onTab){
 }
 function pmThemeList(){return `<div class="chips">${G.themes.map((t,i)=>`<span class="chip">${esc(t.label)} <em class="pt">${esc(S.pmN[i])}</em></span>`).join("")}</div>`}
 function pmPick(i,tab){
-  const tp=themePicker(G.themes.map(t=>t.id),tab,"",t=>{G.themes[i]=t;i+1<S.pmN.length?pmPick(i+1,"club"):pmAnswer(0)},tb=>pmPick(i,tb));
+  const tp=themePicker(G.themes.map(t=>t.id),tab,"",t=>{G.themes[i]=t;i+1<S.pmN.length?pmPick(i+1,"club"):pmAnswer()},tb=>pmPick(i,tb));
   stage.innerHTML=`<div class="meta"><span class="tag">Perfect match · round ${G.round}</span><span>Theme ${i+1} of ${S.pmN.length}</span></div><div class="turn">${esc(S.pmN[i])}, pick a theme</div>${G.themes.length?`<p>Picked so far:</p>${pmThemeList()}`:""}${tp.html}`;
   tp.bind();
 }
-function pmAnswer(i){
-  if(i>=S.pmN.length)return pmReveal();
-  const nm=esc(S.pmN[i]);
-  stage.innerHTML=`<div class="result"><div class="turn">Pass to ${nm}</div><p>Everyone else, look away.</p><button class="btn lime" id="show">I'm ${nm}, let me answer</button></div>`;
-  $("#show").onclick=()=>{
-    stage.innerHTML=`<div class="meta"><span class="tag">Perfect match · round ${G.round}</span><span>${nm} answering</span></div><div class="q">Name the footballer who fits the most of these themes</div>${pmThemeList()}<form class="entry" id="f"><input id="ans" autocomplete="off" placeholder="Footballer" aria-label="Footballer"><button class="btn lime">Lock in</button></form><div class="msg" id="pm"></div>`;
-    $("#ans").focus();
-    $("#f").onsubmit=e=>{e.preventDefault();const v=$("#ans").value,k=playerIdx(v);if(k===-2)return;
-      if(k<0){const m=$("#pm");m.className="msg bad";m.textContent=`"${v}" isn't in our player database yet (${PDB.length} players). Try another.`;return}
-      G.ans[i]=k;pmAnswer(i+1)};
-  };
+function pmAnswer(){
+  const n=S.pmN.length;
+  stage.innerHTML=`<div class="meta"><span class="tag">Perfect match · round ${G.round}</span><span>${n} themes</span></div><div class="q">Name the footballer who fits the most of these themes</div>${pmThemeList()}<p>Anyone can go first. Type your answer, lock it in, then pass the phone.</p><div class="pmboxes">${S.pmN.map((nm,i)=>`<form class="entry pmbox" data-i="${i}"><label for="pa${i}"><b>${esc(nm)}</b></label><input id="pa${i}" autocomplete="off" placeholder="Footballer" aria-label="${esc(nm)}'s footballer"><button class="btn lime">Lock in</button><div class="msg" id="pm${i}"></div></form>`).join("")}</div>`;
+  stage.querySelectorAll(".pmbox").forEach(f=>f.onsubmit=e=>{e.preventDefault();const i=+f.dataset.i,inp=$("#pa"+i),v=inp.value,k=playerIdx(v);if(k===-2)return;
+    const m=$("#pm"+i);if(k<0){m.className="msg bad";m.textContent=`"${v}" isn't in our player database yet (${PDB.length} players). Try another.`;return}
+    G.ans[i]=k;f.innerHTML=`<label><b>${esc(S.pmN[i])}</b></label><span class="msg ok">Locked in ✓ (hidden)</span>`;
+    if(S.pmN.every((_,x)=>G.ans[x]!==undefined))pmReveal()});
 }
 function pmReveal(){
   const sc=G.ans.map(k=>fitsAll(PDB[k],G.themes)),top=Math.max(...sc);
