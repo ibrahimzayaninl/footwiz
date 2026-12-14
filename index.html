@@ -285,6 +285,8 @@ const FR_EXACT={
 "Current bid":"Enchère actuelle","Nobody has bid yet":"Personne n'a encore enchéri","Enter":"Valider","Type an answer":"Tape une réponse","Your answer":"Ta réponse",
 "Dashed answers were not named.":"Les réponses en pointillés n'ont pas été citées.","Next question":"Question suivante","Change category":"Changer de catégorie","Finish this game":"Terminer ce jeu",
 "Kick off":"Coup d'envoi","Enter both names.":"Entre les deux noms.","Use two different names.":"Utilise deux noms différents.","Use different names.":"Utilise des noms différents.","Enter two different names.":"Entre deux noms différents.","Pick at least 2 games.":"Choisis au moins 2 jeux.",
+"Each round, pick one of 5 themes or let the app pick one at random. You each get a secret footballer from that theme. Take turns asking yes or no questions out loud. First to name the other's player wins the round.":"À chaque manche, choisissez un thème parmi 5 ou laissez l'app en tirer un au hasard. Chacun reçoit un footballeur secret de ce thème. Posez à tour de rôle des questions oui ou non à voix haute. Le premier qui trouve le joueur de l'autre gagne la manche.",
+"Themes:":"Thèmes :","Choose each round":"Choisir à chaque manche",
 "Each round, pick one of 5 themes. You each get a secret footballer from that theme. Take turns asking yes or no questions out loud. First to name the other's player wins the round.":"À chaque manche, choisissez un thème parmi 5. Chacun reçoit un footballeur secret de ce thème. Posez à tour de rôle des questions oui ou non à voix haute. Le premier qui trouve le joueur de l'autre gagne la manche.",
 "How many rounds?":"Combien de manches ?","∞ Infinite":"∞ Infini","Time for each round?":"Temps par manche ?","No timer":"Sans chrono","Start the game":"Lancer la partie",
 "Both secret footballers come from it, and it stays on screen while you ask your questions.":"Les deux footballeurs secrets en viennent, et il reste affiché pendant vos questions.",
@@ -751,10 +753,11 @@ function secretSetup(){
   G=null;stop();if(S.comp){G={limit:5,secs:180,round:0,pts:[0,0],log:[],used:new Set()};return secretDeal()}
   const o=S.spOpt||(S.spOpt={limit:10,secs:180});
   const btn=(k,v,l)=>`<button class="btn ${o[k]===v?"lime":"ghost"}" data-${k}="${v}">${l}</button>`;
-  stage.innerHTML=`<div class="q">Each round, pick one of 5 themes. You each get a secret footballer from that theme. Take turns asking yes or no questions out loud. First to name the other's player wins the round.</div><p>How many rounds?</p><div class="row">${btn("limit",5,"5")}${btn("limit",10,"10")}${btn("limit",15,"15")}${btn("limit",0,"∞ Infinite")}</div><p>Time for each round?</p><div class="row">${btn("secs",60,"1 min")}${btn("secs",120,"2 min")}${btn("secs",180,"3 min")}${btn("secs",300,"5 min")}${btn("secs",0,"No timer")}</div><div class="row" style="margin-top:14px"><button class="btn lime" id="go">Start the game</button></div><p class="note">${o.limit?`${o.limit} rounds`:"Infinite: play until you end it"} · ${o.secs?`${o.secs/60} min a round`:"no timer"}.</p>`;
+  stage.innerHTML=`<div class="q">Each round, pick one of 5 themes or let the app pick one at random. You each get a secret footballer from that theme. Take turns asking yes or no questions out loud. First to name the other's player wins the round.</div><p>How many rounds?</p><div class="row">${btn("limit",5,"5")}${btn("limit",10,"10")}${btn("limit",15,"15")}${btn("limit",0,"∞ Infinite")}</div><p>Themes:</p><div class="row">${btn("rand",false,"Choose each round")}${btn("rand",true,"🎲 Random")}</div><p>Time for each round?</p><div class="row">${btn("secs",60,"1 min")}${btn("secs",120,"2 min")}${btn("secs",180,"3 min")}${btn("secs",300,"5 min")}${btn("secs",0,"No timer")}</div><div class="row" style="margin-top:14px"><button class="btn lime" id="go">Start the game</button></div><p class="note">${o.limit?`${o.limit} rounds`:"Infinite: play until you end it"} · ${o.secs?`${o.secs/60} min a round`:"no timer"}.</p>`;
   stage.querySelectorAll("[data-limit]").forEach(b=>b.onclick=()=>{o.limit=+b.dataset.limit;secretSetup()});
   stage.querySelectorAll("[data-secs]").forEach(b=>b.onclick=()=>{o.secs=+b.dataset.secs;secretSetup()});
-  $("#go").onclick=()=>{G={limit:o.limit,secs:o.secs,round:0,pts:[0,0],log:[],used:new Set()};secretDeal()};
+  stage.querySelectorAll("[data-rand]").forEach(b=>b.onclick=()=>{o.rand=b.dataset.rand==="true";secretSetup()});
+  $("#go").onclick=()=>{G={limit:o.limit,secs:o.secs,rand:!!o.rand,round:0,pts:[0,0],log:[],used:new Set()};secretDeal()};
 }
 function freshPlayer(){const x=unseenFirst("players",POOL.filter(x=>!G.used.has(x)))[0]||POOL[0];G.used.add(x);markSeen("players",[x]);return x}
 function secretDeal(){
@@ -762,12 +765,15 @@ function secretDeal(){
   const left=t=>PDB.filter(p=>fits(p,t)&&!G.used.has(p.name)).length;
   const opts=shuffle(THEMES.filter(t=>left(t)>=2)).slice(0,5),ch=G.round%2;
   if(opts.length<1){G.used=new Set();return secretDeal()}
-  stage.innerHTML=`<div class="meta"><span class="tag">Secret player · round ${G.round+1}${G.limit?` of ${G.limit}`:""}</span><span>This game ${G.pts[0]}–${G.pts[1]}</span></div><div class="q">${name(ch)}, pick this round's theme</div><p>Both secret footballers come from it, and it stays on screen while you ask your questions.</p><div class="pick">${opts.map((t,i)=>`<button data-t="${i}"><b>${esc(t.label)}</b></button>`).join("")}</div>${secretLog()}`;
-  stage.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{const t=opts[+b.dataset.t];G.theme=t;
+  stage.innerHTML=`<div class="meta"><span class="tag">Secret player · round ${G.round+1}${G.limit?` of ${G.limit}`:""}</span><span>This game ${G.pts[0]}–${G.pts[1]}</span></div><div class="q">${name(ch)}, pick this round's theme</div><p>Both secret footballers come from it, and it stays on screen while you ask your questions.</p><div class="pick">${opts.map((t,i)=>`<button data-t="${i}"><b>${esc(t.label)}</b></button>`).join("")}<button data-t="r"><b>🎲 Random</b></button></div>${secretLog()}`;
+  const pickT=t=>{G.theme=t;
     const names=PDB.filter(p=>fits(p,t)&&!G.used.has(p.name)).map(p=>p.name);
     G.cur=unseenFirst("players",names).slice(0,2);G.cur.forEach(x=>G.used.add(x));markSeen("players",G.cur);
     const card=p=>`<b>${esc(G.cur[p])}</b><small>Theme: ${esc(t.label)}. ${name(1-p)} has to guess this one.</small>`;
-    hand(name(0),"p1",card(0),()=>hand(name(1),"p2",card(1),secretPlay))});
+    hand(name(0),"p1",card(0),()=>hand(name(1),"p2",card(1),secretPlay))};
+  const rnd=()=>shuffle(THEMES.filter(t=>left(t)>=2))[0];
+  if(G.rand)return pickT(rnd());
+  stage.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>pickT(b.dataset.t==="r"?rnd():opts[+b.dataset.t]));
 }
 function secretLog(){return G.log.length?`<div class="scroll"><table class="tbl"><thead><tr><th>Round</th><th>Theme</th><th>${name(0)} had</th><th>${name(1)} had</th><th>Winner</th></tr></thead><tbody>${G.log.map((r,k)=>`<tr><td>${k+1}</td><td>${esc(r[3]||"")}</td><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${r[2]===null?"Skipped":name(r[2])}</td></tr>`).join("")}</tbody></table></div>`:""}
 function secretPlay(){
