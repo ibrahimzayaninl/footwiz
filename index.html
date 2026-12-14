@@ -351,6 +351,7 @@ const FR_RX=[
 [/^I can name (\d+)$/,"Je peux en citer $1"],
 [/^Prove it, (.+)$/,"Prouve-le, $1"],
 [/^(\d+) seconds to decide\. If time runs out you open at 1\.$/,"$1 secondes pour décider. Si le temps s'écoule, tu ouvres à 1."],
+[/^(\d+) seconds to decide\. (Saying prove it .+ has to prove it\. )?If time runs out you (say prove it|open at 1)\.$/,(m,n,x,y)=>`${n} secondes pour décider. ${x?"Demander la preuve te sort des enchères ; les autres peuvent encore surenchérir. Quand tous les autres sont sortis, le meilleur enchérisseur doit prouver. ":""}Si le temps s'écoule, ${y==="open at 1"?"tu ouvres à 1":"tu demandes la preuve"}.`],[/^Out of this bidding: (.+)$/,"Sortis de ces enchères : $1"],
 [/^(\d+) seconds to decide\. If time runs out you call the bid\.$/,"$1 secondes pour décider. Si le temps s'écoule, tu demandes la preuve."],
 [/^(\d+) of (\d+) ·$/,"$1 sur $2 ·"],
 [/^(.+), name (\d+) · (\d+) strikes and you're out$/,"$1, cites-en $2 · $3 erreurs et c'est perdu"],
@@ -727,14 +728,15 @@ const bn=p=>esc(G.pl[p]);
 function bidCat(c){Object.assign(G,{cat:c,deck:unseenFirst("lists",inCat(c,6)).reverse(),n:0,first:Math.floor(Math.random()*G.pl.length)});bidNext()}
 function bidNext(){
   if(!G.deck.length)G.deck=unseenFirst("lists",inCat(G.cat,6)).reverse();
-  Object.assign(G,{list:(()=>{const l=G.deck.pop();markSeen("lists",[l]);return l})(),bid:0,bidder:null,caller:null,turn:(G.first+G.n)%G.pl.length});G.n++;bidTurn();
+  Object.assign(G,{list:(()=>{const l=G.deck.pop();markSeen("lists",[l]);return l})(),bid:0,bidder:null,caller:null,out:[],turn:(G.first+G.n)%G.pl.length});G.n++;bidTurn();
 }
 function bidTable(){if(S.comp)return "";return `<div class="scroll"><table class="tbl"><thead><tr><th>Player</th><th class="num">Points</th></tr></thead><tbody>${G.pl.map((g,i)=>[g,G.pts[i]]).sort((a,b)=>b[1]-a[1]).map(r=>`<tr><td>${esc(r[0])}</td><td class="num">${r[1]}</td></tr>`).join("")}</tbody></table></div>`}
 function bidTurn(){
   const l=G.list,p=G.turn,max=l.items.length,opts=[1,2,3].map(k=>G.bid+k).filter(v=>v<=max),cn=CATS.find(c=>c[0]===G.cat)[1];
-  stage.innerHTML=`<div class="meta"><span class="tag">${esc(cn)} · question ${G.n}</span><span>${max} answers exist · <span id="secs">${BIDSECS}s</span></span></div><div class="q">${esc(l.t)}</div><div class="timer"><span id="bar"></span></div><div class="bidbox"><span>Current bid</span><b class="disp">${G.bid||"–"}</b><span>${G.bidder===null?"Nobody has bid yet":`by ${bn(G.bidder)}`}</span></div><div class="turn p${p%2+1}">${bn(p)}, ${G.bid?"raise or call":"open the bidding"}</div><div class="row" style="margin-top:12px">${opts.map(v=>`<button class="btn lime" data-v="${v}">I can name ${v}</button>`).join("")}${G.bid?`<button class="btn" id="call">Prove it, ${bn(G.bidder)}</button>`:""}</div><p class="note">${BIDSECS} seconds to decide. If time runs out you ${G.bid?"call the bid":"open at 1"}.</p>${bidTable()}`;
-  const raise=v=>{stop();G.bid=v;G.bidder=p;G.turn=(p+1)%G.pl.length;if(G.bid>=max){G.caller=G.turn;return bidProve()}bidTurn()};
-  const call=()=>{stop();G.caller=p;bidProve()};
+  stage.innerHTML=`<div class="meta"><span class="tag">${esc(cn)} · question ${G.n}</span><span>${max} answers exist · <span id="secs">${BIDSECS}s</span></span></div><div class="q">${esc(l.t)}</div><div class="timer"><span id="bar"></span></div><div class="bidbox"><span>Current bid</span><b class="disp">${G.bid||"–"}</b><span>${G.bidder===null?"Nobody has bid yet":`by ${bn(G.bidder)}`}</span></div><div class="turn p${p%2+1}">${bn(p)}, ${G.bid?"raise or call":"open the bidding"}</div><div class="row" style="margin-top:12px">${opts.map(v=>`<button class="btn lime" data-v="${v}">I can name ${v}</button>`).join("")}${G.bid?`<button class="btn" id="call">Prove it, ${bn(G.bidder)}</button>`:""}</div>${G.out.length?`<p class="note">Out of this bidding: ${G.out.map(bn).join(", ")}</p>`:""}<p class="note">${BIDSECS} seconds to decide. ${G.pl.length>2?"Saying prove it takes you out of the bidding; the others can still raise. When everyone else is out, the top bidder has to prove it. ":""}If time runs out you ${G.bid?"say prove it":"open at 1"}.</p>${bidTable()}`;
+  const nextIn=from=>{const n=G.pl.length;for(let k=1;k<=n;k++){const q=(from+k)%n;if(q!==G.bidder&&!G.out.includes(q))return q}return -1};
+  const raise=v=>{stop();G.bid=v;G.bidder=p;const nx=nextIn(p);if(G.bid>=max||nx<0){G.caller=nx<0?G.caller:nx;return bidProve()}G.turn=nx;bidTurn()};
+  const call=()=>{stop();G.caller=p;G.out.push(p);const nx=nextIn(p);if(nx<0)return bidProve();G.turn=nx;bidTurn()};
   stage.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>raise(+b.dataset.v));
   const c=$("#call");if(c)c.onclick=call;
   timer(BIDSECS,()=>G.bid?call():raise(1));
