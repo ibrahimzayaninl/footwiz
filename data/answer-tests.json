@@ -1,0 +1,250 @@
+{
+ "note": "Test set for the smart answer check. 'meant' = the player typed it and meant 'want'. Others are not in the database and must never be accepted.",
+ "cases": [
+  {
+   "typed": "Ronaldino",
+   "want": "Ronaldinho",
+   "wantId": "p038",
+   "kind": "meant"
+  },
+  {
+   "typed": "Ibrahimovich",
+   "want": "Zlatan Ibrahimović",
+   "wantId": "p029",
+   "kind": "meant"
+  },
+  {
+   "typed": "Lewandoski",
+   "want": "Robert Lewandowski",
+   "wantId": "p009",
+   "kind": "meant"
+  },
+  {
+   "typed": "Mbape",
+   "want": "Kylian Mbappé",
+   "wantId": "p003",
+   "kind": "meant"
+  },
+  {
+   "typed": "Haland",
+   "want": "Erling Haaland",
+   "wantId": "p004",
+   "kind": "meant"
+  },
+  {
+   "typed": "Benzéma",
+   "want": "Karim Benzema",
+   "wantId": "p014",
+   "kind": "meant"
+  },
+  {
+   "typed": "Griezman",
+   "want": "Antoine Griezmann",
+   "wantId": "p015",
+   "kind": "meant"
+  },
+  {
+   "typed": "Debruine",
+   "want": "Kevin De Bruyne",
+   "wantId": "p007",
+   "kind": "meant"
+  },
+  {
+   "typed": "Modrich",
+   "want": "Luka Modrić",
+   "wantId": "p008",
+   "kind": "meant"
+  },
+  {
+   "typed": "Neimar",
+   "want": "Neymar",
+   "wantId": "p005",
+   "kind": "meant"
+  },
+  {
+   "typed": "Messy",
+   "want": "Lionel Messi",
+   "wantId": "p001",
+   "kind": "meant"
+  },
+  {
+   "typed": "Cristiano",
+   "want": "Cristiano Ronaldo",
+   "wantId": "p002",
+   "kind": "meant"
+  },
+  {
+   "typed": "CR7",
+   "want": "Cristiano Ronaldo",
+   "wantId": "p002",
+   "kind": "meant"
+  },
+  {
+   "typed": "R9",
+   "want": "Ronaldo Nazário",
+   "wantId": "p039",
+   "kind": "meant"
+  },
+  {
+   "typed": "Zizou",
+   "want": "Zinedine Zidane",
+   "wantId": "p037",
+   "kind": "meant"
+  },
+  {
+   "typed": "Mo Sala",
+   "want": "Mohamed Salah",
+   "wantId": "p006",
+   "kind": "meant"
+  },
+  {
+   "typed": "Van Dyke",
+   "want": "Virgil van Dijk",
+   "wantId": "p013",
+   "kind": "meant"
+  },
+  {
+   "typed": "Chesny",
+   "kind": "not in database",
+   "note": "Szczęsny"
+  },
+  {
+   "typed": "Kvara",
+   "kind": "not in database",
+   "note": "Kvaratskhelia"
+  },
+  {
+   "typed": "Obameyang",
+   "want": "Pierre-Emerick Aubameyang",
+   "wantId": "p135",
+   "kind": "meant"
+  },
+  {
+   "typed": "Curtwa",
+   "want": "Thibaut Courtois",
+   "wantId": "p024",
+   "kind": "meant"
+  },
+  {
+   "typed": "Swainsteiger",
+   "want": "Bastian Schweinsteiger",
+   "wantId": "p094",
+   "kind": "meant"
+  },
+  {
+   "typed": "Perlo",
+   "want": "Andrea Pirlo",
+   "wantId": "p043",
+   "kind": "meant"
+  },
+  {
+   "typed": "Kante",
+   "want": "N'Golo Kanté",
+   "wantId": "p055",
+   "kind": "meant"
+  },
+  {
+   "typed": "Gundogan",
+   "want": "İlkay Gündoğan",
+   "wantId": "p098",
+   "kind": "meant"
+  },
+  {
+   "typed": "Odegard",
+   "kind": "not in database",
+   "note": "Ødegaard"
+  },
+  {
+   "typed": "Chavi",
+   "want": "Xavi",
+   "wantId": "p032",
+   "kind": "meant"
+  },
+  {
+   "typed": "Inyesta",
+   "want": "Andrés Iniesta",
+   "wantId": "p031",
+   "kind": "meant"
+  },
+  {
+   "typed": "Hakimy",
+   "want": "Achraf Hakimi",
+   "wantId": "p019",
+   "kind": "meant"
+  },
+  {
+   "typed": "Vini Jr",
+   "want": "Vinícius Júnior",
+   "wantId": "p012",
+   "kind": "meant"
+  },
+  {
+   "typed": "Messias",
+   "kind": "look-alike, not in database"
+  },
+  {
+   "typed": "Kean",
+   "kind": "look-alike, not in database"
+  },
+  {
+   "typed": "Salas",
+   "kind": "look-alike, not in database"
+  },
+  {
+   "typed": "Mendy",
+   "kind": "look-alike, not in database"
+  },
+  {
+   "typed": "De Ligt",
+   "kind": "look-alike, not in database"
+  },
+  {
+   "typed": "Reus",
+   "kind": "look-alike, not in database"
+  },
+  {
+   "typed": "Jota",
+   "kind": "look-alike, not in database"
+  },
+  {
+   "typed": "Thuram",
+   "kind": "look-alike, not in database"
+  },
+  {
+   "typed": "Lukaku",
+   "kind": "look-alike, not in database"
+  },
+  {
+   "typed": "Camavinga",
+   "kind": "look-alike, not in database"
+  },
+  {
+   "typed": "Araujo",
+   "kind": "look-alike, not in database"
+  },
+  {
+   "typed": "Vitinha",
+   "kind": "look-alike, not in database"
+  },
+  {
+   "typed": "Theo Hernandez",
+   "kind": "look-alike, not in database"
+  },
+  {
+   "typed": "Martinez",
+   "kind": "ambiguous: two Martínez in the database"
+  },
+  {
+   "typed": "Neves",
+   "kind": "look-alike, not in database"
+  },
+  {
+   "typed": "Gavi",
+   "kind": "look-alike, not in database"
+  },
+  {
+   "typed": "Kompany",
+   "kind": "look-alike, not in database"
+  }
+ ]
+}

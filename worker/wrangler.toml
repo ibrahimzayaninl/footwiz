@@ -1,0 +1,14 @@
+# Only needed if you deploy with the Wrangler CLI. The dashboard steps in README.md do the same.
+name = "footwiz-check"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://ibrahimzayaninl.github.io"
+DATA_URL = "https://ibrahimzayaninl.github.io/footwiz/data/players.json"
+
+# Daily ping at 06:00 UTC so the free Qdrant cluster is never idle for a week
+[triggers]
+crons = ["0 6 * * *"]
+
+# Secrets (never in this file): wrangler secret put QDRANT_URL / QDRANT_KEY / ADMIN_TOKEN
