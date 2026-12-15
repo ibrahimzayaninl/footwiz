@@ -949,6 +949,17 @@ function compGameEnd(title,sub){
 /* Player database helpers */
 const fits=(p,t)=>{const [ty,v]=t.id.split(/:(.*)/);return ty==="club"?p.clubs.includes(v):ty==="nation"?p.nation===v:ty==="league"?p.leagues.includes(v):p.trophies.includes(v)};
 const playerIdx=v=>matchIdx(PDB.map(p=>[p.name,...p.aliases]),v);
+/* Smart answer check (Qdrant trial, see worker/README.md). Asked only when the typo check above finds no player.
+   Answers accept (use it) or suggest ("Did you mean ...?"). Slow, down or empty URL: the game behaves as before. */
+const SMART_URL="";
+async function smartPlayer(v){
+  if(!SMART_URL||!navigator.onLine)return null;
+  const ac=new AbortController(),t=setTimeout(()=>ac.abort(),1500);
+  try{const r=await fetch(SMART_URL+"/check",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({text:v}),signal:ac.signal});
+    if(!r.ok)return null;const d=await r.json(),k=PDB.findIndex(p=>p.id===d.id);
+    return k<0||(d.verdict!=="accept"&&d.verdict!=="suggest")?null:{k,sure:d.verdict==="accept"};
+  }catch(e){return null}finally{clearTimeout(t)}
+}
 const fitsAll=(p,ts)=>ts.filter(t=>fits(p,t)).length;
 const TTYPES=[["club","Club"],["nation","Country"],["league","League"],["trophy","Trophy"]];
 
@@ -976,10 +987,15 @@ function pmPick(i,tab,shown){
 function pmAnswer(){
   const n=S.pmN.length;
   stage.innerHTML=`<div class="meta"><span class="tag">Perfect match · round ${G.round}</span><span>${n} themes</span></div><div class="q">Name the footballer who fits the most of these themes</div>${pmThemeList()}<p>Anyone can go first. Type your answer, lock it in, then pass the phone.</p><div class="pmboxes">${S.pmN.map((nm,i)=>`<form class="entry pmbox" data-i="${i}"><label for="pa${i}"><b>${esc(nm)}</b></label><input id="pa${i}" autocomplete="off" placeholder="Footballer" aria-label="${esc(nm)}'s footballer"><button class="btn lime">Lock in</button><div class="msg" id="pm${i}"></div></form>`).join("")}</div>`;
-  stage.querySelectorAll(".pmbox").forEach(f=>f.onsubmit=e=>{e.preventDefault();const i=+f.dataset.i,inp=$("#pa"+i),v=inp.value,k=playerIdx(v);if(k===-2)return;
-    const m=$("#pm"+i);if(k<0){m.className="msg bad";m.textContent=`"${v}" isn't in our player database yet (${PDB.length} players). Try another.`;return}
-    G.ans[i]=k;f.innerHTML=`<label><b>${esc(S.pmN[i])}</b></label><span class="msg ok">Locked in ✓ (hidden)</span>`;
-    if(S.pmN.every((_,x)=>G.ans[x]!==undefined))pmReveal()});
+  stage.querySelectorAll(".pmbox").forEach(f=>f.onsubmit=async e=>{e.preventDefault();const g0=G,i=+f.dataset.i,inp=$("#pa"+i),v=inp.value;let k=playerIdx(v);if(k===-2)return;
+    const m=$("#pm"+i);
+    const lock=k=>{G.ans[i]=k;f.innerHTML=`<label><b>${esc(S.pmN[i])}</b></label><span class="msg ok">Locked in ✓ (hidden)</span>`;
+      if(S.pmN.every((_,x)=>G.ans[x]!==undefined))pmReveal()};
+    if(k<0){const s=await smartPlayer(v);if(G!==g0)return;
+      if(s&&s.sure)k=s.k;
+      else if(s){m.className="msg";m.innerHTML=`Did you mean <b>${esc(PDB[s.k].name)}</b>? <button type="button" class="btn ghost">Yes, lock it in</button>`;m.querySelector("button").onclick=()=>lock(s.k);return}}
+    if(k<0){m.className="msg bad";m.textContent=`"${v}" isn't in our player database yet (${PDB.length} players). Try another.`;return}
+    lock(k)});
 }
 function pmReveal(){
   const sc=G.ans.map(k=>fitsAll(PDB[k],G.themes)),top=Math.max(...sc);
@@ -1050,8 +1066,14 @@ function gridAfter(msg,cls,ok){
   if(!solo&&G.miss>=4)return gridEnd("Four misses in a row, the board is closed");
   gridDraw(msg,cls);
 }
-function gridGuess(v){
-  const i=G.sel;if(i<0)return;const k=playerIdx(v);if(k===-2)return;
+async function gridGuess(v){
+  const i=G.sel,g0=G;if(i<0)return;let k=playerIdx(v);if(k===-2)return;
+  if(k<0){const s=await smartPlayer(v);if(G!==g0||G.over||G.sel!==i)return;
+    if(s&&s.sure){k=s.k;lastFix=true}
+    else if(s)return gridDraw(`Did you mean ${esc(PDB[s.k].name)}?`,"",{label:`Yes, I meant ${esc(PDB[s.k].name)}`,go:()=>{lastFix=true;gridResolve(i,v,s.k)}})}
+  gridResolve(i,v,k);
+}
+function gridResolve(i,v,k){
   const r=G.rows[Math.floor(i/G.n)],c=G.cols[i%G.n],opp=1-G.turn,solo=G.mode==="solo";
   const ov=lbl=>solo?null:{label:`${name(opp)} accepts ${lbl}`,go:()=>{G.turn=G.turn;gridClaim(i,v.trim());gridAfter(`${esc(v.trim())} accepted by ${name(opp)}.`,"ok",true)}};
   if(k<0){const msg=`"${esc(v)}" isn't in our player database yet.${solo?"":" Turn over, unless your opponent accepts it."}`;const save={i,v};
