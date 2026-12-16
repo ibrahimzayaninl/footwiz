@@ -200,8 +200,8 @@ function useBank(b){
   MATCHES=b.matches.map(m=>({id:m.id,d:m.competition,h:m.home,a:m.away,hg:m.homeGoals,ag:m.awayGoals,y:m.year,n:m.note,theme:m.theme}));
 }
 const PLAYERS_URL="data/players.json";
-let PDB=[],THEMES=[];
-async function loadBank(){const [r,q]=await Promise.all([fetch(BANK_URL),fetch(PLAYERS_URL)]);if(!r.ok||!q.ok)throw new Error("HTTP "+(r.ok?q.status:r.status));useBank(await r.json());const pd=await q.json();PDB=pd.players;THEMES=pd.themes}
+let PDB=[],CARDS=[],THEMES=[];
+async function loadBank(){const [r,q]=await Promise.all([fetch(BANK_URL),fetch(PLAYERS_URL)]);if(!r.ok||!q.ok)throw new Error("HTTP "+(r.ok?q.status:r.status));useBank(await r.json());const pd=await q.json();PDB=pd.players;CARDS=PDB.filter(p=>!p.pool);THEMES=pd.themes}
 function bankCounts(){return {quiz:QUIZ.length,lists:LISTS.length,answers:LISTS.reduce((s,l)=>s+l.items.length,0),careers:CAREERS.length,matches:MATCHES.length,players:POOL.length,pdb:PDB.length}}
 /* Don't repeat: remember what this device has already been asked, and serve unseen items first */
 let SEEN={};try{SEEN=JSON.parse(localStorage.getItem("footwiz-seen")||"{}")}catch(e){SEEN={}}
@@ -236,6 +236,82 @@ const FR_EXACT={
 "Clubs that have won the UEFA Cup / Europa League since 2000 (to 2025)":"Clubs vainqueurs de la Coupe UEFA / Ligue Europa depuis 2000 (jusqu'à 2025)",
 "Nations that have won the Copa América (to 2024)":"Pays vainqueurs de la Copa América (jusqu'à 2024)",
 "Nations at the 2014 World Cup":"Pays présents à la Coupe du monde 2014",
+"Clubs that have played in the Premier League, 1992–93 to 2024–25":"Clubs ayant joué en la Premier League, de 1992–93 à 2024–25",
+"Clubs that have played in La Liga, 2000–01 to 2024–25":"Clubs ayant joué en la Liga, de 2000–01 à 2024–25",
+"Clubs that have played in Serie A, 2000–01 to 2024–25":"Clubs ayant joué en la Serie A, de 2000–01 à 2024–25",
+"Clubs that have played in the Bundesliga, 2000–01 to 2024–25":"Clubs ayant joué en la Bundesliga, de 2000–01 à 2024–25",
+"Clubs that have played in Ligue 1, 2000–01 to 2024–25":"Clubs ayant joué en la Ligue 1, de 2000–01 à 2024–25",
+"Clubs that have played in the Eredivisie, 2000–01 to 2024–25":"Clubs ayant joué en l'Eredivisie, de 2000–01 à 2024–25",
+"Clubs that have played in the Portuguese top flight, 2000–01 to 2024–25":"Clubs ayant joué en la première division portugaise, de 2000–01 à 2024–25",
+"Clubs that have played in the Belgian top flight, 2000–01 to 2024–25":"Clubs ayant joué en la première division belge, de 2000–01 à 2024–25",
+"Clubs that have played in the Süper Lig, 2000–01 to 2024–25":"Clubs ayant joué en la Süper Lig, de 2000–01 à 2024–25",
+"Clubs that have played in the Scottish top flight, 2000–01 to 2024–25":"Clubs ayant joué en la première division écossaise, de 2000–01 à 2024–25",
+"Liga Portugal clubs in 2024–25":"Clubs de Liga Portugal en 2024–25",
+"Belgian Pro League clubs in 2024–25":"Clubs de Pro League belge en 2024–25",
+"Süper Lig clubs in 2024–25":"Clubs de Süper Lig en 2024–25",
+"Scottish Premiership clubs in 2024–25":"Clubs de Premiership écossaise en 2024–25",
+"Clubs that have won the Süper Lig since 1990–91 (to 2024–25)":"Clubs ayant gagné la Süper Lig depuis 1990–91 (jusqu'à 2024–25)",
+"Clubs that have won the Belgian league since 1990–91 (to 2024–25)":"Clubs champions de Belgique depuis 1990–91 (jusqu'à 2024–25)",
+"Nations at the 1990 World Cup":"Pays présents à la Coupe du monde 1990",
+"Nations at the 1994 World Cup":"Pays présents à la Coupe du monde 1994",
+"Nations at the 1998 World Cup":"Pays présents à la Coupe du monde 1998",
+"Nations at the 2002 World Cup":"Pays présents à la Coupe du monde 2002",
+"Nations at the 2006 World Cup":"Pays présents à la Coupe du monde 2006",
+"Nations at the 2010 World Cup":"Pays présents à la Coupe du monde 2010",
+"France's 1998 World Cup squad":"L'effectif de la France à la Coupe du monde 1998",
+"Brazil's 2002 World Cup squad":"L'effectif du Brésil à la Coupe du monde 2002",
+"Italy's 2006 World Cup squad":"L'effectif de l'Italie à la Coupe du monde 2006",
+"Spain's 2010 World Cup squad":"L'effectif de l'Espagne à la Coupe du monde 2010",
+"Germany's 2014 World Cup squad":"L'effectif de l'Allemagne à la Coupe du monde 2014",
+"Argentina's 2022 World Cup squad":"L'effectif de l'Argentine à la Coupe du monde 2022",
+"Men's World Cup players with 10 or more goals (to 2022)":"Joueurs avec 10 buts ou plus en Coupe du monde masculine (jusqu'en 2022)",
+"Players who scored in a men's World Cup final, 1970–2022":"Buteurs en finale de Coupe du monde masculine, 1970–2022",
+"Men's World Cup Golden Ball winners (1982–2022)":"Vainqueurs du Ballon d'or de la Coupe du monde masculine (1982–2022)",
+"African nations that have played at a men's World Cup (to 2022)":"Pays africains ayant joué une Coupe du monde masculine (jusqu'en 2022)",
+"Nations that reached a men's World Cup semi-final, 1990–2022":"Pays demi-finalistes d'une Coupe du monde masculine, 1990–2022",
+"Nations at Euro 2016":"Pays présents à l'Euro 2016",
+"Nations at Euro 2020 (played in 2021)":"Pays présents à l'Euro 2020 (joué en 2021)",
+"Nations at the 2024 Copa América":"Pays présents à la Copa América 2024",
+"Nations at AFCON 2021 (played in 2022)":"Pays présents à la CAN 2021 (jouée en 2022)",
+"Nations that have won the Asian Cup (to 2023 edition)":"Pays vainqueurs de la Coupe d'Asie (jusqu'à l'édition 2023)",
+"Players who played for both Real Madrid and Barcelona (since 1990)":"Joueurs passés par le Real Madrid et le Barça (depuis 1990)",
+"Players who played for both Inter and AC Milan (since 1990)":"Joueurs passés par l'Inter et l'AC Milan (depuis 1990)",
+"Players who played for both Arsenal and Tottenham (since 1990)":"Joueurs passés par Arsenal et Tottenham (depuis 1990)",
+"Players who played for both Liverpool and Everton (since 1990)":"Joueurs passés par Liverpool et Everton (depuis 1990)",
+"Players who played for both Manchester United and Manchester City (since 1990)":"Joueurs passés par Manchester United et Manchester City (depuis 1990)",
+"Players who played for both Juventus and Inter (since 1990)":"Joueurs passés par la Juventus et l'Inter (depuis 1990)",
+"Players who played for both Lazio and Roma (since 1990)":"Joueurs passés par la Lazio et la Roma (depuis 1990)",
+"Players who played for both Paris Saint-Germain and Marseille (since 1990)":"Joueurs passés par le PSG et l'OM (depuis 1990)",
+"Players who played for both Benfica and Porto (since 1990)":"Joueurs passés par Benfica et Porto (depuis 1990)",
+"Players who played for both Galatasaray and Fenerbahçe (since 1990)":"Joueurs passés par Galatasaray et Fenerbahçe (depuis 1990)",
+"Players who played for both Ajax and Feyenoord (since 1990)":"Joueurs passés par l'Ajax et Feyenoord (depuis 1990)",
+"Players who played for both Bayern Munich and Borussia Dortmund (since 1990)":"Joueurs passés par le Bayern et Dortmund (depuis 1990)",
+"Players who played for both Real Madrid and Atlético Madrid (since 1990)":"Joueurs passés par le Real Madrid et l'Atlético (depuis 1990)",
+"Players who played for both Sevilla and Real Betis (since 1990)":"Joueurs passés par Séville et le Betis (depuis 1990)",
+"Players who played for both Chelsea and Arsenal (since 1990)":"Joueurs passés par Chelsea et Arsenal (depuis 1990)",
+"Players who played for both Juventus and AC Milan (since 1990)":"Joueurs passés par la Juventus et l'AC Milan (depuis 1990)",
+"Players who played for both Beşiktaş and Galatasaray (since 1990)":"Joueurs passés par Beşiktaş et Galatasaray (depuis 1990)",
+"Players who played for both Sporting CP and Benfica (since 1990)":"Joueurs passés par le Sporting et Benfica (depuis 1990)",
+"Players who played for both Chelsea and Liverpool (since 1990)":"Joueurs passés par Chelsea et Liverpool (depuis 1990)",
+"Clubs Samuel Eto'o played for (loans included, to summer 2025)":"Clubs où a joué Samuel Eto'o (prêts compris, jusqu'à l'été 2025)",
+"Clubs Romelu Lukaku played for (loans included, to summer 2025)":"Clubs où a joué Romelu Lukaku (prêts compris, jusqu'à l'été 2025)",
+"Clubs Mario Balotelli played for (loans included, to summer 2025)":"Clubs où a joué Mario Balotelli (prêts compris, jusqu'à l'été 2025)",
+"Clubs Kevin-Prince Boateng played for (loans included, to summer 2025)":"Clubs où a joué Kevin-Prince Boateng (prêts compris, jusqu'à l'été 2025)",
+"Clubs Christian Vieri played for (loans included, to summer 2025)":"Clubs où a joué Christian Vieri (prêts compris, jusqu'à l'été 2025)",
+"Clubs Radamel Falcao played for (loans included, to summer 2025)":"Clubs où a joué Radamel Falcao (prêts compris, jusqu'à l'été 2025)",
+"Clubs Edin Džeko played for (loans included, to summer 2025)":"Clubs où a joué Edin Džeko (prêts compris, jusqu'à l'été 2025)",
+"Clubs Gonzalo Higuaín played for (loans included, to summer 2025)":"Clubs où a joué Gonzalo Higuaín (prêts compris, jusqu'à l'été 2025)",
+"Clubs Hernán Crespo played for (loans included, to summer 2025)":"Clubs où a joué Hernán Crespo (prêts compris, jusqu'à l'été 2025)",
+"Clubs Javier Saviola played for (loans included, to summer 2025)":"Clubs où a joué Javier Saviola (prêts compris, jusqu'à l'été 2025)",
+"Clubs Lassana Diarra played for (loans included, to summer 2025)":"Clubs où a joué Lassana Diarra (prêts compris, jusqu'à l'été 2025)",
+"Clubs Alexis Sánchez played for (loans included, to summer 2025)":"Clubs où a joué Alexis Sánchez (prêts compris, jusqu'à l'été 2025)",
+"Clubs Antonio Cassano played for (loans included, to summer 2025)":"Clubs où a joué Antonio Cassano (prêts compris, jusqu'à l'été 2025)",
+"Clubs Robinho played for (loans included, to summer 2025)":"Clubs où a joué Robinho (prêts compris, jusqu'à l'été 2025)",
+"Clubs Olivier Giroud played for (loans included, to summer 2025)":"Clubs où a joué Olivier Giroud (prêts compris, jusqu'à l'été 2025)",
+"Clubs Pierre-Emerick Aubameyang played for (loans included, to summer 2025)":"Clubs où a joué Pierre-Emerick Aubameyang (prêts compris, jusqu'à l'été 2025)",
+"Liga Portugal":"Liga Portugal",
+"Belgian Pro League":"Pro League belge",
+"Scottish Premiership":"Premiership écossaise",
 "Nations at the 2018 World Cup":"Pays présents à la Coupe du monde 2018",
 "World Cup Golden Boot winners, 1990–2022":"Meilleurs buteurs de Coupe du monde, 1990–2022",
 "Nations that have hosted the Euros (not counting the multi-country Euro 2020)":"Pays hôtes de l'Euro (sans l'Euro 2020 multi-pays)",
@@ -309,8 +385,8 @@ const FR_EXACT={
 "Won the World Cup":"Vainqueur de la Coupe du monde","Won the Champions League":"Vainqueur de la Ligue des champions","Won the Ballon d'Or":"Ballon d'Or","Won the Euros":"Vainqueur de l'Euro","Won the Copa América":"Vainqueur de la Copa América","Won AFCON":"Vainqueur de la CAN",
 "Champions League":"Ligue des champions","Albania":"Albanie","Algeria":"Algérie","Argentina":"Argentine","Australia":"Australie","Austria":"Autriche","Belgium":"Belgique","Brazil":"Brésil","Cameroon":"Cameroun","Chile":"Chili","Croatia":"Croatie","Czech Republic":"République tchèque","Czechoslovakia":"Tchécoslovaquie","DR Congo":"RD Congo","Denmark":"Danemark","Ecuador":"Équateur","Egypt":"Égypte","England":"Angleterre","Ethiopia":"Éthiopie","Georgia":"Géorgie","Germany":"Allemagne","Greece":"Grèce","Hungary":"Hongrie","Italy":"Italie","Ivory Coast":"Côte d'Ivoire","Japan":"Japon","Mexico":"Mexique","Morocco":"Maroc","Netherlands":"Pays-Bas","Nigeria":"Nigéria","Poland":"Pologne","Romania":"Roumanie","Russia":"Russie","Saudi Arabia":"Arabie saoudite","Scotland":"Écosse","Senegal":"Sénégal","Serbia":"Serbie","Slovakia":"Slovaquie","Slovenia":"Slovénie","South Africa":"Afrique du Sud","South Korea":"Corée du Sud","Soviet Union":"Union soviétique","Spain":"Espagne","Sudan":"Soudan","Sweden":"Suède","Switzerland":"Suisse","Tunisia":"Tunisie","Turkey":"Turquie","United States":"États-Unis","Wales":"Pays de Galles","Zambia":"Zambie","Euros":"Euro","AFCON":"CAN","Saudi Pro League":"Saudi Pro League"
 };
-const FR_FROM={Brazil:"Originaire du Brésil",Spain:"Originaire d'Espagne",France:"Originaire de France",Germany:"Originaire d'Allemagne",England:"Originaire d'Angleterre",Netherlands:"Originaire des Pays-Bas",Italy:"Originaire d'Italie",Argentina:"Originaire d'Argentine",Portugal:"Originaire du Portugal"};
-const FR_NATION={Brazil:"Brésil",Spain:"Espagne",France:"France",Germany:"Allemagne",England:"Angleterre",Netherlands:"Pays-Bas",Italy:"Italie",Argentina:"Argentine",Portugal:"Portugal"};
+const FR_FROM={Brazil:"Originaire du Brésil",Spain:"Originaire d'Espagne",France:"Originaire de France",Germany:"Originaire d'Allemagne",England:"Originaire d'Angleterre",Netherlands:"Originaire des Pays-Bas",Italy:"Originaire d'Italie",Argentina:"Originaire d'Argentine",Portugal:"Originaire du Portugal",Belgium:"Originaire de Belgique",Croatia:"Originaire de Croatie",Uruguay:"Originaire d'Uruguay",Switzerland:"Originaire de Suisse",Poland:"Originaire de Pologne",Nigeria:"Originaire du Nigeria",Turkey:"Originaire de Turquie",Serbia:"Originaire de Serbie",Denmark:"Originaire du Danemark",Japan:"Originaire du Japon"};
+const FR_NATION={Brazil:"Brésil",Spain:"Espagne",France:"France",Germany:"Allemagne",England:"Angleterre",Netherlands:"Pays-Bas",Italy:"Italie",Argentina:"Argentine",Portugal:"Portugal",Belgium:"Belgique",Croatia:"Croatie",Uruguay:"Uruguay",Switzerland:"Suisse",Poland:"Pologne",Nigeria:"Nigeria",Turkey:"Turquie",Serbia:"Serbie",Denmark:"Danemark",Japan:"Japon"};
 const T=x=>tr(x);
 const FR_RX=[
 [/^From (.+)$/,(m,a)=>FR_FROM[a]||`Originaire de ${a}`],
@@ -799,12 +875,12 @@ function secretSetup(){
 function freshPlayer(){const x=unseenFirst("players",POOL.filter(x=>!G.used.has(x)))[0]||POOL[0];G.used.add(x);markSeen("players",[x]);return x}
 function secretDeal(){
   if(G.limit&&G.round>=G.limit)return secretEnd();
-  const left=t=>PDB.filter(p=>fits(p,t)&&!G.used.has(p.name)).length;
+  const left=t=>CARDS.filter(p=>fits(p,t)&&!G.used.has(p.name)).length;
   const opts=shuffle(THEMES.filter(t=>left(t)>=2)).slice(0,5),ch=G.round%2;
   if(opts.length<1){G.used=new Set();return secretDeal()}
   stage.innerHTML=`<div class="meta"><span class="tag">Secret player · round ${G.round+1}${G.limit?` of ${G.limit}`:""}</span><span>This game ${G.pts[0]}–${G.pts[1]}</span></div><div class="q">${name(ch)}, pick this round's theme</div><p>Both secret footballers come from it, and it stays on screen while you ask your questions.</p><div class="pick">${opts.map((t,i)=>`<button data-t="${i}"><b>${esc(t.label)}</b></button>`).join("")}<button data-t="r"><b>🎲 Random</b></button></div>${secretLog()}`;
   const pickT=t=>{G.theme=t;
-    const names=PDB.filter(p=>fits(p,t)&&!G.used.has(p.name)).map(p=>p.name);
+    const names=CARDS.filter(p=>fits(p,t)&&!G.used.has(p.name)).map(p=>p.name);
     G.cur=unseenFirst("players",names).slice(0,2);G.cur.forEach(x=>G.used.add(x));markSeen("players",G.cur);
     const card=p=>`<b>${esc(G.cur[p])}</b><small>Theme: ${esc(t.label)}. ${name(1-p)} has to guess this one.</small>`;
     hand(name(0),"p1",card(0),()=>hand(name(1),"p2",card(1),secretPlay))};
@@ -850,7 +926,7 @@ function impNext(){
 }
 function impDeal(){
   if(S.impMode==="pick"){
-    const opts=shuffle(THEMES.filter(t=>PDB.filter(p=>fits(p,t)).length>=4)).slice(0,5);
+    const opts=shuffle(THEMES.filter(t=>CARDS.filter(p=>fits(p,t)).length>=4)).slice(0,5);
     stage.innerHTML=`<div class="q">Pick this round's theme</div><p>Everyone's footballer, the imposter's too, comes from it.</p><div class="pick">${opts.map((t,i)=>`<button data-t="${i}"><b>${esc(t.label)}</b></button>`).join("")}<button data-t="r"><b>🎲 Random</b></button></div>`;
     stage.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>impDealWith(b.dataset.t==="r"?null:opts[+b.dataset.t]));
     return;
@@ -859,8 +935,8 @@ function impDeal(){
 }
 function impDealWith(theme){
   let who,decoy;
-  if(theme){const names=PDB.filter(p=>fits(p,theme)).map(p=>p.name);who=fresh("players",names,1)[0];decoy=shuffle(names.filter(x=>x!==who))[0]}
-  else{const all=[...new Set([...PDB.map(p=>p.name),...POOL])];who=fresh("players",all,1)[0];decoy=impDecoy(who)}
+  if(theme){const names=CARDS.filter(p=>fits(p,theme)).map(p=>p.name);who=fresh("players",names,1)[0];decoy=shuffle(names.filter(x=>x!==who))[0]}
+  else{const all=[...new Set([...CARDS.map(p=>p.name),...POOL])];who=fresh("players",all,1)[0];decoy=impDecoy(who)}
   G={who,decoy,theme,imp:impNext(),out:[]};
   const th=theme?`Theme: ${esc(theme.label)}. `:"";
   const step=i=>{if(i>=S.grp.length)return impClues();
@@ -871,7 +947,7 @@ function impDealWith(theme){
 function impDecoy(who){
   const key=norm(who),me=PDB.find(p=>norm(p.name)===key||p.aliases.some(a=>norm(a)===key));
   if(me){const score=p=>(p.nation===me.nation?2:0)+p.clubs.filter(c=>me.clubs.includes(c)).length*2+p.leagues.filter(l=>me.leagues.includes(l)).length;
-    const close=PDB.filter(p=>p!==me).map(p=>[p,score(p)]).filter(x=>x[1]>=3);
+    const close=CARDS.filter(p=>p!==me).map(p=>[p,score(p)]).filter(x=>x[1]>=3);
     if(close.length)return shuffle(close.sort((a,b)=>b[1]-a[1]).slice(0,8))[0][0].name}
   return shuffle(POOL.filter(x=>norm(x)!==key))[0];
 }

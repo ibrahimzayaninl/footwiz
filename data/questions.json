@@ -1,10 +1,16 @@
 {
  "meta": {
   "name": "FootWiz question bank",
-  "version": 1,
-  "updated": "2026-12-14",
+  "version": 2,
+  "updated": "2026-12-16",
   "factsUpTo": "Finished seasons and tournaments up to 2024–25",
-  "note": "Edit this file to add questions. The app reads it at start-up; later this can be swapped for an API that returns the same shape. French country names are included as aliases so French players can answer in French."
+  "note": "Edit this file to add questions. The app reads it at start-up; later this can be swapped for an API that returns the same shape. French country names are included as aliases so French players can answer in French.",
+  "sources": [
+   "League seasons: schochastics/football-data (ODC-BY 1.0)",
+   "World Cup squads, goals and awards: Fjelstul World Cup Database (CC BY-SA 4.0)",
+   "International tournaments: martj42/international_results (CC0)",
+   "Played-for-both lists: Wikidata (CC0)"
+  ]
  },
  "categories": [
   {
@@ -5415,6 +5421,11501 @@
      "aliases": [
       "Giroud"
      ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l46",
+   "title": "Clubs that have played in the Premier League, 1992–93 to 2024–25",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Arsenal",
+     "aliases": [
+      "Arsenal F.C.",
+      "Arsenal FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Aston Villa",
+     "aliases": [
+      "Aston Villa F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Barnsley",
+     "aliases": [
+      "Barnsley F.C.",
+      "Barnsley FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Birmingham City",
+     "aliases": [
+      "Birmingham City F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Blackburn Rovers",
+     "aliases": [
+      "Blackburn Rovers F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Blackpool",
+     "aliases": [
+      "Blackpool F.C.",
+      "Blackpool FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bolton",
+     "aliases": [
+      "Bolton Wanderers",
+      "Bolton Wanderers F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Bournemouth",
+     "aliases": [
+      "AFC Bournemouth"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bradford City",
+     "aliases": [
+      "Bradford City A.F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Brentford",
+     "aliases": [
+      "Brentford F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Brighton & Hove Albion",
+     "aliases": [
+      "Brighton & Hove Albion F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Burnley",
+     "aliases": [
+      "Burnley F.C.",
+      "Burnley FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cardiff City",
+     "aliases": [
+      "Cardiff City F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Charlton Athletic",
+     "aliases": [
+      "Charlton Athletic F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Chelsea",
+     "aliases": [
+      "Chelsea F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Coventry City",
+     "aliases": [
+      "Coventry City F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Crystal Palace",
+     "aliases": [
+      "Crystal Palace F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Derby County",
+     "aliases": [
+      "Derby County F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Everton",
+     "aliases": [
+      "Everton F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Fulham",
+     "aliases": [
+      "Fulham F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Huddersfield Town",
+     "aliases": [
+      "Huddersfield Town A.F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Hull City",
+     "aliases": [
+      "Hull City A.F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Ipswich Town",
+     "aliases": [
+      "Ipswich Town F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Leeds United",
+     "aliases": [
+      "Leeds United F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Leicester City",
+     "aliases": [
+      "Leicester City F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Liverpool",
+     "aliases": [
+      "Liverpool F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Luton Town",
+     "aliases": [
+      "Luton Town F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Manchester City",
+     "aliases": [
+      "Manchester City F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Manchester United",
+     "aliases": [
+      "Manchester United F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Middlesbrough",
+     "aliases": [
+      "Middlesbrough F.C.",
+      "Middlesbrough FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Newcastle United",
+     "aliases": [
+      "Newcastle United F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Norwich City",
+     "aliases": [
+      "Norwich City F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Nottingham Forest",
+     "aliases": [
+      "Nottingham Forest F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Oldham Athletic",
+     "aliases": [
+      "Oldham Athletic A.F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Portsmouth",
+     "aliases": [
+      "Portsmouth F.C.",
+      "Portsmouth FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "QPR",
+     "aliases": [
+      "Queens Park Rangers",
+      "Queens Park Rangers F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Reading",
+     "aliases": [
+      "Reading F.C.",
+      "Reading FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sheffield United",
+     "aliases": [
+      "Sheffield United F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Sheffield Wednesday",
+     "aliases": [
+      "Sheffield Wednesday F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Southampton",
+     "aliases": [
+      "Southampton F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Stoke City",
+     "aliases": [
+      "Stoke City F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Sunderland",
+     "aliases": [
+      "Sunderland A.F.C.",
+      "Sunderland Afc"
+     ],
+     "points": null
+    },
+    {
+     "name": "Swansea City",
+     "aliases": [
+      "Swansea City A.F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Swindon Town",
+     "aliases": [
+      "Swindon Town F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Tottenham",
+     "aliases": [
+      "Tottenham Hotspur",
+      "Tottenham Hotspur F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Watford",
+     "aliases": [
+      "Watford F.C.",
+      "Watford FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "West Brom",
+     "aliases": [
+      "West Bromwich Albion",
+      "West Bromwich Albion F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "West Ham",
+     "aliases": [
+      "West Ham United",
+      "West Ham United F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Wigan Athletic",
+     "aliases": [
+      "Wigan Athletic F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Wimbledon",
+     "aliases": [
+      "Afc Wimbledon"
+     ],
+     "points": null
+    },
+    {
+     "name": "Wolves",
+     "aliases": [
+      "Wolverhampton Wanderers",
+      "Wolverhampton Wanderers F.C."
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l47",
+   "title": "Clubs that have played in La Liga, 2000–01 to 2024–25",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Alavés",
+     "aliases": [
+      "Deportivo Alavés"
+     ],
+     "points": null
+    },
+    {
+     "name": "Albacete",
+     "aliases": [
+      "Albacete Balompié"
+     ],
+     "points": null
+    },
+    {
+     "name": "Almería",
+     "aliases": [
+      "Ud Almeria",
+      "Unión Deportiva Almería"
+     ],
+     "points": null
+    },
+    {
+     "name": "Athletic Bilbao",
+     "aliases": [
+      "Athletic Club"
+     ],
+     "points": null
+    },
+    {
+     "name": "Atlético Madrid",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Barcelona",
+     "aliases": [
+      "FC Barcelona"
+     ],
+     "points": null
+    },
+    {
+     "name": "Celta Vigo",
+     "aliases": [
+      "Celta de Vigo",
+      "RC Celta de Vigo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cádiz",
+     "aliases": [
+      "Cadiz CF",
+      "Cádiz Club de Fútbol"
+     ],
+     "points": null
+    },
+    {
+     "name": "Córdoba",
+     "aliases": [
+      "Cordoba CF",
+      "Córdoba CF"
+     ],
+     "points": null
+    },
+    {
+     "name": "Deportivo",
+     "aliases": [
+      "Deportivo La Coruna",
+      "Deportivo de A Coruña"
+     ],
+     "points": null
+    },
+    {
+     "name": "Eibar",
+     "aliases": [
+      "SD Eibar",
+      "Sd Eibar"
+     ],
+     "points": null
+    },
+    {
+     "name": "Elche",
+     "aliases": [
+      "Elche CF"
+     ],
+     "points": null
+    },
+    {
+     "name": "Espanyol",
+     "aliases": [
+      "RCD Espanyol de Barcelona"
+     ],
+     "points": null
+    },
+    {
+     "name": "Getafe",
+     "aliases": [
+      "Getafe CF"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gimnàstic",
+     "aliases": [
+      "Gimnastic",
+      "Gimnàstic de Tarragona"
+     ],
+     "points": null
+    },
+    {
+     "name": "Girona",
+     "aliases": [
+      "Girona FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Granada",
+     "aliases": [
+      "Granada CF"
+     ],
+     "points": null
+    },
+    {
+     "name": "Huesca",
+     "aliases": [
+      "SD Huesca",
+      "Sociedad Deportiva Huesca"
+     ],
+     "points": null
+    },
+    {
+     "name": "Hércules",
+     "aliases": [
+      "Hercules CF",
+      "Hércules CF"
+     ],
+     "points": null
+    },
+    {
+     "name": "Las Palmas",
+     "aliases": [
+      "UD Las Palmas"
+     ],
+     "points": null
+    },
+    {
+     "name": "Leganés",
+     "aliases": [
+      "CD Leganés"
+     ],
+     "points": null
+    },
+    {
+     "name": "Levante",
+     "aliases": [
+      "Levante UD",
+      "Levante Ud"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mallorca",
+     "aliases": [
+      "RCD Mallorca"
+     ],
+     "points": null
+    },
+    {
+     "name": "Málaga",
+     "aliases": [
+      "Malaga CF",
+      "Málaga CF"
+     ],
+     "points": null
+    },
+    {
+     "name": "Numancia",
+     "aliases": [
+      "CD Numancia",
+      "Club Deportivo Numancia de Soria"
+     ],
+     "points": null
+    },
+    {
+     "name": "Osasuna",
+     "aliases": [
+      "Club Atlético Osasuna"
+     ],
+     "points": null
+    },
+    {
+     "name": "Racing Santander",
+     "aliases": [
+      "Racing de Santander"
+     ],
+     "points": null
+    },
+    {
+     "name": "Rayo Vallecano",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Real Betis",
+     "aliases": [
+      "Real Betis Balompié"
+     ],
+     "points": null
+    },
+    {
+     "name": "Real Madrid",
+     "aliases": [
+      "Real Madrid Club de Fútbol"
+     ],
+     "points": null
+    },
+    {
+     "name": "Real Murcia",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Real Oviedo",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Real Sociedad",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Real Zaragoza",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Recreativo",
+     "aliases": [
+      "Recreativo Huelva",
+      "Recreativo de Huelva"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sevilla",
+     "aliases": [
+      "Sevilla FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sporting Gijón",
+     "aliases": [
+      "Sporting Gijon",
+      "Sporting de Gijón"
+     ],
+     "points": null
+    },
+    {
+     "name": "Tenerife",
+     "aliases": [
+      "C.D. Tenerife",
+      "CD Tenerife"
+     ],
+     "points": null
+    },
+    {
+     "name": "Valencia",
+     "aliases": [
+      "Valencia CF"
+     ],
+     "points": null
+    },
+    {
+     "name": "Valladolid",
+     "aliases": [
+      "Real Valladolid"
+     ],
+     "points": null
+    },
+    {
+     "name": "Villarreal",
+     "aliases": [
+      "Villarreal CF"
+     ],
+     "points": null
+    },
+    {
+     "name": "Xerez",
+     "aliases": [
+      "Xerez Cd"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l48",
+   "title": "Clubs that have played in Serie A, 2000–01 to 2024–25",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "AC Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ancona",
+     "aliases": [
+      "Ancona Calcio",
+      "SSC Ancona"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ascoli",
+     "aliases": [
+      "Ascoli Calcio",
+      "Ascoli Calcio 1898 FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Atalanta",
+     "aliases": [
+      "Atalanta BC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bari",
+     "aliases": [
+      "As Bari",
+      "SSC Bari"
+     ],
+     "points": null
+    },
+    {
+     "name": "Benevento",
+     "aliases": [
+      "Benevento Calcio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bologna",
+     "aliases": [
+      "Bologna F.C. 1909"
+     ],
+     "points": null
+    },
+    {
+     "name": "Brescia",
+     "aliases": [
+      "Brescia Calcio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cagliari",
+     "aliases": [
+      "Cagliari Calcio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Carpi",
+     "aliases": [
+      "A.C. Carpi",
+      "Carpi FC 1909"
+     ],
+     "points": null
+    },
+    {
+     "name": "Catania",
+     "aliases": [
+      "Calcio Catania",
+      "Catania FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cesena",
+     "aliases": [
+      "AC Cesena",
+      "Ac Cesena"
+     ],
+     "points": null
+    },
+    {
+     "name": "Chievo",
+     "aliases": [
+      "AC ChievoVerona",
+      "Chievo Verona"
+     ],
+     "points": null
+    },
+    {
+     "name": "Como",
+     "aliases": [
+      "Como 1907"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cremonese",
+     "aliases": [
+      "US Cremonese"
+     ],
+     "points": null
+    },
+    {
+     "name": "Crotone",
+     "aliases": [
+      "F.C. Crotone",
+      "FC Crotone"
+     ],
+     "points": null
+    },
+    {
+     "name": "Empoli",
+     "aliases": [
+      "Empoli FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fiorentina",
+     "aliases": [
+      "ACF Fiorentina",
+      "Acf Fiorentina"
+     ],
+     "points": null
+    },
+    {
+     "name": "Frosinone",
+     "aliases": [
+      "Frosinone Calcio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Genoa",
+     "aliases": [
+      "Genoa CFC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Hellas Verona",
+     "aliases": [
+      "Hellas Verona FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Inter",
+     "aliases": [
+      "Inter Milan"
+     ],
+     "points": null
+    },
+    {
+     "name": "Juventus",
+     "aliases": [
+      "Juventus FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lazio",
+     "aliases": [
+      "SS Lazio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lecce",
+     "aliases": [
+      "US Lecce"
+     ],
+     "points": null
+    },
+    {
+     "name": "Livorno",
+     "aliases": [
+      "As Livorno",
+      "US Livorno 1915"
+     ],
+     "points": null
+    },
+    {
+     "name": "Messina",
+     "aliases": [
+      "A.C.R. Messina",
+      "Acr Messina"
+     ],
+     "points": null
+    },
+    {
+     "name": "Modena",
+     "aliases": [
+      "Modena F.C.",
+      "Modena FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Monza",
+     "aliases": [
+      "AC Monza"
+     ],
+     "points": null
+    },
+    {
+     "name": "Napoli",
+     "aliases": [
+      "SSC Napoli"
+     ],
+     "points": null
+    },
+    {
+     "name": "Novara",
+     "aliases": [
+      "Novara Calcio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Palermo",
+     "aliases": [
+      "Palermo F.C.",
+      "US Palermo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Parma",
+     "aliases": [
+      "Parma Calcio 1913"
+     ],
+     "points": null
+    },
+    {
+     "name": "Perugia",
+     "aliases": [
+      "A.C. Perugia Calcio",
+      "Ac Perugia Calcio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Pescara",
+     "aliases": [
+      "Delfino Pescara 1936",
+      "Pescara Calcio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Piacenza",
+     "aliases": [
+      "Piacenza Calcio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Reggina",
+     "aliases": [
+      "AS Reggina 1914",
+      "Reggina Calcio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Roma",
+     "aliases": [
+      "AS Roma"
+     ],
+     "points": null
+    },
+    {
+     "name": "SPAL",
+     "aliases": [
+      "Ars et Labor Ferrara Calcio",
+      "SPAL Ferrara"
+     ],
+     "points": null
+    },
+    {
+     "name": "Salernitana",
+     "aliases": [
+      "Salernitana Calcio 1919",
+      "U.S. Salernitana 1919"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sampdoria",
+     "aliases": [
+      "U.C. Sampdoria"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sassuolo",
+     "aliases": [
+      "Sassuolo Calcio",
+      "US Sassuolo Calcio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Siena",
+     "aliases": [
+      "AC Siena",
+      "Siena FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Spezia",
+     "aliases": [
+      "Asd Spezia Calcio 2008",
+      "Spezia Calcio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Torino",
+     "aliases": [
+      "Torino FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Treviso",
+     "aliases": [
+      "FC Treviso",
+      "Treviso F.B.C. 1993"
+     ],
+     "points": null
+    },
+    {
+     "name": "Udinese",
+     "aliases": [
+      "Udinese Calcio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Venezia",
+     "aliases": [
+      "Venezia F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Vicenza",
+     "aliases": [
+      "Vicenza Calcio"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l49",
+   "title": "Clubs that have played in the Bundesliga, 2000–01 to 2024–25",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "1860 Munich",
+     "aliases": [
+      "TSV 1860 Muenchen",
+      "TSV 1860 München"
+     ],
+     "points": null
+    },
+    {
+     "name": "Alemannia Aachen",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Arminia Bielefeld",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Augsburg",
+     "aliases": [
+      "FC Augsburg"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bayer Leverkusen",
+     "aliases": [
+      "Bayer 04 Leverkusen"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bayern Munich",
+     "aliases": [
+      "Bayern München",
+      "FC Bayern Munich"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bochum",
+     "aliases": [
+      "VfL Bochum"
+     ],
+     "points": null
+    },
+    {
+     "name": "Borussia Dortmund",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Borussia Mönchengladbach",
+     "aliases": [
+      "Borussia M'gladbach"
+     ],
+     "points": null
+    },
+    {
+     "name": "Darmstadt",
+     "aliases": [
+      "SV Darmstadt 98"
+     ],
+     "points": null
+    },
+    {
+     "name": "Duisburg",
+     "aliases": [
+      "MSV Duisburg"
+     ],
+     "points": null
+    },
+    {
+     "name": "Eintracht Braunschweig",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Eintracht Frankfurt",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Energie Cottbus",
+     "aliases": [
+      "FC Energie Cottbus"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fortuna Düsseldorf",
+     "aliases": [
+      "Fortuna Duesseldorf"
+     ],
+     "points": null
+    },
+    {
+     "name": "Freiburg",
+     "aliases": [
+      "SC Freiburg"
+     ],
+     "points": null
+    },
+    {
+     "name": "Greuther Fürth",
+     "aliases": [
+      "SpVgg Greuther Fürth",
+      "Spvgg Greuther Fuerth"
+     ],
+     "points": null
+    },
+    {
+     "name": "Hamburg",
+     "aliases": [
+      "Hamburger SV"
+     ],
+     "points": null
+    },
+    {
+     "name": "Hannover 96",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Hansa Rostock",
+     "aliases": [
+      "F.C. Hansa Rostock"
+     ],
+     "points": null
+    },
+    {
+     "name": "Heidenheim",
+     "aliases": [
+      "1. FC Heidenheim 1846"
+     ],
+     "points": null
+    },
+    {
+     "name": "Hertha BSC",
+     "aliases": [
+      "Hertha BSC Berlin"
+     ],
+     "points": null
+    },
+    {
+     "name": "Hoffenheim",
+     "aliases": [
+      "TSG 1899 Hoffenheim"
+     ],
+     "points": null
+    },
+    {
+     "name": "Holstein Kiel",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Ingolstadt",
+     "aliases": [
+      "FC Ingolstadt 04"
+     ],
+     "points": null
+    },
+    {
+     "name": "Kaiserslautern",
+     "aliases": [
+      "1 FC Kaiserslautern",
+      "1. FC Kaiserslautern"
+     ],
+     "points": null
+    },
+    {
+     "name": "Karlsruhe",
+     "aliases": [
+      "Karlsruher SC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Köln",
+     "aliases": [
+      "1 FC Koeln",
+      "1. FC Köln"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mainz 05",
+     "aliases": [
+      "1. FSV Mainz 05"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nürnberg",
+     "aliases": [
+      "1 FC Nuernberg",
+      "1. FC Nürnberg"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paderborn",
+     "aliases": [
+      "SC Paderborn 07"
+     ],
+     "points": null
+    },
+    {
+     "name": "RB Leipzig",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Schalke 04",
+     "aliases": [
+      "FC Schalke 04"
+     ],
+     "points": null
+    },
+    {
+     "name": "St. Pauli",
+     "aliases": [
+      "FC St. Pauli"
+     ],
+     "points": null
+    },
+    {
+     "name": "Stuttgart",
+     "aliases": [
+      "VfB Stuttgart"
+     ],
+     "points": null
+    },
+    {
+     "name": "Union Berlin",
+     "aliases": [
+      "1. FC Union Berlin"
+     ],
+     "points": null
+    },
+    {
+     "name": "Unterhaching",
+     "aliases": [
+      "SpVgg Unterhaching",
+      "Spvgg Unterhaching"
+     ],
+     "points": null
+    },
+    {
+     "name": "Werder Bremen",
+     "aliases": [
+      "SV Werder Bremen"
+     ],
+     "points": null
+    },
+    {
+     "name": "Wolfsburg",
+     "aliases": [
+      "VfL Wolfsburg"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l50",
+   "title": "Clubs that have played in Ligue 1, 2000–01 to 2024–25",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Ajaccio",
+     "aliases": [
+      "A.C. Ajaccio",
+      "AC Ajaccio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Amiens",
+     "aliases": [
+      "Amiens SC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Angers",
+     "aliases": [
+      "Angers SCO"
+     ],
+     "points": null
+    },
+    {
+     "name": "Arles-Avignon",
+     "aliases": [
+      "AC Arles",
+      "Ac Arles Avignon"
+     ],
+     "points": null
+    },
+    {
+     "name": "Auxerre",
+     "aliases": [
+      "AJ Auxerre"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bastia",
+     "aliases": [
+      "SC Bastia"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bordeaux",
+     "aliases": [
+      "FC Girondins de Bordeaux",
+      "Girondins Bordeaux"
+     ],
+     "points": null
+    },
+    {
+     "name": "Boulogne",
+     "aliases": [
+      "US Boulogne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Brest",
+     "aliases": [
+      "Stade Brestois 29"
+     ],
+     "points": null
+    },
+    {
+     "name": "Caen",
+     "aliases": [
+      "SM Caen",
+      "Stade Malherbe Caen"
+     ],
+     "points": null
+    },
+    {
+     "name": "Clermont",
+     "aliases": [
+      "Clermont Foot 63",
+      "Clermont Foot Auvergne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Dijon",
+     "aliases": [
+      "Dijon FCO"
+     ],
+     "points": null
+    },
+    {
+     "name": "Evian",
+     "aliases": [
+      "Evian Thonon Gaillard",
+      "Evian Thonon Gaillard F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Gazélec Ajaccio",
+     "aliases": [
+      "Gfc Ajaccio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Grenoble",
+     "aliases": [
+      "Grenoble Foot 38"
+     ],
+     "points": null
+    },
+    {
+     "name": "Guingamp",
+     "aliases": [
+      "EA Guingamp",
+      "En Avant de Guingamp"
+     ],
+     "points": null
+    },
+    {
+     "name": "Istres",
+     "aliases": [
+      "FC Istres"
+     ],
+     "points": null
+    },
+    {
+     "name": "Le Havre",
+     "aliases": [
+      "Le Havre AC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Le Mans",
+     "aliases": [
+      "Le Mans F.C.",
+      "Le Mans FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lens",
+     "aliases": [
+      "R.C. Lens"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lille",
+     "aliases": [
+      "Lille OSC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lorient",
+     "aliases": [
+      "F.C. Lorient",
+      "FC Lorient"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lyon",
+     "aliases": [
+      "Olympique Lyon",
+      "Olympique Lyonnais"
+     ],
+     "points": null
+    },
+    {
+     "name": "Marseille",
+     "aliases": [
+      "Olympique Marseille",
+      "Olympique de Marseille"
+     ],
+     "points": null
+    },
+    {
+     "name": "Metz",
+     "aliases": [
+      "FC Metz"
+     ],
+     "points": null
+    },
+    {
+     "name": "Monaco",
+     "aliases": [
+      "AS Monaco FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Montpellier",
+     "aliases": [
+      "Montpellier Hérault Sport Club"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nancy",
+     "aliases": [
+      "A.S. Nancy-Lorraine",
+      "As Nancy"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nantes",
+     "aliases": [
+      "FC Nantes"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nice",
+     "aliases": [
+      "OGC Nice"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nîmes",
+     "aliases": [
+      "Nimes Olympique",
+      "Nîmes Olympique"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paris Saint-Germain",
+     "aliases": [
+      "PSG",
+      "Paris Saint-Germain FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Reims",
+     "aliases": [
+      "Stade de Reims"
+     ],
+     "points": null
+    },
+    {
+     "name": "Rennes",
+     "aliases": [
+      "Stade Rennais F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Saint-Étienne",
+     "aliases": [
+      "AS Saint-Étienne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sedan",
+     "aliases": [
+      "CS Sedan",
+      "CS Sedan Ardennes"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sochaux",
+     "aliases": [
+      "FC Sochaux",
+      "FC Sochaux-Montbéliard"
+     ],
+     "points": null
+    },
+    {
+     "name": "Strasbourg",
+     "aliases": [
+      "RC Strasbourg Alsace"
+     ],
+     "points": null
+    },
+    {
+     "name": "Toulouse",
+     "aliases": [
+      "Toulouse FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Troyes",
+     "aliases": [
+      "ES Troyes AC",
+      "Estac Troyes"
+     ],
+     "points": null
+    },
+    {
+     "name": "Valenciennes",
+     "aliases": [
+      "Valenciennes F.C.",
+      "Valenciennes FC"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l51",
+   "title": "Clubs that have played in the Eredivisie, 2000–01 to 2024–25",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "ADO Den Haag",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "AZ",
+     "aliases": [
+      "AZ Alkmaar"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ajax",
+     "aliases": [
+      "AFC Ajax"
+     ],
+     "points": null
+    },
+    {
+     "name": "Almere City",
+     "aliases": [
+      "Almere City FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cambuur",
+     "aliases": [
+      "SC Cambuur"
+     ],
+     "points": null
+    },
+    {
+     "name": "De Graafschap",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Den Bosch",
+     "aliases": [
+      "FC Den Bosch"
+     ],
+     "points": null
+    },
+    {
+     "name": "Dordrecht",
+     "aliases": [
+      "FC Dordrecht"
+     ],
+     "points": null
+    },
+    {
+     "name": "Emmen",
+     "aliases": [
+      "FC Emmen"
+     ],
+     "points": null
+    },
+    {
+     "name": "Excelsior",
+     "aliases": [
+      "Excelsior Rotterdam",
+      "Sbv Excelsior"
+     ],
+     "points": null
+    },
+    {
+     "name": "Feyenoord",
+     "aliases": [
+      "Feyenoord Rotterdam"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fortuna Sittard",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Go Ahead Eagles",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Groningen",
+     "aliases": [
+      "FC Groningen"
+     ],
+     "points": null
+    },
+    {
+     "name": "Heerenveen",
+     "aliases": [
+      "SC Heerenveen"
+     ],
+     "points": null
+    },
+    {
+     "name": "Heracles",
+     "aliases": [
+      "Heracles Almelo"
+     ],
+     "points": null
+    },
+    {
+     "name": "NAC Breda",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "NEC",
+     "aliases": [
+      "N.E.C.",
+      "NEC Nijmegen"
+     ],
+     "points": null
+    },
+    {
+     "name": "PEC Zwolle",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "PSV",
+     "aliases": [
+      "PSV Eindhoven"
+     ],
+     "points": null
+    },
+    {
+     "name": "RBC Roosendaal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "RKC Waalwijk",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Roda JC",
+     "aliases": [
+      "Roda JC Kerkrade"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sparta Rotterdam",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Twente",
+     "aliases": [
+      "FC Twente"
+     ],
+     "points": null
+    },
+    {
+     "name": "Utrecht",
+     "aliases": [
+      "FC Utrecht"
+     ],
+     "points": null
+    },
+    {
+     "name": "VVV-Venlo",
+     "aliases": [
+      "VVV Venlo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Vitesse",
+     "aliases": [
+      "SBV Vitesse"
+     ],
+     "points": null
+    },
+    {
+     "name": "Volendam",
+     "aliases": [
+      "FC Volendam"
+     ],
+     "points": null
+    },
+    {
+     "name": "Willem II",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l52",
+   "title": "Clubs that have played in the Portuguese top flight, 2000–01 to 2024–25",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "AVS",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Académica",
+     "aliases": [
+      "Academica De Coimbra",
+      "Associação Académica de Coimbra – O.A.F."
+     ],
+     "points": null
+    },
+    {
+     "name": "Alverca",
+     "aliases": [
+      "F.C. Alverca",
+      "FC Alverca"
+     ],
+     "points": null
+    },
+    {
+     "name": "Arouca",
+     "aliases": [
+      "F.C. Arouca"
+     ],
+     "points": null
+    },
+    {
+     "name": "Aves",
+     "aliases": [
+      "CD Aves",
+      "Clube Desportivo das Aves"
+     ],
+     "points": null
+    },
+    {
+     "name": "Beira-Mar",
+     "aliases": [
+      "S.C. Beira-Mar",
+      "SC Beira Mar"
+     ],
+     "points": null
+    },
+    {
+     "name": "Belenenses",
+     "aliases": [
+      "C.F. Os Belenenses",
+      "Os Belenenses"
+     ],
+     "points": null
+    },
+    {
+     "name": "Benfica",
+     "aliases": [
+      "S.L. Benfica"
+     ],
+     "points": null
+    },
+    {
+     "name": "Boavista",
+     "aliases": [
+      "Boavista F.C.",
+      "Boavista FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Braga",
+     "aliases": [
+      "S.C. Braga",
+      "Sporting Braga"
+     ],
+     "points": null
+    },
+    {
+     "name": "Campomaiorense",
+     "aliases": [
+      "S.C. Campomaiorense"
+     ],
+     "points": null
+    },
+    {
+     "name": "Casa Pia",
+     "aliases": [
+      "Casa Pia A.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Chaves",
+     "aliases": [
+      "G.D. Chaves",
+      "GD Chaves"
+     ],
+     "points": null
+    },
+    {
+     "name": "Estoril",
+     "aliases": [
+      "G.D. Estoril Praia"
+     ],
+     "points": null
+    },
+    {
+     "name": "Estrela da Amadora",
+     "aliases": [
+      "C.F. Estrela da Amadora",
+      "Estrela",
+      "Estrela Amadora"
+     ],
+     "points": null
+    },
+    {
+     "name": "Famalicão",
+     "aliases": [
+      "FC Famalicão"
+     ],
+     "points": null
+    },
+    {
+     "name": "Farense",
+     "aliases": [
+      "S.C. Farense"
+     ],
+     "points": null
+    },
+    {
+     "name": "Feirense",
+     "aliases": [
+      "C.D. Feirense",
+      "Cd Feirense"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gil Vicente",
+     "aliases": [
+      "Gil Vicente F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Leixões",
+     "aliases": [
+      "Leixoes SC",
+      "Leixões S.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Marítimo",
+     "aliases": [
+      "C.S. Marítimo",
+      "CS Maritimo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Moreirense",
+     "aliases": [
+      "Moreirense F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Nacional",
+     "aliases": [
+      "C.D. Nacional"
+     ],
+     "points": null
+    },
+    {
+     "name": "Naval",
+     "aliases": [
+      "Naval 1 De Maio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Olhanense",
+     "aliases": [
+      "S.C. Olhanense",
+      "SC Olhanense"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paços de Ferreira",
+     "aliases": [
+      "F.C. Paços de Ferreira",
+      "Pacos De Ferreira"
+     ],
+     "points": null
+    },
+    {
+     "name": "Penafiel",
+     "aliases": [
+      "F.C. Penafiel",
+      "FC Penafiel"
+     ],
+     "points": null
+    },
+    {
+     "name": "Portimonense",
+     "aliases": [
+      "Portimonense S.C.",
+      "Portimonense SC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Porto",
+     "aliases": [
+      "FC Porto"
+     ],
+     "points": null
+    },
+    {
+     "name": "Rio Ave",
+     "aliases": [
+      "Rio Ave F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Salgueiros",
+     "aliases": [
+      "S.C. Salgueiros",
+      "SC Salgueiros"
+     ],
+     "points": null
+    },
+    {
+     "name": "Santa Clara",
+     "aliases": [
+      "C.D. Santa Clara"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sporting CP",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Tondela",
+     "aliases": [
+      "CD Tondela"
+     ],
+     "points": null
+    },
+    {
+     "name": "Trofense",
+     "aliases": [
+      "C.D. Trofense",
+      "CD Trofense"
+     ],
+     "points": null
+    },
+    {
+     "name": "União da Madeira",
+     "aliases": [
+      "Uniao Madeira"
+     ],
+     "points": null
+    },
+    {
+     "name": "União de Leiria",
+     "aliases": [
+      "U.D. Leiria",
+      "Uniao Leiria"
+     ],
+     "points": null
+    },
+    {
+     "name": "Varzim",
+     "aliases": [
+      "Varzim S.C.",
+      "Varzim SC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Vitória de Guimarães",
+     "aliases": [
+      "Vitória Guimarães",
+      "Vitória S.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Vitória de Setúbal",
+     "aliases": [
+      "Vitoria Setubal",
+      "Vitória F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Vizela",
+     "aliases": [
+      "F.C. Vizela",
+      "FC Vizela"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l53",
+   "title": "Clubs that have played in the Belgian top flight, 2000–01 to 2024–25",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Anderlecht",
+     "aliases": [
+      "R.S.C. Anderlecht"
+     ],
+     "points": null
+    },
+    {
+     "name": "Antwerp",
+     "aliases": [
+      "Royal Antwerp F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Beerschot",
+     "aliases": [
+      "Beerschot A.C.",
+      "Beerschot AC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Beveren",
+     "aliases": [
+      "K.S.K. Beveren",
+      "KSK Beveren"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cercle Brugge",
+     "aliases": [
+      "Cercle Brugge K.S.V."
+     ],
+     "points": null
+    },
+    {
+     "name": "Charleroi",
+     "aliases": [
+      "Royal Charleroi S.C.",
+      "Sporting Charleroi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Club Brugge",
+     "aliases": [
+      "Club Brugge K.V."
+     ],
+     "points": null
+    },
+    {
+     "name": "Dender",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Eendracht Aalst",
+     "aliases": [
+      "SC Eendracht Aalst"
+     ],
+     "points": null
+    },
+    {
+     "name": "Eupen",
+     "aliases": [
+      "AS Eupen",
+      "K.A.S. Eupen"
+     ],
+     "points": null
+    },
+    {
+     "name": "FC Brussels",
+     "aliases": [
+      "Racing White Brussels"
+     ],
+     "points": null
+    },
+    {
+     "name": "Genk",
+     "aliases": [
+      "K.R.C. Genk"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gent",
+     "aliases": [
+      "KAA Gent"
+     ],
+     "points": null
+    },
+    {
+     "name": "Heusden-Zolder",
+     "aliases": [
+      "Koninklijke Beringen Heusden Zolder"
+     ],
+     "points": null
+    },
+    {
+     "name": "KV Oostende",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Kortrijk",
+     "aliases": [
+      "K.V. Kortrijk"
+     ],
+     "points": null
+    },
+    {
+     "name": "La Louvière",
+     "aliases": [
+      "R.A.A. Louviéroise",
+      "Raa Louvieroise"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lierse",
+     "aliases": [
+      "Lierse S.K.",
+      "Lierse SK"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lokeren",
+     "aliases": [
+      "K.S.C. Lokeren Oost-Vlaanderen",
+      "Sporting Lokeren"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lommel",
+     "aliases": [
+      "FC Lommel",
+      "Lommel SK"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mechelen",
+     "aliases": [
+      "KV Mechelen"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mons",
+     "aliases": [
+      "Raec Mons"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mouscron",
+     "aliases": [
+      "Excelsior Mouscron",
+      "Royal Excel Mouscron",
+      "Royal Excelsior Mouscron"
+     ],
+     "points": null
+    },
+    {
+     "name": "OH Leuven",
+     "aliases": [
+      "Oud-Heverlee Leuven"
+     ],
+     "points": null
+    },
+    {
+     "name": "RWDM",
+     "aliases": [
+      "Daring Club Molenbeek",
+      "Rwd Molenbeek"
+     ],
+     "points": null
+    },
+    {
+     "name": "Roeselare",
+     "aliases": [
+      "K.S.V. Roeselare",
+      "KSV Roeselare"
+     ],
+     "points": null
+    },
+    {
+     "name": "Seraing",
+     "aliases": [
+      "Rfc Seraing Alt"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sint-Truiden",
+     "aliases": [
+      "Sint-Truidense V.V."
+     ],
+     "points": null
+    },
+    {
+     "name": "Standard Liège",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Tubize",
+     "aliases": [
+      "Afc Tubize"
+     ],
+     "points": null
+    },
+    {
+     "name": "Union Saint-Gilloise",
+     "aliases": [
+      "Royale Union Saint-Gilloise"
+     ],
+     "points": null
+    },
+    {
+     "name": "Waasland-Beveren",
+     "aliases": [
+      "Waasland Beveren"
+     ],
+     "points": null
+    },
+    {
+     "name": "Westerlo",
+     "aliases": [
+      "K.V.C. Westerlo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Zuid-West-Vlaanderen",
+     "aliases": [
+      "K.R.C. Zuid-West-Vlaanderen",
+      "Krc Zuid West Vlaanderen"
+     ],
+     "points": null
+    },
+    {
+     "name": "Zulte Waregem",
+     "aliases": [
+      "S.V. Zulte Waregem",
+      "SV Zulte Waregem"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l54",
+   "title": "Clubs that have played in the Süper Lig, 2000–01 to 2024–25",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Adana Demirspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Adanaspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Akhisarspor",
+     "aliases": [
+      "Akhisar Belediyespor"
+     ],
+     "points": null
+    },
+    {
+     "name": "Akçaabat Sebatspor",
+     "aliases": [
+      "Akcaabat Sebatspor"
+     ],
+     "points": null
+    },
+    {
+     "name": "Alanyaspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Altay",
+     "aliases": [
+      "Altay Izmir"
+     ],
+     "points": null
+    },
+    {
+     "name": "Antalyaspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Balıkesirspor",
+     "aliases": [
+      "Balikesirspor"
+     ],
+     "points": null
+    },
+    {
+     "name": "Başakşehir",
+     "aliases": [
+      "İstanbul Başakşehir",
+      "İstanbul Başakşehir F.K."
+     ],
+     "points": null
+    },
+    {
+     "name": "Beşiktaş",
+     "aliases": [
+      "Beşiktaş J.K."
+     ],
+     "points": null
+    },
+    {
+     "name": "Bodrumspor",
+     "aliases": [
+      "Bodrum FK"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bucaspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Bursaspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Denizlispor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Diyarbakırspor",
+     "aliases": [
+      "Diyarbakirspor"
+     ],
+     "points": null
+    },
+    {
+     "name": "Elazığspor",
+     "aliases": [
+      "Elazigspor"
+     ],
+     "points": null
+    },
+    {
+     "name": "Erciyesspor",
+     "aliases": [
+      "Kayseri Erciyesspor"
+     ],
+     "points": null
+    },
+    {
+     "name": "Erzurumspor",
+     "aliases": [
+      "BB Erzurumspor",
+      "Erzurumspor F.K."
+     ],
+     "points": null
+    },
+    {
+     "name": "Eskişehirspor",
+     "aliases": [
+      "Eskisehirspor"
+     ],
+     "points": null
+    },
+    {
+     "name": "Eyüpspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Fatih Karagümrük",
+     "aliases": [
+      "Fatih Karaguemruek SK",
+      "Fatih Karagümrük S.K."
+     ],
+     "points": null
+    },
+    {
+     "name": "Fenerbahçe",
+     "aliases": [
+      "Fenerbahçe Istanbul"
+     ],
+     "points": null
+    },
+    {
+     "name": "Galatasaray",
+     "aliases": [
+      "Galatasaray S.K."
+     ],
+     "points": null
+    },
+    {
+     "name": "Gaziantep FK",
+     "aliases": [
+      "Gaziantep F.K."
+     ],
+     "points": null
+    },
+    {
+     "name": "Gaziantepspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Gençlerbirliği",
+     "aliases": [
+      "Genclerbirligi",
+      "Gençlerbirliği S.K."
+     ],
+     "points": null
+    },
+    {
+     "name": "Giresunspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Göztepe",
+     "aliases": [
+      "Göztepe S.K."
+     ],
+     "points": null
+    },
+    {
+     "name": "Hacettepe",
+     "aliases": [
+      "Hacettepe S.K."
+     ],
+     "points": null
+    },
+    {
+     "name": "Hatayspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Karabükspor",
+     "aliases": [
+      "Karabuekspor",
+      "Kardemir Karabükspor"
+     ],
+     "points": null
+    },
+    {
+     "name": "Kasımpaşa",
+     "aliases": [
+      "Kasımpaşa S.K."
+     ],
+     "points": null
+    },
+    {
+     "name": "Kayserispor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Kocaelispor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Konyaspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "MKE Ankaragücü",
+     "aliases": [
+      "Mke Ankaraguecue"
+     ],
+     "points": null
+    },
+    {
+     "name": "Malatyaspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Manisaspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Mersin İdmanyurdu",
+     "aliases": [
+      "Mersin Idmanyurdu"
+     ],
+     "points": null
+    },
+    {
+     "name": "Orduspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Osmanlıspor",
+     "aliases": [
+      "Osmanlispor FK"
+     ],
+     "points": null
+    },
+    {
+     "name": "Pendikspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Rizespor",
+     "aliases": [
+      "Çaykur Rizespor"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sakaryaspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Samsunspor",
+     "aliases": [
+      "Samsunspor FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Siirtspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Sivasspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Trabzonspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Yeni Malatyaspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Yozgatspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Ümraniyespor",
+     "aliases": [
+      "Umraniyespor"
+     ],
+     "points": null
+    },
+    {
+     "name": "İstanbulspor",
+     "aliases": [
+      "Istanbulspor",
+      "İstanbulspor A.Ş."
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l55",
+   "title": "Clubs that have played in the Scottish top flight, 2000–01 to 2024–25",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Aberdeen",
+     "aliases": [
+      "Aberdeen F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Celtic",
+     "aliases": [
+      "Celtic F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Dundee",
+     "aliases": [
+      "Dundee F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Dundee United",
+     "aliases": [
+      "Dundee United F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Dunfermline Athletic",
+     "aliases": [
+      "Dunfermline Athletic F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Falkirk",
+     "aliases": [
+      "Falkirk F.C.",
+      "Falkirk FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gretna",
+     "aliases": [
+      "Gretna F.C.",
+      "Gretna FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Hamilton Academical",
+     "aliases": [
+      "Hamilton Academical F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Hearts",
+     "aliases": [
+      "Heart of Midlothian F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Hibernian",
+     "aliases": [
+      "Hibernian F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Inverness CT",
+     "aliases": [
+      "Inverness Caledonian Thistle F.C.",
+      "Inverness Caledonian Thistle FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Kilmarnock",
+     "aliases": [
+      "Kilmarnock F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Livingston",
+     "aliases": [
+      "Livingston F.C.",
+      "Livingston FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Motherwell",
+     "aliases": [
+      "Motherwell F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Partick Thistle",
+     "aliases": [
+      "Partick Thistle F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Rangers",
+     "aliases": [
+      "Rangers F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Ross County",
+     "aliases": [
+      "Ross County F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "St Johnstone",
+     "aliases": [
+      "St Johnstone F.C.",
+      "St. Johnstone"
+     ],
+     "points": null
+    },
+    {
+     "name": "St Mirren",
+     "aliases": [
+      "St. Mirren",
+      "St. Mirren F.C."
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l56",
+   "title": "Liga Portugal clubs in 2024–25",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "AVS",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Arouca",
+     "aliases": [
+      "F.C. Arouca"
+     ],
+     "points": null
+    },
+    {
+     "name": "Benfica",
+     "aliases": [
+      "S.L. Benfica"
+     ],
+     "points": null
+    },
+    {
+     "name": "Boavista",
+     "aliases": [
+      "Boavista F.C.",
+      "Boavista FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Braga",
+     "aliases": [
+      "S.C. Braga",
+      "Sporting Braga"
+     ],
+     "points": null
+    },
+    {
+     "name": "Casa Pia",
+     "aliases": [
+      "Casa Pia A.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Estoril",
+     "aliases": [
+      "G.D. Estoril Praia"
+     ],
+     "points": null
+    },
+    {
+     "name": "Estrela da Amadora",
+     "aliases": [
+      "Estrela"
+     ],
+     "points": null
+    },
+    {
+     "name": "Famalicão",
+     "aliases": [
+      "FC Famalicão"
+     ],
+     "points": null
+    },
+    {
+     "name": "Farense",
+     "aliases": [
+      "S.C. Farense"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gil Vicente",
+     "aliases": [
+      "Gil Vicente F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Moreirense",
+     "aliases": [
+      "Moreirense F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Nacional",
+     "aliases": [
+      "C.D. Nacional"
+     ],
+     "points": null
+    },
+    {
+     "name": "Porto",
+     "aliases": [
+      "FC Porto"
+     ],
+     "points": null
+    },
+    {
+     "name": "Rio Ave",
+     "aliases": [
+      "Rio Ave F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Santa Clara",
+     "aliases": [
+      "C.D. Santa Clara"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sporting CP",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Vitória de Guimarães",
+     "aliases": [
+      "Vitória Guimarães",
+      "Vitória S.C."
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l57",
+   "title": "Belgian Pro League clubs in 2024–25",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Anderlecht",
+     "aliases": [
+      "R.S.C. Anderlecht"
+     ],
+     "points": null
+    },
+    {
+     "name": "Antwerp",
+     "aliases": [
+      "Royal Antwerp F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Beerschot",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Cercle Brugge",
+     "aliases": [
+      "Cercle Brugge K.S.V."
+     ],
+     "points": null
+    },
+    {
+     "name": "Charleroi",
+     "aliases": [
+      "Royal Charleroi S.C.",
+      "Sporting Charleroi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Club Brugge",
+     "aliases": [
+      "Club Brugge K.V."
+     ],
+     "points": null
+    },
+    {
+     "name": "Dender",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Genk",
+     "aliases": [
+      "K.R.C. Genk"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gent",
+     "aliases": [
+      "KAA Gent"
+     ],
+     "points": null
+    },
+    {
+     "name": "Kortrijk",
+     "aliases": [
+      "K.V. Kortrijk"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mechelen",
+     "aliases": [
+      "KV Mechelen"
+     ],
+     "points": null
+    },
+    {
+     "name": "OH Leuven",
+     "aliases": [
+      "Oud-Heverlee Leuven"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sint-Truiden",
+     "aliases": [
+      "Sint-Truidense V.V."
+     ],
+     "points": null
+    },
+    {
+     "name": "Standard Liège",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Union Saint-Gilloise",
+     "aliases": [
+      "Royale Union Saint-Gilloise"
+     ],
+     "points": null
+    },
+    {
+     "name": "Westerlo",
+     "aliases": [
+      "K.V.C. Westerlo"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l58",
+   "title": "Süper Lig clubs in 2024–25",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Adana Demirspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Alanyaspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Antalyaspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Başakşehir",
+     "aliases": [
+      "İstanbul Başakşehir",
+      "İstanbul Başakşehir F.K."
+     ],
+     "points": null
+    },
+    {
+     "name": "Beşiktaş",
+     "aliases": [
+      "Beşiktaş J.K."
+     ],
+     "points": null
+    },
+    {
+     "name": "Bodrumspor",
+     "aliases": [
+      "Bodrum FK"
+     ],
+     "points": null
+    },
+    {
+     "name": "Eyüpspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Fenerbahçe",
+     "aliases": [
+      "Fenerbahçe Istanbul"
+     ],
+     "points": null
+    },
+    {
+     "name": "Galatasaray",
+     "aliases": [
+      "Galatasaray S.K."
+     ],
+     "points": null
+    },
+    {
+     "name": "Gaziantep FK",
+     "aliases": [
+      "Gaziantep F.K."
+     ],
+     "points": null
+    },
+    {
+     "name": "Göztepe",
+     "aliases": [
+      "Göztepe S.K."
+     ],
+     "points": null
+    },
+    {
+     "name": "Hatayspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Kasımpaşa",
+     "aliases": [
+      "Kasımpaşa S.K."
+     ],
+     "points": null
+    },
+    {
+     "name": "Kayserispor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Konyaspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Rizespor",
+     "aliases": [
+      "Çaykur Rizespor"
+     ],
+     "points": null
+    },
+    {
+     "name": "Samsunspor",
+     "aliases": [
+      "Samsunspor FC"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sivasspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Trabzonspor",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l59",
+   "title": "Scottish Premiership clubs in 2024–25",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Aberdeen",
+     "aliases": [
+      "Aberdeen F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Celtic",
+     "aliases": [
+      "Celtic F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Dundee",
+     "aliases": [
+      "Dundee F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Dundee United",
+     "aliases": [
+      "Dundee United F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Hearts",
+     "aliases": [
+      "Heart of Midlothian F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Hibernian",
+     "aliases": [
+      "Hibernian F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Kilmarnock",
+     "aliases": [
+      "Kilmarnock F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Motherwell",
+     "aliases": [
+      "Motherwell F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Rangers",
+     "aliases": [
+      "Rangers F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "Ross County",
+     "aliases": [
+      "Ross County F.C."
+     ],
+     "points": null
+    },
+    {
+     "name": "St Johnstone",
+     "aliases": [
+      "St Johnstone F.C.",
+      "St. Johnstone"
+     ],
+     "points": null
+    },
+    {
+     "name": "St Mirren",
+     "aliases": [
+      "St. Mirren",
+      "St. Mirren F.C."
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l60",
+   "title": "Clubs that have won the Süper Lig since 1990–91 (to 2024–25)",
+   "categories": [
+    "league",
+    "trophies"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Galatasaray",
+     "aliases": [
+      "Gala"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fenerbahçe",
+     "aliases": [
+      "Fener"
+     ],
+     "points": null
+    },
+    {
+     "name": "Beşiktaş",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Trabzonspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Bursaspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Başakşehir",
+     "aliases": [
+      "Istanbul Basaksehir"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l61",
+   "title": "Clubs that have won the Belgian league since 1990–91 (to 2024–25)",
+   "categories": [
+    "league",
+    "trophies"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Anderlecht",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Club Brugge",
+     "aliases": [
+      "Bruges",
+      "Club Bruges"
+     ],
+     "points": null
+    },
+    {
+     "name": "Standard Liège",
+     "aliases": [
+      "Standard"
+     ],
+     "points": null
+    },
+    {
+     "name": "Genk",
+     "aliases": [
+      "Racing Genk"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gent",
+     "aliases": [
+      "Gand",
+      "Ghent"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lierse",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Antwerp",
+     "aliases": [
+      "Anvers",
+      "Royal Antwerp"
+     ],
+     "points": null
+    },
+    {
+     "name": "Union Saint-Gilloise",
+     "aliases": [
+      "Union",
+      "Union SG"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l62",
+   "title": "Nations at the 1990 World Cup",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Argentina",
+     "aliases": [
+      "Argentine"
+     ],
+     "points": null
+    },
+    {
+     "name": "Austria",
+     "aliases": [
+      "Autriche"
+     ],
+     "points": null
+    },
+    {
+     "name": "Belgium",
+     "aliases": [
+      "Belgique"
+     ],
+     "points": null
+    },
+    {
+     "name": "Brazil",
+     "aliases": [
+      "Brésil"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cameroon",
+     "aliases": [
+      "Cameroun"
+     ],
+     "points": null
+    },
+    {
+     "name": "Colombia",
+     "aliases": [
+      "Colombie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Costa Rica",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Czechoslovakia",
+     "aliases": [
+      "Tchécoslovaquie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Egypt",
+     "aliases": [
+      "Égypte"
+     ],
+     "points": null
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "Angleterre"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ireland",
+     "aliases": [
+      "Irlande",
+      "Republic of Ireland"
+     ],
+     "points": null
+    },
+    {
+     "name": "Italy",
+     "aliases": [
+      "Italie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "Hollande",
+      "Pays-Bas"
+     ],
+     "points": null
+    },
+    {
+     "name": "Romania",
+     "aliases": [
+      "Roumanie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Scotland",
+     "aliases": [
+      "Écosse"
+     ],
+     "points": null
+    },
+    {
+     "name": "South Korea",
+     "aliases": [
+      "Corée du Sud",
+      "Korea",
+      "Korea Republic"
+     ],
+     "points": null
+    },
+    {
+     "name": "Soviet Union",
+     "aliases": [
+      "URSS",
+      "USSR",
+      "Union soviétique"
+     ],
+     "points": null
+    },
+    {
+     "name": "Spain",
+     "aliases": [
+      "Espagne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sweden",
+     "aliases": [
+      "Suède"
+     ],
+     "points": null
+    },
+    {
+     "name": "United Arab Emirates",
+     "aliases": [
+      "Émirats arabes unis"
+     ],
+     "points": null
+    },
+    {
+     "name": "United States",
+     "aliases": [
+      "America",
+      "US",
+      "USA",
+      "États-Unis"
+     ],
+     "points": null
+    },
+    {
+     "name": "Uruguay",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "West Germany",
+     "aliases": [
+      "Allemagne de l'Ouest",
+      "Germany",
+      "RFA"
+     ],
+     "points": null
+    },
+    {
+     "name": "Yugoslavia",
+     "aliases": [
+      "FR Yugoslavia",
+      "Serbia",
+      "Yougoslavie"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l63",
+   "title": "Nations at the 1994 World Cup",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Argentina",
+     "aliases": [
+      "Argentine"
+     ],
+     "points": null
+    },
+    {
+     "name": "Belgium",
+     "aliases": [
+      "Belgique"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bolivia",
+     "aliases": [
+      "Bolivie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Brazil",
+     "aliases": [
+      "Brésil"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bulgaria",
+     "aliases": [
+      "Bulgarie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cameroon",
+     "aliases": [
+      "Cameroun"
+     ],
+     "points": null
+    },
+    {
+     "name": "Colombia",
+     "aliases": [
+      "Colombie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Germany",
+     "aliases": [
+      "Allemagne",
+      "Allemagne de l'Ouest",
+      "RFA",
+      "West Germany"
+     ],
+     "points": null
+    },
+    {
+     "name": "Greece",
+     "aliases": [
+      "Grèce"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ireland",
+     "aliases": [
+      "Irlande",
+      "Republic of Ireland"
+     ],
+     "points": null
+    },
+    {
+     "name": "Italy",
+     "aliases": [
+      "Italie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mexico",
+     "aliases": [
+      "Mexique"
+     ],
+     "points": null
+    },
+    {
+     "name": "Morocco",
+     "aliases": [
+      "Maroc"
+     ],
+     "points": null
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "Hollande",
+      "Pays-Bas"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nigeria",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Norway",
+     "aliases": [
+      "Norvège"
+     ],
+     "points": null
+    },
+    {
+     "name": "Romania",
+     "aliases": [
+      "Roumanie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Russia",
+     "aliases": [
+      "Russie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Saudi Arabia",
+     "aliases": [
+      "Arabie saoudite"
+     ],
+     "points": null
+    },
+    {
+     "name": "South Korea",
+     "aliases": [
+      "Corée du Sud",
+      "Korea",
+      "Korea Republic"
+     ],
+     "points": null
+    },
+    {
+     "name": "Spain",
+     "aliases": [
+      "Espagne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sweden",
+     "aliases": [
+      "Suède"
+     ],
+     "points": null
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [
+      "Suisse"
+     ],
+     "points": null
+    },
+    {
+     "name": "United States",
+     "aliases": [
+      "America",
+      "US",
+      "USA",
+      "États-Unis"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l64",
+   "title": "Nations at the 1998 World Cup",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Argentina",
+     "aliases": [
+      "Argentine"
+     ],
+     "points": null
+    },
+    {
+     "name": "Austria",
+     "aliases": [
+      "Autriche"
+     ],
+     "points": null
+    },
+    {
+     "name": "Belgium",
+     "aliases": [
+      "Belgique"
+     ],
+     "points": null
+    },
+    {
+     "name": "Brazil",
+     "aliases": [
+      "Brésil"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bulgaria",
+     "aliases": [
+      "Bulgarie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cameroon",
+     "aliases": [
+      "Cameroun"
+     ],
+     "points": null
+    },
+    {
+     "name": "Chile",
+     "aliases": [
+      "Chili"
+     ],
+     "points": null
+    },
+    {
+     "name": "Colombia",
+     "aliases": [
+      "Colombie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Croatia",
+     "aliases": [
+      "Croatie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Denmark",
+     "aliases": [
+      "Danemark"
+     ],
+     "points": null
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "Angleterre"
+     ],
+     "points": null
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Germany",
+     "aliases": [
+      "Allemagne",
+      "Allemagne de l'Ouest",
+      "RFA",
+      "West Germany"
+     ],
+     "points": null
+    },
+    {
+     "name": "Iran",
+     "aliases": [
+      "IR Iran"
+     ],
+     "points": null
+    },
+    {
+     "name": "Italy",
+     "aliases": [
+      "Italie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jamaica",
+     "aliases": [
+      "Jamaïque"
+     ],
+     "points": null
+    },
+    {
+     "name": "Japan",
+     "aliases": [
+      "Japon"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mexico",
+     "aliases": [
+      "Mexique"
+     ],
+     "points": null
+    },
+    {
+     "name": "Morocco",
+     "aliases": [
+      "Maroc"
+     ],
+     "points": null
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "Hollande",
+      "Pays-Bas"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nigeria",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Norway",
+     "aliases": [
+      "Norvège"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paraguay",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Romania",
+     "aliases": [
+      "Roumanie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Saudi Arabia",
+     "aliases": [
+      "Arabie saoudite"
+     ],
+     "points": null
+    },
+    {
+     "name": "Scotland",
+     "aliases": [
+      "Écosse"
+     ],
+     "points": null
+    },
+    {
+     "name": "South Africa",
+     "aliases": [
+      "Afrique du Sud"
+     ],
+     "points": null
+    },
+    {
+     "name": "South Korea",
+     "aliases": [
+      "Corée du Sud",
+      "Korea",
+      "Korea Republic"
+     ],
+     "points": null
+    },
+    {
+     "name": "Spain",
+     "aliases": [
+      "Espagne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Tunisia",
+     "aliases": [
+      "Tunisie"
+     ],
+     "points": null
+    },
+    {
+     "name": "United States",
+     "aliases": [
+      "America",
+      "US",
+      "USA",
+      "États-Unis"
+     ],
+     "points": null
+    },
+    {
+     "name": "Yugoslavia",
+     "aliases": [
+      "FR Yugoslavia",
+      "Serbia",
+      "Yougoslavie"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l65",
+   "title": "Nations at the 2002 World Cup",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Argentina",
+     "aliases": [
+      "Argentine"
+     ],
+     "points": null
+    },
+    {
+     "name": "Belgium",
+     "aliases": [
+      "Belgique"
+     ],
+     "points": null
+    },
+    {
+     "name": "Brazil",
+     "aliases": [
+      "Brésil"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cameroon",
+     "aliases": [
+      "Cameroun"
+     ],
+     "points": null
+    },
+    {
+     "name": "China",
+     "aliases": [
+      "China PR",
+      "Chine"
+     ],
+     "points": null
+    },
+    {
+     "name": "Costa Rica",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Croatia",
+     "aliases": [
+      "Croatie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Denmark",
+     "aliases": [
+      "Danemark"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ecuador",
+     "aliases": [
+      "Équateur"
+     ],
+     "points": null
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "Angleterre"
+     ],
+     "points": null
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Germany",
+     "aliases": [
+      "Allemagne",
+      "Allemagne de l'Ouest",
+      "RFA",
+      "West Germany"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ireland",
+     "aliases": [
+      "Irlande",
+      "Republic of Ireland"
+     ],
+     "points": null
+    },
+    {
+     "name": "Italy",
+     "aliases": [
+      "Italie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Japan",
+     "aliases": [
+      "Japon"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mexico",
+     "aliases": [
+      "Mexique"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nigeria",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Paraguay",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Poland",
+     "aliases": [
+      "Pologne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Portugal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Russia",
+     "aliases": [
+      "Russie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Saudi Arabia",
+     "aliases": [
+      "Arabie saoudite"
+     ],
+     "points": null
+    },
+    {
+     "name": "Senegal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Slovenia",
+     "aliases": [
+      "Slovénie"
+     ],
+     "points": null
+    },
+    {
+     "name": "South Africa",
+     "aliases": [
+      "Afrique du Sud"
+     ],
+     "points": null
+    },
+    {
+     "name": "South Korea",
+     "aliases": [
+      "Corée du Sud",
+      "Korea",
+      "Korea Republic"
+     ],
+     "points": null
+    },
+    {
+     "name": "Spain",
+     "aliases": [
+      "Espagne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sweden",
+     "aliases": [
+      "Suède"
+     ],
+     "points": null
+    },
+    {
+     "name": "Tunisia",
+     "aliases": [
+      "Tunisie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Turkey",
+     "aliases": [
+      "Turkiye",
+      "Turquie",
+      "Türkiye"
+     ],
+     "points": null
+    },
+    {
+     "name": "United States",
+     "aliases": [
+      "America",
+      "US",
+      "USA",
+      "États-Unis"
+     ],
+     "points": null
+    },
+    {
+     "name": "Uruguay",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l66",
+   "title": "Nations at the 2006 World Cup",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Angola",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Argentina",
+     "aliases": [
+      "Argentine"
+     ],
+     "points": null
+    },
+    {
+     "name": "Australia",
+     "aliases": [
+      "Australie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Brazil",
+     "aliases": [
+      "Brésil"
+     ],
+     "points": null
+    },
+    {
+     "name": "Costa Rica",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Croatia",
+     "aliases": [
+      "Croatie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Czech Republic",
+     "aliases": [
+      "Czechia",
+      "République tchèque",
+      "Tchéquie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ecuador",
+     "aliases": [
+      "Équateur"
+     ],
+     "points": null
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "Angleterre"
+     ],
+     "points": null
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Germany",
+     "aliases": [
+      "Allemagne",
+      "Allemagne de l'Ouest",
+      "RFA",
+      "West Germany"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ghana",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Iran",
+     "aliases": [
+      "IR Iran"
+     ],
+     "points": null
+    },
+    {
+     "name": "Italy",
+     "aliases": [
+      "Italie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ivory Coast",
+     "aliases": [
+      "Cote d'Ivoire",
+      "Côte d'Ivoire"
+     ],
+     "points": null
+    },
+    {
+     "name": "Japan",
+     "aliases": [
+      "Japon"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mexico",
+     "aliases": [
+      "Mexique"
+     ],
+     "points": null
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "Hollande",
+      "Pays-Bas"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paraguay",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Poland",
+     "aliases": [
+      "Pologne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Portugal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Saudi Arabia",
+     "aliases": [
+      "Arabie saoudite"
+     ],
+     "points": null
+    },
+    {
+     "name": "Serbia and Montenegro",
+     "aliases": [
+      "Serbie-et-Monténégro",
+      "Yugoslavia"
+     ],
+     "points": null
+    },
+    {
+     "name": "South Korea",
+     "aliases": [
+      "Corée du Sud",
+      "Korea",
+      "Korea Republic"
+     ],
+     "points": null
+    },
+    {
+     "name": "Spain",
+     "aliases": [
+      "Espagne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sweden",
+     "aliases": [
+      "Suède"
+     ],
+     "points": null
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [
+      "Suisse"
+     ],
+     "points": null
+    },
+    {
+     "name": "Togo",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Trinidad and Tobago",
+     "aliases": [
+      "Trinité-et-Tobago"
+     ],
+     "points": null
+    },
+    {
+     "name": "Tunisia",
+     "aliases": [
+      "Tunisie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ukraine",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "United States",
+     "aliases": [
+      "America",
+      "US",
+      "USA",
+      "États-Unis"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l67",
+   "title": "Nations at the 2010 World Cup",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Algeria",
+     "aliases": [
+      "Algérie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Argentina",
+     "aliases": [
+      "Argentine"
+     ],
+     "points": null
+    },
+    {
+     "name": "Australia",
+     "aliases": [
+      "Australie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Brazil",
+     "aliases": [
+      "Brésil"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cameroon",
+     "aliases": [
+      "Cameroun"
+     ],
+     "points": null
+    },
+    {
+     "name": "Chile",
+     "aliases": [
+      "Chili"
+     ],
+     "points": null
+    },
+    {
+     "name": "Denmark",
+     "aliases": [
+      "Danemark"
+     ],
+     "points": null
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "Angleterre"
+     ],
+     "points": null
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Germany",
+     "aliases": [
+      "Allemagne",
+      "Allemagne de l'Ouest",
+      "RFA",
+      "West Germany"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ghana",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Greece",
+     "aliases": [
+      "Grèce"
+     ],
+     "points": null
+    },
+    {
+     "name": "Honduras",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Italy",
+     "aliases": [
+      "Italie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ivory Coast",
+     "aliases": [
+      "Cote d'Ivoire",
+      "Côte d'Ivoire"
+     ],
+     "points": null
+    },
+    {
+     "name": "Japan",
+     "aliases": [
+      "Japon"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mexico",
+     "aliases": [
+      "Mexique"
+     ],
+     "points": null
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "Hollande",
+      "Pays-Bas"
+     ],
+     "points": null
+    },
+    {
+     "name": "New Zealand",
+     "aliases": [
+      "Nouvelle-Zélande"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nigeria",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "North Korea",
+     "aliases": [
+      "Corée du Nord"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paraguay",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Portugal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Serbia",
+     "aliases": [
+      "Serbie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Slovakia",
+     "aliases": [
+      "Slovaquie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Slovenia",
+     "aliases": [
+      "Slovénie"
+     ],
+     "points": null
+    },
+    {
+     "name": "South Africa",
+     "aliases": [
+      "Afrique du Sud"
+     ],
+     "points": null
+    },
+    {
+     "name": "South Korea",
+     "aliases": [
+      "Corée du Sud",
+      "Korea",
+      "Korea Republic"
+     ],
+     "points": null
+    },
+    {
+     "name": "Spain",
+     "aliases": [
+      "Espagne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [
+      "Suisse"
+     ],
+     "points": null
+    },
+    {
+     "name": "United States",
+     "aliases": [
+      "America",
+      "US",
+      "USA",
+      "États-Unis"
+     ],
+     "points": null
+    },
+    {
+     "name": "Uruguay",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l68",
+   "title": "France's 1998 World Cup squad",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Bernard Lama",
+     "aliases": [
+      "Lama"
+     ],
+     "points": null
+    },
+    {
+     "name": "Vincent Candela",
+     "aliases": [
+      "Candela"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bixente Lizarazu",
+     "aliases": [
+      "Lizarazu"
+     ],
+     "points": null
+    },
+    {
+     "name": "Patrick Vieira",
+     "aliases": [
+      "Vieira"
+     ],
+     "points": null
+    },
+    {
+     "name": "Laurent Blanc",
+     "aliases": [
+      "Blanc"
+     ],
+     "points": null
+    },
+    {
+     "name": "Youri Djorkaeff",
+     "aliases": [
+      "Djorkaeff"
+     ],
+     "points": null
+    },
+    {
+     "name": "Didier Deschamps",
+     "aliases": [
+      "Deschamps"
+     ],
+     "points": null
+    },
+    {
+     "name": "Marcel Desailly",
+     "aliases": [
+      "Desailly"
+     ],
+     "points": null
+    },
+    {
+     "name": "Stéphane Guivarc'h",
+     "aliases": [
+      "Guivarc'h"
+     ],
+     "points": null
+    },
+    {
+     "name": "Zinedine Zidane",
+     "aliases": [
+      "Zidane"
+     ],
+     "points": null
+    },
+    {
+     "name": "Robert Pires",
+     "aliases": [
+      "Pires"
+     ],
+     "points": null
+    },
+    {
+     "name": "Thierry Henry",
+     "aliases": [
+      "Henry"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bernard Diomède",
+     "aliases": [
+      "Diomède"
+     ],
+     "points": null
+    },
+    {
+     "name": "Alain Boghossian",
+     "aliases": [
+      "Boghossian"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lilian Thuram",
+     "aliases": [
+      "Thuram"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fabien Barthez",
+     "aliases": [
+      "Barthez"
+     ],
+     "points": null
+    },
+    {
+     "name": "Emmanuel Petit",
+     "aliases": [
+      "Petit"
+     ],
+     "points": null
+    },
+    {
+     "name": "Frank Leboeuf",
+     "aliases": [
+      "Leboeuf"
+     ],
+     "points": null
+    },
+    {
+     "name": "Christian Karembeu",
+     "aliases": [
+      "Karembeu"
+     ],
+     "points": null
+    },
+    {
+     "name": "David Trezeguet",
+     "aliases": [
+      "Trezeguet"
+     ],
+     "points": null
+    },
+    {
+     "name": "Christophe Dugarry",
+     "aliases": [
+      "Dugarry"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lionel Charbonnier",
+     "aliases": [
+      "Charbonnier"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l69",
+   "title": "Brazil's 2002 World Cup squad",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Marcos",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Cafu",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Lúcio",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Roque Júnior",
+     "aliases": [
+      "Júnior"
+     ],
+     "points": null
+    },
+    {
+     "name": "Edmílson",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Roberto Carlos",
+     "aliases": [
+      "Carlos"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ricardinho",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Gilberto Silva",
+     "aliases": [
+      "Silva"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ronaldo",
+     "aliases": [
+      "R9",
+      "Ronaldo Nazário"
+     ],
+     "points": null
+    },
+    {
+     "name": "Rivaldo",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Ronaldinho",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Dida",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Juliano Belletti",
+     "aliases": [
+      "Belletti"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ânderson Polga",
+     "aliases": [
+      "Polga"
+     ],
+     "points": null
+    },
+    {
+     "name": "Kléberson",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Júnior",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Denílson",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Vampeta",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Juninho Paulista",
+     "aliases": [
+      "Paulista"
+     ],
+     "points": null
+    },
+    {
+     "name": "Edílson",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Luizão",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Rogério Ceni",
+     "aliases": [
+      "Ceni"
+     ],
+     "points": null
+    },
+    {
+     "name": "Kaká",
+     "aliases": [
+      "Kaka"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l70",
+   "title": "Italy's 2006 World Cup squad",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Gianluigi Buffon",
+     "aliases": [
+      "Buffon"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cristian Zaccardo",
+     "aliases": [
+      "Zaccardo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fabio Grosso",
+     "aliases": [
+      "Grosso"
+     ],
+     "points": null
+    },
+    {
+     "name": "Daniele De Rossi",
+     "aliases": [
+      "De Rossi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fabio Cannavaro",
+     "aliases": [
+      "Cannavaro"
+     ],
+     "points": null
+    },
+    {
+     "name": "Andrea Barzagli",
+     "aliases": [
+      "Barzagli"
+     ],
+     "points": null
+    },
+    {
+     "name": "Alessandro Del Piero",
+     "aliases": [
+      "Del Piero"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gennaro Gattuso",
+     "aliases": [
+      "Gattuso"
+     ],
+     "points": null
+    },
+    {
+     "name": "Luca Toni",
+     "aliases": [
+      "Toni"
+     ],
+     "points": null
+    },
+    {
+     "name": "Francesco Totti",
+     "aliases": [
+      "Totti"
+     ],
+     "points": null
+    },
+    {
+     "name": "Alberto Gilardino",
+     "aliases": [
+      "Gilardino"
+     ],
+     "points": null
+    },
+    {
+     "name": "Angelo Peruzzi",
+     "aliases": [
+      "Peruzzi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Alessandro Nesta",
+     "aliases": [
+      "Nesta"
+     ],
+     "points": null
+    },
+    {
+     "name": "Marco Amelia",
+     "aliases": [
+      "Amelia"
+     ],
+     "points": null
+    },
+    {
+     "name": "Vincenzo Iaquinta",
+     "aliases": [
+      "Iaquinta"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mauro Camoranesi",
+     "aliases": [
+      "Camoranesi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Simone Barone",
+     "aliases": [
+      "Barone"
+     ],
+     "points": null
+    },
+    {
+     "name": "Filippo Inzaghi",
+     "aliases": [
+      "Inzaghi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gianluca Zambrotta",
+     "aliases": [
+      "Zambrotta"
+     ],
+     "points": null
+    },
+    {
+     "name": "Simone Perrotta",
+     "aliases": [
+      "Perrotta"
+     ],
+     "points": null
+    },
+    {
+     "name": "Andrea Pirlo",
+     "aliases": [
+      "Pirlo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Massimo Oddo",
+     "aliases": [
+      "Oddo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Marco Materazzi",
+     "aliases": [
+      "Materazzi"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l71",
+   "title": "Spain's 2010 World Cup squad",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Iker Casillas",
+     "aliases": [
+      "Casillas"
+     ],
+     "points": null
+    },
+    {
+     "name": "Raúl Albiol",
+     "aliases": [
+      "Albiol"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gerard Piqué",
+     "aliases": [
+      "Piqué"
+     ],
+     "points": null
+    },
+    {
+     "name": "Carlos Marchena",
+     "aliases": [
+      "Marchena"
+     ],
+     "points": null
+    },
+    {
+     "name": "Carles Puyol",
+     "aliases": [
+      "Puyol"
+     ],
+     "points": null
+    },
+    {
+     "name": "Andrés Iniesta",
+     "aliases": [
+      "Iniesta"
+     ],
+     "points": null
+    },
+    {
+     "name": "David Villa",
+     "aliases": [
+      "Villa"
+     ],
+     "points": null
+    },
+    {
+     "name": "Xavi",
+     "aliases": [
+      "Xavi Hernández"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fernando Torres",
+     "aliases": [
+      "Torres"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cesc Fàbregas",
+     "aliases": [
+      "Fàbregas"
+     ],
+     "points": null
+    },
+    {
+     "name": "Joan Capdevila",
+     "aliases": [
+      "Capdevila"
+     ],
+     "points": null
+    },
+    {
+     "name": "Víctor Valdés",
+     "aliases": [
+      "Valdés"
+     ],
+     "points": null
+    },
+    {
+     "name": "Juan Mata",
+     "aliases": [
+      "Mata"
+     ],
+     "points": null
+    },
+    {
+     "name": "Xabi Alonso",
+     "aliases": [
+      "Alonso"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sergio Ramos",
+     "aliases": [
+      "Ramos"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sergio Busquets",
+     "aliases": [
+      "Busquets"
+     ],
+     "points": null
+    },
+    {
+     "name": "Álvaro Arbeloa",
+     "aliases": [
+      "Arbeloa"
+     ],
+     "points": null
+    },
+    {
+     "name": "Pedro",
+     "aliases": [
+      "Pedro Rodríguez"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fernando Llorente",
+     "aliases": [
+      "Llorente"
+     ],
+     "points": null
+    },
+    {
+     "name": "Javi Martínez",
+     "aliases": [
+      "Martínez"
+     ],
+     "points": null
+    },
+    {
+     "name": "David Silva",
+     "aliases": [
+      "Silva"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jesús Navas",
+     "aliases": [
+      "Navas"
+     ],
+     "points": null
+    },
+    {
+     "name": "Pepe Reina",
+     "aliases": [
+      "Reina"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l72",
+   "title": "Germany's 2014 World Cup squad",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Manuel Neuer",
+     "aliases": [
+      "Neuer"
+     ],
+     "points": null
+    },
+    {
+     "name": "Kevin Großkreutz",
+     "aliases": [
+      "Großkreutz"
+     ],
+     "points": null
+    },
+    {
+     "name": "Matthias Ginter",
+     "aliases": [
+      "Ginter"
+     ],
+     "points": null
+    },
+    {
+     "name": "Benedikt Höwedes",
+     "aliases": [
+      "Höwedes"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mats Hummels",
+     "aliases": [
+      "Hummels"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sami Khedira",
+     "aliases": [
+      "Khedira"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bastian Schweinsteiger",
+     "aliases": [
+      "Schweinsteiger"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mesut Özil",
+     "aliases": [
+      "Özil"
+     ],
+     "points": null
+    },
+    {
+     "name": "André Schürrle",
+     "aliases": [
+      "Schürrle"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lukas Podolski",
+     "aliases": [
+      "Podolski"
+     ],
+     "points": null
+    },
+    {
+     "name": "Miroslav Klose",
+     "aliases": [
+      "Klose"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ron-Robert Zieler",
+     "aliases": [
+      "Zieler"
+     ],
+     "points": null
+    },
+    {
+     "name": "Thomas Müller",
+     "aliases": [
+      "Müller"
+     ],
+     "points": null
+    },
+    {
+     "name": "Julian Draxler",
+     "aliases": [
+      "Draxler"
+     ],
+     "points": null
+    },
+    {
+     "name": "Erik Durm",
+     "aliases": [
+      "Durm"
+     ],
+     "points": null
+    },
+    {
+     "name": "Philipp Lahm",
+     "aliases": [
+      "Lahm"
+     ],
+     "points": null
+    },
+    {
+     "name": "Per Mertesacker",
+     "aliases": [
+      "Mertesacker"
+     ],
+     "points": null
+    },
+    {
+     "name": "Toni Kroos",
+     "aliases": [
+      "Kroos"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mario Götze",
+     "aliases": [
+      "Götze"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jérôme Boateng",
+     "aliases": [
+      "Boateng"
+     ],
+     "points": null
+    },
+    {
+     "name": "Shkodran Mustafi",
+     "aliases": [
+      "Mustafi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Roman Weidenfeller",
+     "aliases": [
+      "Weidenfeller"
+     ],
+     "points": null
+    },
+    {
+     "name": "Christoph Kramer",
+     "aliases": [
+      "Kramer"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l73",
+   "title": "Argentina's 2022 World Cup squad",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Franco Armani",
+     "aliases": [
+      "Armani"
+     ],
+     "points": null
+    },
+    {
+     "name": "Juan Foyth",
+     "aliases": [
+      "Foyth"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nicolás Tagliafico",
+     "aliases": [
+      "Tagliafico"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gonzalo Montiel",
+     "aliases": [
+      "Montiel"
+     ],
+     "points": null
+    },
+    {
+     "name": "Leandro Paredes",
+     "aliases": [
+      "Paredes"
+     ],
+     "points": null
+    },
+    {
+     "name": "Germán Pezzella",
+     "aliases": [
+      "Pezzella"
+     ],
+     "points": null
+    },
+    {
+     "name": "Rodrigo De Paul",
+     "aliases": [
+      "De Paul"
+     ],
+     "points": null
+    },
+    {
+     "name": "Marcos Acuña",
+     "aliases": [
+      "Acuña"
+     ],
+     "points": null
+    },
+    {
+     "name": "Julián Álvarez",
+     "aliases": [
+      "Álvarez"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lionel Messi",
+     "aliases": [
+      "Messi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ángel Di María",
+     "aliases": [
+      "Di María"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gerónimo Rulli",
+     "aliases": [
+      "Rulli"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cristian Romero",
+     "aliases": [
+      "Romero"
+     ],
+     "points": null
+    },
+    {
+     "name": "Exequiel Palacios",
+     "aliases": [
+      "Palacios"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ángel Correa",
+     "aliases": [
+      "Correa"
+     ],
+     "points": null
+    },
+    {
+     "name": "Thiago Almada",
+     "aliases": [
+      "Almada"
+     ],
+     "points": null
+    },
+    {
+     "name": "Papu Gómez",
+     "aliases": [
+      "Gómez"
+     ],
+     "points": null
+    },
+    {
+     "name": "Guido Rodríguez",
+     "aliases": [
+      "Rodríguez"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nicolás Otamendi",
+     "aliases": [
+      "Otamendi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Alexis Mac Allister",
+     "aliases": [
+      "Mac Allister"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paulo Dybala",
+     "aliases": [
+      "Dybala"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lautaro Martínez",
+     "aliases": [
+      "Martínez"
+     ],
+     "points": null
+    },
+    {
+     "name": "Emiliano Martínez",
+     "aliases": [
+      "Martínez"
+     ],
+     "points": null
+    },
+    {
+     "name": "Enzo Fernández",
+     "aliases": [
+      "Fernández"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lisandro Martínez",
+     "aliases": [
+      "Martínez"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nahuel Molina",
+     "aliases": [
+      "Molina"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l74",
+   "title": "Men's World Cup players with 10 or more goals (to 2022)",
+   "categories": [
+    "worldcup",
+    "trophies"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Miroslav Klose",
+     "aliases": [
+      "Klose"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ronaldo",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Gerd Müller",
+     "aliases": [
+      "Müller"
+     ],
+     "points": null
+    },
+    {
+     "name": "Just Fontaine",
+     "aliases": [
+      "Fontaine"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lionel Messi",
+     "aliases": [
+      "Messi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Pelé",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Kylian Mbappé",
+     "aliases": [
+      "Mbappé"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sándor Kocsis",
+     "aliases": [
+      "Kocsis"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jürgen Klinsmann",
+     "aliases": [
+      "Klinsmann"
+     ],
+     "points": null
+    },
+    {
+     "name": "Helmut Rahn",
+     "aliases": [
+      "Rahn"
+     ],
+     "points": null
+    },
+    {
+     "name": "Teófilo Cubillas",
+     "aliases": [
+      "Cubillas"
+     ],
+     "points": null
+    },
+    {
+     "name": "Grzegorz Lato",
+     "aliases": [
+      "Lato"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gary Lineker",
+     "aliases": [
+      "Lineker"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gabriel Batistuta",
+     "aliases": [
+      "Batistuta"
+     ],
+     "points": null
+    },
+    {
+     "name": "Thomas Müller",
+     "aliases": [
+      "Müller"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l75",
+   "title": "Players who scored in a men's World Cup final, 1970–2022",
+   "categories": [
+    "worldcup"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Alessandro Altobelli",
+     "aliases": [
+      "Altobelli"
+     ],
+     "points": null
+    },
+    {
+     "name": "Andreas Brehme",
+     "aliases": [
+      "Brehme"
+     ],
+     "points": null
+    },
+    {
+     "name": "Andrés Iniesta",
+     "aliases": [
+      "Iniesta"
+     ],
+     "points": null
+    },
+    {
+     "name": "Antoine Griezmann",
+     "aliases": [
+      "Griezmann"
+     ],
+     "points": null
+    },
+    {
+     "name": "Carlos Alberto",
+     "aliases": [
+      "Alberto"
+     ],
+     "points": null
+    },
+    {
+     "name": "Daniel Bertoni",
+     "aliases": [
+      "Bertoni"
+     ],
+     "points": null
+    },
+    {
+     "name": "Dick Nanninga",
+     "aliases": [
+      "Nanninga"
+     ],
+     "points": null
+    },
+    {
+     "name": "Emmanuel Petit",
+     "aliases": [
+      "Petit"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gerd Müller",
+     "aliases": [
+      "Müller"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ivan Perišić",
+     "aliases": [
+      "Perišić"
+     ],
+     "points": null
+    },
+    {
+     "name": "Johan Neeskens",
+     "aliases": [
+      "Neeskens"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jorge Burruchaga",
+     "aliases": [
+      "Burruchaga"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jorge Valdano",
+     "aliases": [
+      "Valdano"
+     ],
+     "points": null
+    },
+    {
+     "name": "José Luis Brown",
+     "aliases": [
+      "Brown"
+     ],
+     "points": null
+    },
+    {
+     "name": "Karl-Heinz Rummenigge",
+     "aliases": [
+      "Rummenigge"
+     ],
+     "points": null
+    },
+    {
+     "name": "Kylian Mbappé",
+     "aliases": [
+      "Mbappé"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lionel Messi",
+     "aliases": [
+      "Messi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Marco Materazzi",
+     "aliases": [
+      "Materazzi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Marco Tardelli",
+     "aliases": [
+      "Tardelli"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mario Götze",
+     "aliases": [
+      "Götze"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mario Kempes",
+     "aliases": [
+      "Kempes"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mario Mandžukić",
+     "aliases": [
+      "Mandžukić"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paolo Rossi",
+     "aliases": [
+      "Rossi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paul Breitner",
+     "aliases": [
+      "Breitner"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paul Pogba",
+     "aliases": [
+      "Pogba"
+     ],
+     "points": null
+    },
+    {
+     "name": "Roberto Boninsegna",
+     "aliases": [
+      "Boninsegna"
+     ],
+     "points": null
+    },
+    {
+     "name": "Rudi Völler",
+     "aliases": [
+      "Völler"
+     ],
+     "points": null
+    },
+    {
+     "name": "Zinedine Zidane",
+     "aliases": [
+      "Zidane"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gérson",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Jairzinho",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Pelé",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Ronaldo",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Ángel Di María",
+     "aliases": [
+      "Di María"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l76",
+   "title": "Men's World Cup Golden Ball winners (1982–2022)",
+   "categories": [
+    "worldcup",
+    "trophies"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Mario Kempes",
+     "aliases": [
+      "Kempes"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paolo Rossi",
+     "aliases": [
+      "Rossi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Diego Maradona",
+     "aliases": [
+      "Maradona"
+     ],
+     "points": null
+    },
+    {
+     "name": "Salvatore Schillaci",
+     "aliases": [
+      "Schillaci"
+     ],
+     "points": null
+    },
+    {
+     "name": "Romário",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Ronaldo",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Oliver Kahn",
+     "aliases": [
+      "Kahn"
+     ],
+     "points": null
+    },
+    {
+     "name": "Zinedine Zidane",
+     "aliases": [
+      "Zidane"
+     ],
+     "points": null
+    },
+    {
+     "name": "Diego Forlán",
+     "aliases": [
+      "Forlán"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lionel Messi",
+     "aliases": [
+      "Messi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Luka Modrić",
+     "aliases": [
+      "Modrić"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l77",
+   "title": "African nations that have played at a men's World Cup (to 2022)",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Algeria",
+     "aliases": [
+      "Algérie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Angola",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Cameroon",
+     "aliases": [
+      "Cameroun"
+     ],
+     "points": null
+    },
+    {
+     "name": "Egypt",
+     "aliases": [
+      "Égypte"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ghana",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Ivory Coast",
+     "aliases": [
+      "Cote d'Ivoire",
+      "Côte d'Ivoire"
+     ],
+     "points": null
+    },
+    {
+     "name": "Morocco",
+     "aliases": [
+      "Maroc"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nigeria",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Senegal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "South Africa",
+     "aliases": [
+      "Afrique du Sud"
+     ],
+     "points": null
+    },
+    {
+     "name": "Togo",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Tunisia",
+     "aliases": [
+      "Tunisie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Zaire",
+     "aliases": [
+      "DR Congo"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l78",
+   "title": "Nations that reached a men's World Cup semi-final, 1990–2022",
+   "categories": [
+    "worldcup",
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Argentina",
+     "aliases": [
+      "Argentine"
+     ],
+     "points": null
+    },
+    {
+     "name": "Belgium",
+     "aliases": [
+      "Belgique"
+     ],
+     "points": null
+    },
+    {
+     "name": "Brazil",
+     "aliases": [
+      "Brésil"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bulgaria",
+     "aliases": [
+      "Bulgarie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Croatia",
+     "aliases": [
+      "Croatie"
+     ],
+     "points": null
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "Angleterre"
+     ],
+     "points": null
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Germany",
+     "aliases": [
+      "Allemagne",
+      "Allemagne de l'Ouest",
+      "RFA",
+      "West Germany"
+     ],
+     "points": null
+    },
+    {
+     "name": "Italy",
+     "aliases": [
+      "Italie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Morocco",
+     "aliases": [
+      "Maroc"
+     ],
+     "points": null
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "Hollande",
+      "Pays-Bas"
+     ],
+     "points": null
+    },
+    {
+     "name": "Portugal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "South Korea",
+     "aliases": [
+      "Corée du Sud",
+      "Korea",
+      "Korea Republic"
+     ],
+     "points": null
+    },
+    {
+     "name": "Spain",
+     "aliases": [
+      "Espagne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sweden",
+     "aliases": [
+      "Suède"
+     ],
+     "points": null
+    },
+    {
+     "name": "Turkey",
+     "aliases": [
+      "Turkiye",
+      "Turquie",
+      "Türkiye"
+     ],
+     "points": null
+    },
+    {
+     "name": "Uruguay",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "West Germany",
+     "aliases": [
+      "Allemagne de l'Ouest",
+      "Germany",
+      "RFA"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l79",
+   "title": "Nations at Euro 2016",
+   "categories": [
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Albania",
+     "aliases": [
+      "Albanie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Austria",
+     "aliases": [
+      "Autriche"
+     ],
+     "points": null
+    },
+    {
+     "name": "Belgium",
+     "aliases": [
+      "Belgique"
+     ],
+     "points": null
+    },
+    {
+     "name": "Croatia",
+     "aliases": [
+      "Croatie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Czech Republic",
+     "aliases": [
+      "Czechia",
+      "République tchèque",
+      "Tchéquie"
+     ],
+     "points": null
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "Angleterre"
+     ],
+     "points": null
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Germany",
+     "aliases": [
+      "Allemagne",
+      "Allemagne de l'Ouest",
+      "RFA",
+      "West Germany"
+     ],
+     "points": null
+    },
+    {
+     "name": "Hungary",
+     "aliases": [
+      "Hongrie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Iceland",
+     "aliases": [
+      "Islande"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ireland",
+     "aliases": [
+      "Irlande",
+      "Republic of Ireland"
+     ],
+     "points": null
+    },
+    {
+     "name": "Italy",
+     "aliases": [
+      "Italie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Northern Ireland",
+     "aliases": [
+      "Irlande du Nord"
+     ],
+     "points": null
+    },
+    {
+     "name": "Poland",
+     "aliases": [
+      "Pologne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Portugal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Romania",
+     "aliases": [
+      "Roumanie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Russia",
+     "aliases": [
+      "Russie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Slovakia",
+     "aliases": [
+      "Slovaquie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Spain",
+     "aliases": [
+      "Espagne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sweden",
+     "aliases": [
+      "Suède"
+     ],
+     "points": null
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [
+      "Suisse"
+     ],
+     "points": null
+    },
+    {
+     "name": "Turkey",
+     "aliases": [
+      "Turkiye",
+      "Turquie",
+      "Türkiye"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ukraine",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Wales",
+     "aliases": [
+      "Pays de Galles"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l80",
+   "title": "Nations at Euro 2020 (played in 2021)",
+   "categories": [
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Austria",
+     "aliases": [
+      "Autriche"
+     ],
+     "points": null
+    },
+    {
+     "name": "Belgium",
+     "aliases": [
+      "Belgique"
+     ],
+     "points": null
+    },
+    {
+     "name": "Croatia",
+     "aliases": [
+      "Croatie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Czech Republic",
+     "aliases": [
+      "Czechia",
+      "République tchèque",
+      "Tchéquie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Denmark",
+     "aliases": [
+      "Danemark"
+     ],
+     "points": null
+    },
+    {
+     "name": "England",
+     "aliases": [
+      "Angleterre"
+     ],
+     "points": null
+    },
+    {
+     "name": "Finland",
+     "aliases": [
+      "Finlande"
+     ],
+     "points": null
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Germany",
+     "aliases": [
+      "Allemagne",
+      "Allemagne de l'Ouest",
+      "RFA",
+      "West Germany"
+     ],
+     "points": null
+    },
+    {
+     "name": "Hungary",
+     "aliases": [
+      "Hongrie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Italy",
+     "aliases": [
+      "Italie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "Hollande",
+      "Pays-Bas"
+     ],
+     "points": null
+    },
+    {
+     "name": "North Macedonia",
+     "aliases": [
+      "Macedonia",
+      "Macédoine du Nord"
+     ],
+     "points": null
+    },
+    {
+     "name": "Poland",
+     "aliases": [
+      "Pologne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Portugal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Russia",
+     "aliases": [
+      "Russie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Scotland",
+     "aliases": [
+      "Écosse"
+     ],
+     "points": null
+    },
+    {
+     "name": "Slovakia",
+     "aliases": [
+      "Slovaquie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Spain",
+     "aliases": [
+      "Espagne"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sweden",
+     "aliases": [
+      "Suède"
+     ],
+     "points": null
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [
+      "Suisse"
+     ],
+     "points": null
+    },
+    {
+     "name": "Turkey",
+     "aliases": [
+      "Turkiye",
+      "Turquie",
+      "Türkiye"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ukraine",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Wales",
+     "aliases": [
+      "Pays de Galles"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l81",
+   "title": "Nations at the 2024 Copa América",
+   "categories": [
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Argentina",
+     "aliases": [
+      "Argentine"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bolivia",
+     "aliases": [
+      "Bolivie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Brazil",
+     "aliases": [
+      "Brésil"
+     ],
+     "points": null
+    },
+    {
+     "name": "Canada",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Chile",
+     "aliases": [
+      "Chili"
+     ],
+     "points": null
+    },
+    {
+     "name": "Colombia",
+     "aliases": [
+      "Colombie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Costa Rica",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Ecuador",
+     "aliases": [
+      "Équateur"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jamaica",
+     "aliases": [
+      "Jamaïque"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mexico",
+     "aliases": [
+      "Mexique"
+     ],
+     "points": null
+    },
+    {
+     "name": "Panama",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Paraguay",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Peru",
+     "aliases": [
+      "Pérou"
+     ],
+     "points": null
+    },
+    {
+     "name": "United States",
+     "aliases": [
+      "America",
+      "US",
+      "USA",
+      "États-Unis"
+     ],
+     "points": null
+    },
+    {
+     "name": "Uruguay",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Venezuela",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l82",
+   "title": "Nations at AFCON 2021 (played in 2022)",
+   "categories": [
+    "country"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Algeria",
+     "aliases": [
+      "Algérie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Burkina Faso",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Cameroon",
+     "aliases": [
+      "Cameroun"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cape Verde",
+     "aliases": [
+      "Cap-Vert"
+     ],
+     "points": null
+    },
+    {
+     "name": "Comoros",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Egypt",
+     "aliases": [
+      "Égypte"
+     ],
+     "points": null
+    },
+    {
+     "name": "Equatorial Guinea",
+     "aliases": [
+      "Guinée équatoriale"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ethiopia",
+     "aliases": [
+      "Éthiopie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gabon",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Gambia",
+     "aliases": [
+      "Gambie",
+      "The Gambia"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ghana",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Guinea",
+     "aliases": [
+      "Guinée"
+     ],
+     "points": null
+    },
+    {
+     "name": "Guinea-Bissau",
+     "aliases": [
+      "Guinée-Bissau"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ivory Coast",
+     "aliases": [
+      "Cote d'Ivoire",
+      "Côte d'Ivoire"
+     ],
+     "points": null
+    },
+    {
+     "name": "Malawi",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Mali",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Mauritania",
+     "aliases": [
+      "Mauritanie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Morocco",
+     "aliases": [
+      "Maroc"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nigeria",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Senegal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Sierra Leone",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Sudan",
+     "aliases": [
+      "Soudan"
+     ],
+     "points": null
+    },
+    {
+     "name": "Tunisia",
+     "aliases": [
+      "Tunisie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Zimbabwe",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l83",
+   "title": "Nations that have won the Asian Cup (to 2023 edition)",
+   "categories": [
+    "country",
+    "trophies"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Japan",
+     "aliases": [
+      "Japon"
+     ],
+     "points": null
+    },
+    {
+     "name": "Saudi Arabia",
+     "aliases": [
+      "Arabie saoudite"
+     ],
+     "points": null
+    },
+    {
+     "name": "Iran",
+     "aliases": [
+      "IR Iran"
+     ],
+     "points": null
+    },
+    {
+     "name": "Qatar",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "South Korea",
+     "aliases": [
+      "Corée du Sud",
+      "Korea",
+      "Korea Republic"
+     ],
+     "points": null
+    },
+    {
+     "name": "Israel",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Kuwait",
+     "aliases": [
+      "Koweït"
+     ],
+     "points": null
+    },
+    {
+     "name": "Iraq",
+     "aliases": [
+      "Irak"
+     ],
+     "points": null
+    },
+    {
+     "name": "Australia",
+     "aliases": [
+      "Australie"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l84",
+   "title": "Players who played for both Real Madrid and Barcelona (since 1990)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Albert Celades",
+     "aliases": [
+      "Celades"
+     ],
+     "points": null
+    },
+    {
+     "name": "Aleix Vidal",
+     "aliases": [
+      "Vidal"
+     ],
+     "points": null
+    },
+    {
+     "name": "Alfonso Pérez",
+     "aliases": [
+      "Pérez"
+     ],
+     "points": null
+    },
+    {
+     "name": "Daniel García Lara",
+     "aliases": [
+      "Lara"
+     ],
+     "points": null
+    },
+    {
+     "name": "Efraín Juárez",
+     "aliases": [
+      "Juárez"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fernando Muñoz",
+     "aliases": [
+      "Muñoz"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gheorghe Hagi",
+     "aliases": [
+      "Hagi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Javier Balboa",
+     "aliases": [
+      "Balboa"
+     ],
+     "points": null
+    },
+    {
+     "name": "Javier Saviola",
+     "aliases": [
+      "Saviola"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jordi López",
+     "aliases": [
+      "López"
+     ],
+     "points": null
+    },
+    {
+     "name": "Julen Lopetegui",
+     "aliases": [
+      "Lopetegui"
+     ],
+     "points": null
+    },
+    {
+     "name": "Luis Enrique",
+     "aliases": [
+      "Enrique"
+     ],
+     "points": null
+    },
+    {
+     "name": "Luis Milla",
+     "aliases": [
+      "Milla"
+     ],
+     "points": null
+    },
+    {
+     "name": "Luís Figo",
+     "aliases": [
+      "Figo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Michael Laudrup",
+     "aliases": [
+      "Laudrup"
+     ],
+     "points": null
+    },
+    {
+     "name": "Miquel Soler",
+     "aliases": [
+      "Soler"
+     ],
+     "points": null
+    },
+    {
+     "name": "Renato Ibarra",
+     "aliases": [
+      "Ibarra"
+     ],
+     "points": null
+    },
+    {
+     "name": "Robert Prosinečki",
+     "aliases": [
+      "Prosinečki"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ronaldo",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Samuel Eto'o",
+     "aliases": [
+      "Eto'o"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l85",
+   "title": "Players who played for both Inter and AC Milan (since 1990)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Aldo Serena",
+     "aliases": [
+      "Serena"
+     ],
+     "points": null
+    },
+    {
+     "name": "Andrea Pirlo",
+     "aliases": [
+      "Pirlo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Andrea Poli",
+     "aliases": [
+      "Poli"
+     ],
+     "points": null
+    },
+    {
+     "name": "Andrés Guglielminpietro",
+     "aliases": [
+      "Guglielminpietro"
+     ],
+     "points": null
+    },
+    {
+     "name": "Antonio Cassano",
+     "aliases": [
+      "Cassano"
+     ],
+     "points": null
+    },
+    {
+     "name": "Attila Filkor",
+     "aliases": [
+      "Filkor"
+     ],
+     "points": null
+    },
+    {
+     "name": "Christian Panucci",
+     "aliases": [
+      "Panucci"
+     ],
+     "points": null
+    },
+    {
+     "name": "Christian Vieri",
+     "aliases": [
+      "Vieri"
+     ],
+     "points": null
+    },
+    {
+     "name": "Clarence Seedorf",
+     "aliases": [
+      "Seedorf"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cristian Brocchi",
+     "aliases": [
+      "Brocchi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cyril Domoraud",
+     "aliases": [
+      "Domoraud"
+     ],
+     "points": null
+    },
+    {
+     "name": "Dario Šimić",
+     "aliases": [
+      "Šimić"
+     ],
+     "points": null
+    },
+    {
+     "name": "Diego Laxalt",
+     "aliases": [
+      "Laxalt"
+     ],
+     "points": null
+    },
+    {
+     "name": "Domenico Morfeo",
+     "aliases": [
+      "Morfeo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Edgar Davids",
+     "aliases": [
+      "Davids"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fabrizio Ferron",
+     "aliases": [
+      "Ferron"
+     ],
+     "points": null
+    },
+    {
+     "name": "Francesco Acerbi",
+     "aliases": [
+      "Acerbi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Francesco Coco",
+     "aliases": [
+      "Coco"
+     ],
+     "points": null
+    },
+    {
+     "name": "Francesco Moriero",
+     "aliases": [
+      "Moriero"
+     ],
+     "points": null
+    },
+    {
+     "name": "Francesco Toldo",
+     "aliases": [
+      "Toldo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Giampaolo Pazzini",
+     "aliases": [
+      "Pazzini"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gianni Comandini",
+     "aliases": [
+      "Comandini"
+     ],
+     "points": null
+    },
+    {
+     "name": "Giorgio Frezzolini",
+     "aliases": [
+      "Frezzolini"
+     ],
+     "points": null
+    },
+    {
+     "name": "Giuseppe Favalli",
+     "aliases": [
+      "Favalli"
+     ],
+     "points": null
+    },
+    {
+     "name": "Hakan Çalhanoğlu",
+     "aliases": [
+      "Çalhanoğlu"
+     ],
+     "points": null
+    },
+    {
+     "name": "Hernán Crespo",
+     "aliases": [
+      "Crespo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jonathan Biabiany",
+     "aliases": [
+      "Biabiany"
+     ],
+     "points": null
+    },
+    {
+     "name": "Leonardo Bonucci",
+     "aliases": [
+      "Bonucci"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mancini",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Mario Balotelli",
+     "aliases": [
+      "Balotelli"
+     ],
+     "points": null
+    },
+    {
+     "name": "Matteo Darmian",
+     "aliases": [
+      "Darmian"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mattia Destro",
+     "aliases": [
+      "Destro"
+     ],
+     "points": null
+    },
+    {
+     "name": "Matías Silvestre",
+     "aliases": [
+      "Silvestre"
+     ],
+     "points": null
+    },
+    {
+     "name": "Maurizio Ganz",
+     "aliases": [
+      "Ganz"
+     ],
+     "points": null
+    },
+    {
+     "name": "Patrick Vieira",
+     "aliases": [
+      "Vieira"
+     ],
+     "points": null
+    },
+    {
+     "name": "Pierluigi Orlandini",
+     "aliases": [
+      "Orlandini"
+     ],
+     "points": null
+    },
+    {
+     "name": "Raoul Bellanova",
+     "aliases": [
+      "Bellanova"
+     ],
+     "points": null
+    },
+    {
+     "name": "Roberto Baggio",
+     "aliases": [
+      "Baggio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ronaldo",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Sulley Muntari",
+     "aliases": [
+      "Muntari"
+     ],
+     "points": null
+    },
+    {
+     "name": "Taribo West",
+     "aliases": [
+      "West"
+     ],
+     "points": null
+    },
+    {
+     "name": "Thomas Helveg",
+     "aliases": [
+      "Helveg"
+     ],
+     "points": null
+    },
+    {
+     "name": "Zlatan Ibrahimović",
+     "aliases": [
+      "Ibrahimović"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ümit Davala",
+     "aliases": [
+      "Davala"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l86",
+   "title": "Players who played for both Arsenal and Tottenham (since 1990)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Anton Blackwood",
+     "aliases": [
+      "Blackwood"
+     ],
+     "points": null
+    },
+    {
+     "name": "David Bentley",
+     "aliases": [
+      "Bentley"
+     ],
+     "points": null
+    },
+    {
+     "name": "Emmanuel Adebayor",
+     "aliases": [
+      "Adebayor"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jamie O'Hara",
+     "aliases": [
+      "O'Hara"
+     ],
+     "points": null
+    },
+    {
+     "name": "Rohan Ricketts",
+     "aliases": [
+      "Ricketts"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sol Campbell",
+     "aliases": [
+      "Campbell"
+     ],
+     "points": null
+    },
+    {
+     "name": "William Gallas",
+     "aliases": [
+      "Gallas"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l87",
+   "title": "Players who played for both Liverpool and Everton (since 1990)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Abel Xavier",
+     "aliases": [
+      "Xavier"
+     ],
+     "points": null
+    },
+    {
+     "name": "Conor Coady",
+     "aliases": [
+      "Coady"
+     ],
+     "points": null
+    },
+    {
+     "name": "Darren Potter",
+     "aliases": [
+      "Potter"
+     ],
+     "points": null
+    },
+    {
+     "name": "Dave Watson",
+     "aliases": [
+      "Watson"
+     ],
+     "points": null
+    },
+    {
+     "name": "David Burrows",
+     "aliases": [
+      "Burrows"
+     ],
+     "points": null
+    },
+    {
+     "name": "Don Hutchison",
+     "aliases": [
+      "Hutchison"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gary Ablett",
+     "aliases": [
+      "Ablett"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mike Newell",
+     "aliases": [
+      "Newell"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nick Barmby",
+     "aliases": [
+      "Barmby"
+     ],
+     "points": null
+    },
+    {
+     "name": "Peter Beardsley",
+     "aliases": [
+      "Beardsley"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sander Westerveld",
+     "aliases": [
+      "Westerveld"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l88",
+   "title": "Players who played for both Manchester United and Manchester City (since 1990)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Andrei Kanchelskis",
+     "aliases": [
+      "Kanchelskis"
+     ],
+     "points": null
+    },
+    {
+     "name": "Andy Cole",
+     "aliases": [
+      "Cole"
+     ],
+     "points": null
+    },
+    {
+     "name": "Carlos Tevez",
+     "aliases": [
+      "Tevez"
+     ],
+     "points": null
+    },
+    {
+     "name": "Frédéric Veseli",
+     "aliases": [
+      "Veseli"
+     ],
+     "points": null
+    },
+    {
+     "name": "Hussein Yasser",
+     "aliases": [
+      "Yasser"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jon Macken",
+     "aliases": [
+      "Macken"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mark Robins",
+     "aliases": [
+      "Robins"
+     ],
+     "points": null
+    },
+    {
+     "name": "Owen Hargreaves",
+     "aliases": [
+      "Hargreaves"
+     ],
+     "points": null
+    },
+    {
+     "name": "Peter Schmeichel",
+     "aliases": [
+      "Schmeichel"
+     ],
+     "points": null
+    },
+    {
+     "name": "Terry Cooke",
+     "aliases": [
+      "Cooke"
+     ],
+     "points": null
+    },
+    {
+     "name": "Tony Coton",
+     "aliases": [
+      "Coton"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l89",
+   "title": "Players who played for both Juventus and Inter (since 1990)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Adrian Mutu",
+     "aliases": [
+      "Mutu"
+     ],
+     "points": null
+    },
+    {
+     "name": "Andrea Pirlo",
+     "aliases": [
+      "Pirlo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Angelo Peruzzi",
+     "aliases": [
+      "Peruzzi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Antonio Candreva",
+     "aliases": [
+      "Candreva"
+     ],
+     "points": null
+    },
+    {
+     "name": "Arturo Vidal",
+     "aliases": [
+      "Vidal"
+     ],
+     "points": null
+    },
+    {
+     "name": "Christian Vieri",
+     "aliases": [
+      "Vieri"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cristiano Zanetti",
+     "aliases": [
+      "Zanetti"
+     ],
+     "points": null
+    },
+    {
+     "name": "Dani Osvaldo",
+     "aliases": [
+      "Osvaldo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Dino Baggio",
+     "aliases": [
+      "Baggio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Domenico Criscito",
+     "aliases": [
+      "Criscito"
+     ],
+     "points": null
+    },
+    {
+     "name": "Edgar Davids",
+     "aliases": [
+      "Davids"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fabio Cannavaro",
+     "aliases": [
+      "Cannavaro"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fabio Grosso",
+     "aliases": [
+      "Grosso"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fabián Carini",
+     "aliases": [
+      "Carini"
+     ],
+     "points": null
+    },
+    {
+     "name": "Felipe Melo",
+     "aliases": [
+      "Melo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Giovanni Pasquale",
+     "aliases": [
+      "Pasquale"
+     ],
+     "points": null
+    },
+    {
+     "name": "Hernanes",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Joaquín Correa",
+     "aliases": [
+      "Correa"
+     ],
+     "points": null
+    },
+    {
+     "name": "João Cancelo",
+     "aliases": [
+      "Cancelo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Juan Cuadrado",
+     "aliases": [
+      "Cuadrado"
+     ],
+     "points": null
+    },
+    {
+     "name": "Kwadwo Asamoah",
+     "aliases": [
+      "Asamoah"
+     ],
+     "points": null
+    },
+    {
+     "name": "Leonardo Bonucci",
+     "aliases": [
+      "Bonucci"
+     ],
+     "points": null
+    },
+    {
+     "name": "Luigi De Agostini",
+     "aliases": [
+      "Agostini"
+     ],
+     "points": null
+    },
+    {
+     "name": "Luigi Sartor",
+     "aliases": [
+      "Sartor"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lúcio",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Mame Thiam",
+     "aliases": [
+      "Thiam"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mauricio Pinilla",
+     "aliases": [
+      "Pinilla"
+     ],
+     "points": null
+    },
+    {
+     "name": "Michele Di Gregorio",
+     "aliases": [
+      "Gregorio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Michele Serena",
+     "aliases": [
+      "Serena"
+     ],
+     "points": null
+    },
+    {
+     "name": "Patrick Vieira",
+     "aliases": [
+      "Vieira"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paulo Sousa",
+     "aliases": [
+      "Sousa"
+     ],
+     "points": null
+    },
+    {
+     "name": "Roberto Baggio",
+     "aliases": [
+      "Baggio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Roberto Pereyra",
+     "aliases": [
+      "Pereyra"
+     ],
+     "points": null
+    },
+    {
+     "name": "Salvatore Fresi",
+     "aliases": [
+      "Fresi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Salvatore Schillaci",
+     "aliases": [
+      "Schillaci"
+     ],
+     "points": null
+    },
+    {
+     "name": "Tommaso Rocchi",
+     "aliases": [
+      "Rocchi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Vladimir Jugović",
+     "aliases": [
+      "Jugović"
+     ],
+     "points": null
+    },
+    {
+     "name": "Zlatan Ibrahimović",
+     "aliases": [
+      "Ibrahimović"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l90",
+   "title": "Players who played for both Lazio and Roma (since 1990)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Aleandro Rosi",
+     "aliases": [
+      "Rosi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Aleksandar Kolarov",
+     "aliases": [
+      "Kolarov"
+     ],
+     "points": null
+    },
+    {
+     "name": "Alessio Romagnoli",
+     "aliases": [
+      "Romagnoli"
+     ],
+     "points": null
+    },
+    {
+     "name": "Angelo Peruzzi",
+     "aliases": [
+      "Peruzzi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Diego Fuser",
+     "aliases": [
+      "Fuser"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fabrizio Di Mauro",
+     "aliases": [
+      "Mauro"
+     ],
+     "points": null
+    },
+    {
+     "name": "Francesco Colonnese",
+     "aliases": [
+      "Colonnese"
+     ],
+     "points": null
+    },
+    {
+     "name": "Marco D'Alessandro",
+     "aliases": [
+      "D'Alessandro"
+     ],
+     "points": null
+    },
+    {
+     "name": "Massimo Bonanni",
+     "aliases": [
+      "Bonanni"
+     ],
+     "points": null
+    },
+    {
+     "name": "Pedro",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Roberto Muzzi",
+     "aliases": [
+      "Muzzi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sebastiano Siviglia",
+     "aliases": [
+      "Siviglia"
+     ],
+     "points": null
+    },
+    {
+     "name": "Siniša Mihajlović",
+     "aliases": [
+      "Mihajlović"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l91",
+   "title": "Players who played for both Paris Saint-Germain and Marseille (since 1990)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Abdelaziz Barrada",
+     "aliases": [
+      "Barrada"
+     ],
+     "points": null
+    },
+    {
+     "name": "Adrien Rabiot",
+     "aliases": [
+      "Rabiot"
+     ],
+     "points": null
+    },
+    {
+     "name": "Alain Roche",
+     "aliases": [
+      "Roche"
+     ],
+     "points": null
+    },
+    {
+     "name": "André Luiz Moreira",
+     "aliases": [
+      "Moreira"
+     ],
+     "points": null
+    },
+    {
+     "name": "Benoît Cauet",
+     "aliases": [
+      "Cauet"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bernard Pardo",
+     "aliases": [
+      "Pardo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bruno Germain",
+     "aliases": [
+      "Germain"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bruno Ngotty",
+     "aliases": [
+      "Ngotty"
+     ],
+     "points": null
+    },
+    {
+     "name": "Claude Makelélé",
+     "aliases": [
+      "Makelélé"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cyrille Pouget",
+     "aliases": [
+      "Pouget"
+     ],
+     "points": null
+    },
+    {
+     "name": "Daniel Bravo",
+     "aliases": [
+      "Bravo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Djamel Belmadi",
+     "aliases": [
+      "Belmadi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fabrice Abriel",
+     "aliases": [
+      "Abriel"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fabrice Fiorèse",
+     "aliases": [
+      "Fiorèse"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fabrice Moreau",
+     "aliases": [
+      "Moreau"
+     ],
+     "points": null
+    },
+    {
+     "name": "Florian Maurice",
+     "aliases": [
+      "Maurice"
+     ],
+     "points": null
+    },
+    {
+     "name": "Frédéric Déhu",
+     "aliases": [
+      "Déhu"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gabriel Heinze",
+     "aliases": [
+      "Heinze"
+     ],
+     "points": null
+    },
+    {
+     "name": "George Weah",
+     "aliases": [
+      "Weah"
+     ],
+     "points": null
+    },
+    {
+     "name": "Hatem Ben Arfa",
+     "aliases": [
+      "Arfa"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jocelyn Angloma",
+     "aliases": [
+      "Angloma"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jérôme Alonzo",
+     "aliases": [
+      "Alonzo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jérôme Leroy",
+     "aliases": [
+      "Leroy"
+     ],
+     "points": null
+    },
+    {
+     "name": "Kaba Diawara",
+     "aliases": [
+      "Diawara"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lassana Diarra",
+     "aliases": [
+      "Diarra"
+     ],
+     "points": null
+    },
+    {
+     "name": "Laurent Fournier",
+     "aliases": [
+      "Fournier"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lorik Cana",
+     "aliases": [
+      "Cana"
+     ],
+     "points": null
+    },
+    {
+     "name": "Modeste Mbami",
+     "aliases": [
+      "Mbami"
+     ],
+     "points": null
+    },
+    {
+     "name": "Pascal Nouma",
+     "aliases": [
+      "Nouma"
+     ],
+     "points": null
+    },
+    {
+     "name": "Patrick Colleter",
+     "aliases": [
+      "Colleter"
+     ],
+     "points": null
+    },
+    {
+     "name": "Peguy Luyindula",
+     "aliases": [
+      "Luyindula"
+     ],
+     "points": null
+    },
+    {
+     "name": "Peter Luccin",
+     "aliases": [
+      "Luccin"
+     ],
+     "points": null
+    },
+    {
+     "name": "Stéphane Dalmat",
+     "aliases": [
+      "Dalmat"
+     ],
+     "points": null
+    },
+    {
+     "name": "Timothy Weah",
+     "aliases": [
+      "Weah"
+     ],
+     "points": null
+    },
+    {
+     "name": "Xavier Gravelaine",
+     "aliases": [
+      "Gravelaine"
+     ],
+     "points": null
+    },
+    {
+     "name": "Zoumana Camara",
+     "aliases": [
+      "Camara"
+     ],
+     "points": null
+    },
+    {
+     "name": "Édouard Cissé",
+     "aliases": [
+      "Cissé"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l92",
+   "title": "Players who played for both Benfica and Porto (since 1990)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Argel Fuchs",
+     "aliases": [
+      "Fuchs"
+     ],
+     "points": null
+    },
+    {
+     "name": "Basarab Panduru",
+     "aliases": [
+      "Panduru"
+     ],
+     "points": null
+    },
+    {
+     "name": "Carlos Eduardo Ventura",
+     "aliases": [
+      "Ventura"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cristian Rodríguez",
+     "aliases": [
+      "Rodríguez"
+     ],
+     "points": null
+    },
+    {
+     "name": "César Peixoto",
+     "aliases": [
+      "Peixoto"
+     ],
+     "points": null
+    },
+    {
+     "name": "Daniel Candeias",
+     "aliases": [
+      "Candeias"
+     ],
+     "points": null
+    },
+    {
+     "name": "Daniel Kenedy",
+     "aliases": [
+      "Kenedy"
+     ],
+     "points": null
+    },
+    {
+     "name": "Deco",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Derlei",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Edgaras Jankauskas",
+     "aliases": [
+      "Jankauskas"
+     ],
+     "points": null
+    },
+    {
+     "name": "Emílio Peixe",
+     "aliases": [
+      "Peixe"
+     ],
+     "points": null
+    },
+    {
+     "name": "Hugo Leal",
+     "aliases": [
+      "Leal"
+     ],
+     "points": null
+    },
+    {
+     "name": "José Tavares",
+     "aliases": [
+      "Tavares"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ljubinko Drulović",
+     "aliases": [
+      "Drulović"
+     ],
+     "points": null
+    },
+    {
+     "name": "Maniche",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Marco Ferreira",
+     "aliases": [
+      "Ferreira"
+     ],
+     "points": null
+    },
+    {
+     "name": "Maxi Pereira",
+     "aliases": [
+      "Pereira"
+     ],
+     "points": null
+    },
+    {
+     "name": "Miklós Fehér",
+     "aliases": [
+      "Fehér"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nicolás Otamendi",
+     "aliases": [
+      "Otamendi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nuno Miguel Prata Coelho",
+     "aliases": [
+      "Coelho"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paulo Santos",
+     "aliases": [
+      "Santos"
+     ],
+     "points": null
+    },
+    {
+     "name": "Rui Águas",
+     "aliases": [
+      "Águas"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sergei Ovchinnikov",
+     "aliases": [
+      "Ovchinnikov"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sergei Yuran",
+     "aliases": [
+      "Yuran"
+     ],
+     "points": null
+    },
+    {
+     "name": "Silvino Louro",
+     "aliases": [
+      "Louro"
+     ],
+     "points": null
+    },
+    {
+     "name": "Steven Vitória",
+     "aliases": [
+      "Vitória"
+     ],
+     "points": null
+    },
+    {
+     "name": "Tiago Pereira",
+     "aliases": [
+      "Pereira"
+     ],
+     "points": null
+    },
+    {
+     "name": "Tomo Šokota",
+     "aliases": [
+      "Šokota"
+     ],
+     "points": null
+    },
+    {
+     "name": "Vasili Kulkov",
+     "aliases": [
+      "Kulkov"
+     ],
+     "points": null
+    },
+    {
+     "name": "Zlatko Zahović",
+     "aliases": [
+      "Zahović"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l93",
+   "title": "Players who played for both Galatasaray and Fenerbahçe (since 1990)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Abdullah Ercan",
+     "aliases": [
+      "Ercan"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ahmet Yıldırım",
+     "aliases": [
+      "Yıldırım"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bilal Kısa",
+     "aliases": [
+      "Kısa"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bruma",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Burak Yılmaz",
+     "aliases": [
+      "Yılmaz"
+     ],
+     "points": null
+    },
+    {
+     "name": "Caner Erkin",
+     "aliases": [
+      "Erkin"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ceyhun Eriş",
+     "aliases": [
+      "Eriş"
+     ],
+     "points": null
+    },
+    {
+     "name": "Colin Kâzım-Richards",
+     "aliases": [
+      "Kâzım-Richards"
+     ],
+     "points": null
+    },
+    {
+     "name": "Elvir Baljić",
+     "aliases": [
+      "Baljić"
+     ],
+     "points": null
+    },
+    {
+     "name": "Elvir Bolić",
+     "aliases": [
+      "Bolić"
+     ],
+     "points": null
+    },
+    {
+     "name": "Emre Aşık",
+     "aliases": [
+      "Aşık"
+     ],
+     "points": null
+    },
+    {
+     "name": "Emre Belözoğlu",
+     "aliases": [
+      "Belözoğlu"
+     ],
+     "points": null
+    },
+    {
+     "name": "Emre Mor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Fatih Akyel",
+     "aliases": [
+      "Akyel"
+     ],
+     "points": null
+    },
+    {
+     "name": "Garry Mendes Rodrigues",
+     "aliases": [
+      "Rodrigues"
+     ],
+     "points": null
+    },
+    {
+     "name": "Haim Revivo",
+     "aliases": [
+      "Revivo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Kerem Aktürkoğlu",
+     "aliases": [
+      "Aktürkoğlu"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mehmet Topal",
+     "aliases": [
+      "Topal"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mehmet Yozgatlı",
+     "aliases": [
+      "Yozgatlı"
+     ],
+     "points": null
+    },
+    {
+     "name": "Michy Batshuayi",
+     "aliases": [
+      "Batshuayi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mustafa Yücedağ",
+     "aliases": [
+      "Yücedağ"
+     ],
+     "points": null
+    },
+    {
+     "name": "Olcan Adın",
+     "aliases": [
+      "Adın"
+     ],
+     "points": null
+    },
+    {
+     "name": "Saffet Sancaklı",
+     "aliases": [
+      "Sancaklı"
+     ],
+     "points": null
+    },
+    {
+     "name": "Serdar Aziz",
+     "aliases": [
+      "Aziz"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sergen Yalçın",
+     "aliases": [
+      "Yalçın"
+     ],
+     "points": null
+    },
+    {
+     "name": "Servet Çetin",
+     "aliases": [
+      "Çetin"
+     ],
+     "points": null
+    },
+    {
+     "name": "Stjepan Tomas",
+     "aliases": [
+      "Tomas"
+     ],
+     "points": null
+    },
+    {
+     "name": "Tanju Çolak",
+     "aliases": [
+      "Çolak"
+     ],
+     "points": null
+    },
+    {
+     "name": "Veysel Sarı",
+     "aliases": [
+      "Sarı"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l94",
+   "title": "Players who played for both Ajax and Feyenoord (since 1990)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Aggelos Charisteas",
+     "aliases": [
+      "Charisteas"
+     ],
+     "points": null
+    },
+    {
+     "name": "Arnold Scholten",
+     "aliases": [
+      "Scholten"
+     ],
+     "points": null
+    },
+    {
+     "name": "Dean Gorré",
+     "aliases": [
+      "Gorré"
+     ],
+     "points": null
+    },
+    {
+     "name": "Denny Landzaat",
+     "aliases": [
+      "Landzaat"
+     ],
+     "points": null
+    },
+    {
+     "name": "Diego Biseswar",
+     "aliases": [
+      "Biseswar"
+     ],
+     "points": null
+    },
+    {
+     "name": "Dwight Tiendalli",
+     "aliases": [
+      "Tiendalli"
+     ],
+     "points": null
+    },
+    {
+     "name": "Eljero Elia",
+     "aliases": [
+      "Elia"
+     ],
+     "points": null
+    },
+    {
+     "name": "Evander Sno",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Henk Timmer",
+     "aliases": [
+      "Timmer"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jan Wouters",
+     "aliases": [
+      "Wouters"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jan-Arie van der Heijden",
+     "aliases": [
+      "Heijden"
+     ],
+     "points": null
+    },
+    {
+     "name": "John Goossens",
+     "aliases": [
+      "Goossens"
+     ],
+     "points": null
+    },
+    {
+     "name": "John van Loen",
+     "aliases": [
+      "Loen"
+     ],
+     "points": null
+    },
+    {
+     "name": "Kenneth Vermeer",
+     "aliases": [
+      "Vermeer"
+     ],
+     "points": null
+    },
+    {
+     "name": "Kostas Lamprou",
+     "aliases": [
+      "Lamprou"
+     ],
+     "points": null
+    },
+    {
+     "name": "Leonardo Santiago",
+     "aliases": [
+      "Santiago"
+     ],
+     "points": null
+    },
+    {
+     "name": "Luciano Narsingh",
+     "aliases": [
+      "Narsingh"
+     ],
+     "points": null
+    },
+    {
+     "name": "Marko Vejinović",
+     "aliases": [
+      "Vejinović"
+     ],
+     "points": null
+    },
+    {
+     "name": "Michael Mols",
+     "aliases": [
+      "Mols"
+     ],
+     "points": null
+    },
+    {
+     "name": "Peter van Vossen",
+     "aliases": [
+      "Vossen"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ronald Graafland",
+     "aliases": [
+      "Graafland"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sofyan Amrabat",
+     "aliases": [
+      "Amrabat"
+     ],
+     "points": null
+    },
+    {
+     "name": "Tim de Cler",
+     "aliases": [
+      "Cler"
+     ],
+     "points": null
+    },
+    {
+     "name": "Warner Hahn",
+     "aliases": [
+      "Hahn"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l95",
+   "title": "Players who played for both Bayern Munich and Borussia Dortmund (since 1990)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Christian Nerlinger",
+     "aliases": [
+      "Nerlinger"
+     ],
+     "points": null
+    },
+    {
+     "name": "Emre Can",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Ivan Perišić",
+     "aliases": [
+      "Perišić"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jürgen Kohler",
+     "aliases": [
+      "Kohler"
+     ],
+     "points": null
+    },
+    {
+     "name": "Marcel Sabitzer",
+     "aliases": [
+      "Sabitzer"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mario Götze",
+     "aliases": [
+      "Götze"
+     ],
+     "points": null
+    },
+    {
+     "name": "Markus Feulner",
+     "aliases": [
+      "Feulner"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mats Hummels",
+     "aliases": [
+      "Hummels"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mohammed Gargo",
+     "aliases": [
+      "Gargo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Niklas Süle",
+     "aliases": [
+      "Süle"
+     ],
+     "points": null
+    },
+    {
+     "name": "Raphaël Guerreiro",
+     "aliases": [
+      "Guerreiro"
+     ],
+     "points": null
+    },
+    {
+     "name": "Robert Kovač",
+     "aliases": [
+      "Kovač"
+     ],
+     "points": null
+    },
+    {
+     "name": "Robert Lewandowski",
+     "aliases": [
+      "Lewandowski"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sebastian Rode",
+     "aliases": [
+      "Rode"
+     ],
+     "points": null
+    },
+    {
+     "name": "Stefan Reuter",
+     "aliases": [
+      "Reuter"
+     ],
+     "points": null
+    },
+    {
+     "name": "Thomas Helmer",
+     "aliases": [
+      "Helmer"
+     ],
+     "points": null
+    },
+    {
+     "name": "Toni Schumacher",
+     "aliases": [
+      "Schumacher"
+     ],
+     "points": null
+    },
+    {
+     "name": "Torsten Frings",
+     "aliases": [
+      "Frings"
+     ],
+     "points": null
+    },
+    {
+     "name": "Udo Lattek",
+     "aliases": [
+      "Lattek"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l96",
+   "title": "Players who played for both Real Madrid and Atlético Madrid (since 1990)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Antonio Adán",
+     "aliases": [
+      "Adán"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bernd Schuster",
+     "aliases": [
+      "Schuster"
+     ],
+     "points": null
+    },
+    {
+     "name": "Javi Guerrero",
+     "aliases": [
+      "Guerrero"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jorge Pulido",
+     "aliases": [
+      "Pulido"
+     ],
+     "points": null
+    },
+    {
+     "name": "José Antonio García Calvo",
+     "aliases": [
+      "Calvo"
+     ],
+     "points": null
+    },
+    {
+     "name": "José Antonio Reyes",
+     "aliases": [
+      "Reyes"
+     ],
+     "points": null
+    },
+    {
+     "name": "José Luis Caminero",
+     "aliases": [
+      "Caminero"
+     ],
+     "points": null
+    },
+    {
+     "name": "José Manuel Jurado",
+     "aliases": [
+      "Jurado"
+     ],
+     "points": null
+    },
+    {
+     "name": "José María Movilla",
+     "aliases": [
+      "Movilla"
+     ],
+     "points": null
+    },
+    {
+     "name": "Juan Esnáider",
+     "aliases": [
+      "Esnáider"
+     ],
+     "points": null
+    },
+    {
+     "name": "Juanfran Torres",
+     "aliases": [
+      "Torres"
+     ],
+     "points": null
+    },
+    {
+     "name": "Marcos Llorente",
+     "aliases": [
+      "Llorente"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mario Hermoso Canseco",
+     "aliases": [
+      "Canseco"
+     ],
+     "points": null
+    },
+    {
+     "name": "Miquel Soler",
+     "aliases": [
+      "Soler"
+     ],
+     "points": null
+    },
+    {
+     "name": "Pablo Gabriel García",
+     "aliases": [
+      "García"
+     ],
+     "points": null
+    },
+    {
+     "name": "Pedro Luis Jaro",
+     "aliases": [
+      "Jaro"
+     ],
+     "points": null
+    },
+    {
+     "name": "Rodrigo Fabri",
+     "aliases": [
+      "Fabri"
+     ],
+     "points": null
+    },
+    {
+     "name": "Santiago Solari",
+     "aliases": [
+      "Solari"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sebastián Losada",
+     "aliases": [
+      "Losada"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sergio Reguilón",
+     "aliases": [
+      "Reguilón"
+     ],
+     "points": null
+    },
+    {
+     "name": "Thiago Pitarch",
+     "aliases": [
+      "Pitarch"
+     ],
+     "points": null
+    },
+    {
+     "name": "Thibaut Courtois",
+     "aliases": [
+      "Courtois"
+     ],
+     "points": null
+    },
+    {
+     "name": "Théo Hernandez",
+     "aliases": [
+      "Hernandez"
+     ],
+     "points": null
+    },
+    {
+     "name": "Tote",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Álvaro Domínguez",
+     "aliases": [
+      "Domínguez"
+     ],
+     "points": null
+    },
+    {
+     "name": "Álvaro Morata",
+     "aliases": [
+      "Morata"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l97",
+   "title": "Players who played for both Sevilla and Real Betis (since 1990)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Adilson dos Santos",
+     "aliases": [
+      "Santos"
+     ],
+     "points": null
+    },
+    {
+     "name": "Antoñito",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Fernando Sales",
+     "aliases": [
+      "Sales"
+     ],
+     "points": null
+    },
+    {
+     "name": "Isco",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "José Mari",
+     "aliases": [
+      "Mari"
+     ],
+     "points": null
+    },
+    {
+     "name": "Juan Redondo",
+     "aliases": [
+      "Redondo"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l98",
+   "title": "Players who played for both Chelsea and Arsenal (since 1990)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Ashley Cole",
+     "aliases": [
+      "Cole"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cesc Fàbregas",
+     "aliases": [
+      "Fàbregas"
+     ],
+     "points": null
+    },
+    {
+     "name": "David Luiz",
+     "aliases": [
+      "Luiz"
+     ],
+     "points": null
+    },
+    {
+     "name": "David Rocastle",
+     "aliases": [
+      "Rocastle"
+     ],
+     "points": null
+    },
+    {
+     "name": "Emmanuel Petit",
+     "aliases": [
+      "Petit"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jorginho",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Kai Havertz",
+     "aliases": [
+      "Havertz"
+     ],
+     "points": null
+    },
+    {
+     "name": "Kepa Arrizabalaga",
+     "aliases": [
+      "Arrizabalaga"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lassana Diarra",
+     "aliases": [
+      "Diarra"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nicolas Anelka",
+     "aliases": [
+      "Anelka"
+     ],
+     "points": null
+    },
+    {
+     "name": "Noni Madueke",
+     "aliases": [
+      "Madueke"
+     ],
+     "points": null
+    },
+    {
+     "name": "Olivier Giroud",
+     "aliases": [
+      "Giroud"
+     ],
+     "points": null
+    },
+    {
+     "name": "Petr Čech",
+     "aliases": [
+      "Čech"
+     ],
+     "points": null
+    },
+    {
+     "name": "Pierre-Emerick Aubameyang",
+     "aliases": [
+      "Aubameyang"
+     ],
+     "points": null
+    },
+    {
+     "name": "Raheem Sterling",
+     "aliases": [
+      "Sterling"
+     ],
+     "points": null
+    },
+    {
+     "name": "Steve Sidwell",
+     "aliases": [
+      "Sidwell"
+     ],
+     "points": null
+    },
+    {
+     "name": "William Gallas",
+     "aliases": [
+      "Gallas"
+     ],
+     "points": null
+    },
+    {
+     "name": "Willian",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Yossi Benayoun",
+     "aliases": [
+      "Benayoun"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l99",
+   "title": "Players who played for both Juventus and AC Milan (since 1990)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Adrien Rabiot",
+     "aliases": [
+      "Rabiot"
+     ],
+     "points": null
+    },
+    {
+     "name": "Alberto Aquilani",
+     "aliases": [
+      "Aquilani"
+     ],
+     "points": null
+    },
+    {
+     "name": "Alessandro Matri",
+     "aliases": [
+      "Matri"
+     ],
+     "points": null
+    },
+    {
+     "name": "Alessandro Orlando",
+     "aliases": [
+      "Orlando"
+     ],
+     "points": null
+    },
+    {
+     "name": "Andrea Pirlo",
+     "aliases": [
+      "Pirlo"
+     ],
+     "points": null
+    },
+    {
+     "name": "Antonio Mirante",
+     "aliases": [
+      "Mirante"
+     ],
+     "points": null
+    },
+    {
+     "name": "Antonio Nocerino",
+     "aliases": [
+      "Nocerino"
+     ],
+     "points": null
+    },
+    {
+     "name": "Christian Abbiati",
+     "aliases": [
+      "Abbiati"
+     ],
+     "points": null
+    },
+    {
+     "name": "Christian Vieri",
+     "aliases": [
+      "Vieri"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cristian Zenoni",
+     "aliases": [
+      "Zenoni"
+     ],
+     "points": null
+    },
+    {
+     "name": "Edgar Davids",
+     "aliases": [
+      "Davids"
+     ],
+     "points": null
+    },
+    {
+     "name": "Emerson",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Fabrizio Miccoli",
+     "aliases": [
+      "Miccoli"
+     ],
+     "points": null
+    },
+    {
+     "name": "Filippo Inzaghi",
+     "aliases": [
+      "Inzaghi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gianluca Pessotto",
+     "aliases": [
+      "Pessotto"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gianluca Zambrotta",
+     "aliases": [
+      "Zambrotta"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gonzalo Higuaín",
+     "aliases": [
+      "Higuaín"
+     ],
+     "points": null
+    },
+    {
+     "name": "Koni De Winter",
+     "aliases": [
+      "Winter"
+     ],
+     "points": null
+    },
+    {
+     "name": "Leonardo Bonucci",
+     "aliases": [
+      "Bonucci"
+     ],
+     "points": null
+    },
+    {
+     "name": "Manuel Locatelli",
+     "aliases": [
+      "Locatelli"
+     ],
+     "points": null
+    },
+    {
+     "name": "Marco Borriello",
+     "aliases": [
+      "Borriello"
+     ],
+     "points": null
+    },
+    {
+     "name": "Marco Storari",
+     "aliases": [
+      "Storari"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mario Mandžukić",
+     "aliases": [
+      "Mandžukić"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mattia Caldara",
+     "aliases": [
+      "Caldara"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mattia De Sciglio",
+     "aliases": [
+      "Sciglio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nicola Legrottaglie",
+     "aliases": [
+      "Legrottaglie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paolo Di Canio",
+     "aliases": [
+      "Canio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Patrick Vieira",
+     "aliases": [
+      "Vieira"
+     ],
+     "points": null
+    },
+    {
+     "name": "Pierre Kalulu",
+     "aliases": [
+      "Kalulu"
+     ],
+     "points": null
+    },
+    {
+     "name": "Pietro Vierchowod",
+     "aliases": [
+      "Vierchowod"
+     ],
+     "points": null
+    },
+    {
+     "name": "Roberto Baggio",
+     "aliases": [
+      "Baggio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Simone Andrea Ganz",
+     "aliases": [
+      "Ganz"
+     ],
+     "points": null
+    },
+    {
+     "name": "Zlatan Ibrahimović",
+     "aliases": [
+      "Ibrahimović"
+     ],
+     "points": null
+    },
+    {
+     "name": "Álvaro Morata",
+     "aliases": [
+      "Morata"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l100",
+   "title": "Players who played for both Beşiktaş and Galatasaray (since 1990)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Adrian Ilie",
+     "aliases": [
+      "Ilie"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ahmet Yıldırım",
+     "aliases": [
+      "Yıldırım"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ayhan Akman",
+     "aliases": [
+      "Akman"
+     ],
+     "points": null
+    },
+    {
+     "name": "Berkant Göktan",
+     "aliases": [
+      "Göktan"
+     ],
+     "points": null
+    },
+    {
+     "name": "Burak Yılmaz",
+     "aliases": [
+      "Yılmaz"
+     ],
+     "points": null
+    },
+    {
+     "name": "Caner Erkin",
+     "aliases": [
+      "Erkin"
+     ],
+     "points": null
+    },
+    {
+     "name": "Cenk Gönen",
+     "aliases": [
+      "Gönen"
+     ],
+     "points": null
+    },
+    {
+     "name": "Dany Nounkeu",
+     "aliases": [
+      "Nounkeu"
+     ],
+     "points": null
+    },
+    {
+     "name": "Emre Aşık",
+     "aliases": [
+      "Aşık"
+     ],
+     "points": null
+    },
+    {
+     "name": "Gökhan Zan",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Günay Güvenç",
+     "aliases": [
+      "Güvenç"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mehmet Topal",
+     "aliases": [
+      "Topal"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mehmet Yozgatlı",
+     "aliases": [
+      "Yozgatlı"
+     ],
+     "points": null
+    },
+    {
+     "name": "Michy Batshuayi",
+     "aliases": [
+      "Batshuayi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Milot Rashica",
+     "aliases": [
+      "Rashica"
+     ],
+     "points": null
+    },
+    {
+     "name": "Okan Buruk",
+     "aliases": [
+      "Buruk"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ryan Babel",
+     "aliases": [
+      "Babel"
+     ],
+     "points": null
+    },
+    {
+     "name": "Serdar Özkan",
+     "aliases": [
+      "Özkan"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sergen Yalçın",
+     "aliases": [
+      "Yalçın"
+     ],
+     "points": null
+    },
+    {
+     "name": "Tamer Tuna",
+     "aliases": [
+      "Tuna"
+     ],
+     "points": null
+    },
+    {
+     "name": "Yaser Yıldız",
+     "aliases": [
+      "Yıldız"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l101",
+   "title": "Players who played for both Sporting CP and Benfica (since 1990)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "André Carrillo",
+     "aliases": [
+      "Carrillo"
+     ],
+     "points": null
+    },
+    {
+     "name": "António Pacheco",
+     "aliases": [
+      "Pacheco"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bruma",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Bruno Caires",
+     "aliases": [
+      "Caires"
+     ],
+     "points": null
+    },
+    {
+     "name": "Bruno César",
+     "aliases": [
+      "César"
+     ],
+     "points": null
+    },
+    {
+     "name": "Carlos Jorge Neto Martins",
+     "aliases": [
+      "Martins"
+     ],
+     "points": null
+    },
+    {
+     "name": "Daniel da Cruz Carvalho",
+     "aliases": [
+      "Carvalho"
+     ],
+     "points": null
+    },
+    {
+     "name": "Derlei",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Dimas Teixeira",
+     "aliases": [
+      "Teixeira"
+     ],
+     "points": null
+    },
+    {
+     "name": "Emílio Peixe",
+     "aliases": [
+      "Peixe"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fábio Coentrão",
+     "aliases": [
+      "Coentrão"
+     ],
+     "points": null
+    },
+    {
+     "name": "Hugo Porfírio",
+     "aliases": [
+      "Porfírio"
+     ],
+     "points": null
+    },
+    {
+     "name": "Ivan Dudić",
+     "aliases": [
+      "Dudić"
+     ],
+     "points": null
+    },
+    {
+     "name": "Jorge Cadete",
+     "aliases": [
+      "Cadete"
+     ],
+     "points": null
+    },
+    {
+     "name": "José Dominguez",
+     "aliases": [
+      "Dominguez"
+     ],
+     "points": null
+    },
+    {
+     "name": "João Mário",
+     "aliases": [
+      "Mário"
+     ],
+     "points": null
+    },
+    {
+     "name": "João Palhinha",
+     "aliases": [
+      "Palhinha"
+     ],
+     "points": null
+    },
+    {
+     "name": "João Pereira",
+     "aliases": [
+      "Pereira"
+     ],
+     "points": null
+    },
+    {
+     "name": "João Vieira Pinto",
+     "aliases": [
+      "Pinto"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lazar Marković",
+     "aliases": [
+      "Marković"
+     ],
+     "points": null
+    },
+    {
+     "name": "Maniche",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Marco Caneira",
+     "aliases": [
+      "Caneira"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nuno Assis",
+     "aliases": [
+      "Assis"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paulo Bento",
+     "aliases": [
+      "Bento"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paulo Sousa",
+     "aliases": [
+      "Sousa"
+     ],
+     "points": null
+    },
+    {
+     "name": "Rui Bento",
+     "aliases": [
+      "Bento"
+     ],
+     "points": null
+    },
+    {
+     "name": "Rui Fonte",
+     "aliases": [
+      "Fonte"
+     ],
+     "points": null
+    },
+    {
+     "name": "Simão Sabrosa",
+     "aliases": [
+      "Sabrosa"
+     ],
+     "points": null
+    },
+    {
+     "name": "Yannick Djaló",
+     "aliases": [
+      "Djaló"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l102",
+   "title": "Players who played for both Chelsea and Liverpool (since 1990)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Boudewijn Zenden",
+     "aliases": [
+      "Zenden"
+     ],
+     "points": null
+    },
+    {
+     "name": "Daniel Sturridge",
+     "aliases": [
+      "Sturridge"
+     ],
+     "points": null
+    },
+    {
+     "name": "Dominic Solanke",
+     "aliases": [
+      "Solanke"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fabio Borini",
+     "aliases": [
+      "Borini"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fernando Torres",
+     "aliases": [
+      "Torres"
+     ],
+     "points": null
+    },
+    {
+     "name": "Glen Johnson",
+     "aliases": [
+      "Johnson"
+     ],
+     "points": null
+    },
+    {
+     "name": "Joe Cole",
+     "aliases": [
+      "Cole"
+     ],
+     "points": null
+    },
+    {
+     "name": "Mohamed Salah",
+     "aliases": [
+      "Salah"
+     ],
+     "points": null
+    },
+    {
+     "name": "Nicolas Anelka",
+     "aliases": [
+      "Anelka"
+     ],
+     "points": null
+    },
+    {
+     "name": "Raheem Sterling",
+     "aliases": [
+      "Sterling"
+     ],
+     "points": null
+    },
+    {
+     "name": "Raul Meireles",
+     "aliases": [
+      "Meireles"
+     ],
+     "points": null
+    },
+    {
+     "name": "Victor Moses",
+     "aliases": [
+      "Moses"
+     ],
+     "points": null
+    },
+    {
+     "name": "Yossi Benayoun",
+     "aliases": [
+      "Benayoun"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l103",
+   "title": "Clubs Samuel Eto'o played for (loans included, to summer 2025)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Real Madrid",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Leganés",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Espanyol",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Mallorca",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Barcelona",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Inter",
+     "aliases": [
+      "Inter Milan",
+      "Internazionale"
+     ],
+     "points": null
+    },
+    {
+     "name": "Anzhi Makhachkala",
+     "aliases": [
+      "Anzhi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Chelsea",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Everton",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Sampdoria",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Antalyaspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Konyaspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Qatar SC",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l104",
+   "title": "Clubs Romelu Lukaku played for (loans included, to summer 2025)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Anderlecht",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Chelsea",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "West Brom",
+     "aliases": [
+      "West Bromwich Albion"
+     ],
+     "points": null
+    },
+    {
+     "name": "Everton",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Manchester United",
+     "aliases": [
+      "Man United",
+      "Man Utd"
+     ],
+     "points": null
+    },
+    {
+     "name": "Inter",
+     "aliases": [
+      "Inter Milan",
+      "Internazionale"
+     ],
+     "points": null
+    },
+    {
+     "name": "Roma",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Napoli",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l105",
+   "title": "Clubs Mario Balotelli played for (loans included, to summer 2025)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Lumezzane",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Inter",
+     "aliases": [
+      "Inter Milan",
+      "Internazionale"
+     ],
+     "points": null
+    },
+    {
+     "name": "Manchester City",
+     "aliases": [
+      "Man City"
+     ],
+     "points": null
+    },
+    {
+     "name": "AC Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "points": null
+    },
+    {
+     "name": "Liverpool",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Nice",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Marseille",
+     "aliases": [
+      "OM",
+      "Olympique de Marseille"
+     ],
+     "points": null
+    },
+    {
+     "name": "Brescia",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Monza",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Adana Demirspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Sion",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Genoa",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l106",
+   "title": "Clubs Kevin-Prince Boateng played for (loans included, to summer 2025)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Hertha BSC",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Tottenham",
+     "aliases": [
+      "Spurs",
+      "Tottenham Hotspur"
+     ],
+     "points": null
+    },
+    {
+     "name": "Borussia Dortmund",
+     "aliases": [
+      "Dortmund",
+      "BVB"
+     ],
+     "points": null
+    },
+    {
+     "name": "Portsmouth",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Genoa",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "AC Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "points": null
+    },
+    {
+     "name": "Schalke 04",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Las Palmas",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Eintracht Frankfurt",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Sassuolo",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Barcelona",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Fiorentina",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Beşiktaş",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Monza",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l107",
+   "title": "Clubs Christian Vieri played for (loans included, to summer 2025)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Prato",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Torino",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Pisa",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Ravenna",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Venezia",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Atalanta",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Juventus",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Atlético Madrid",
+     "aliases": [
+      "Atletico"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lazio",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Inter",
+     "aliases": [
+      "Inter Milan",
+      "Internazionale"
+     ],
+     "points": null
+    },
+    {
+     "name": "AC Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "points": null
+    },
+    {
+     "name": "Monaco",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Fiorentina",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l108",
+   "title": "Clubs Radamel Falcao played for (loans included, to summer 2025)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "River Plate",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Porto",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Atlético Madrid",
+     "aliases": [
+      "Atletico"
+     ],
+     "points": null
+    },
+    {
+     "name": "Monaco",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Manchester United",
+     "aliases": [
+      "Man United",
+      "Man Utd"
+     ],
+     "points": null
+    },
+    {
+     "name": "Chelsea",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Galatasaray",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Rayo Vallecano",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Millonarios",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l109",
+   "title": "Clubs Edin Džeko played for (loans included, to summer 2025)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Željezničar",
+     "aliases": [
+      "Zeljeznicar"
+     ],
+     "points": null
+    },
+    {
+     "name": "Teplice",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Ústí nad Labem",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Wolfsburg",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Manchester City",
+     "aliases": [
+      "Man City"
+     ],
+     "points": null
+    },
+    {
+     "name": "Roma",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Inter",
+     "aliases": [
+      "Inter Milan",
+      "Internazionale"
+     ],
+     "points": null
+    },
+    {
+     "name": "Fenerbahçe",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Fiorentina",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l110",
+   "title": "Clubs Gonzalo Higuaín played for (loans included, to summer 2025)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "River Plate",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Real Madrid",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Napoli",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Juventus",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "AC Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "points": null
+    },
+    {
+     "name": "Chelsea",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Inter Miami",
+     "aliases": [
+      "Miami"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l111",
+   "title": "Clubs Hernán Crespo played for (loans included, to summer 2025)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "River Plate",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Parma",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Lazio",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Inter",
+     "aliases": [
+      "Inter Milan",
+      "Internazionale"
+     ],
+     "points": null
+    },
+    {
+     "name": "Chelsea",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "AC Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "points": null
+    },
+    {
+     "name": "Genoa",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l112",
+   "title": "Clubs Javier Saviola played for (loans included, to summer 2025)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "River Plate",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Barcelona",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Monaco",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Sevilla",
+     "aliases": [
+      "Seville",
+      "Séville"
+     ],
+     "points": null
+    },
+    {
+     "name": "Real Madrid",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Benfica",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Málaga",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Olympiacos",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Hellas Verona",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l113",
+   "title": "Clubs Lassana Diarra played for (loans included, to summer 2025)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Le Havre",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Chelsea",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Arsenal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Portsmouth",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Real Madrid",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Anzhi Makhachkala",
+     "aliases": [
+      "Anzhi"
+     ],
+     "points": null
+    },
+    {
+     "name": "Lokomotiv Moscow",
+     "aliases": [
+      "Lokomotiv"
+     ],
+     "points": null
+    },
+    {
+     "name": "Marseille",
+     "aliases": [
+      "OM",
+      "Olympique de Marseille"
+     ],
+     "points": null
+    },
+    {
+     "name": "Al Jazira",
+     "aliases": [
+      "Al-Jazira"
+     ],
+     "points": null
+    },
+    {
+     "name": "Paris Saint-Germain",
+     "aliases": [
+      "PSG"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l114",
+   "title": "Clubs Alexis Sánchez played for (loans included, to summer 2025)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Cobreloa",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Udinese",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Colo-Colo",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "River Plate",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Barcelona",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Arsenal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Manchester United",
+     "aliases": [
+      "Man United",
+      "Man Utd"
+     ],
+     "points": null
+    },
+    {
+     "name": "Inter",
+     "aliases": [
+      "Inter Milan",
+      "Internazionale"
+     ],
+     "points": null
+    },
+    {
+     "name": "Marseille",
+     "aliases": [
+      "OM",
+      "Olympique de Marseille"
+     ],
+     "points": null
+    },
+    {
+     "name": "Sevilla",
+     "aliases": [
+      "Seville",
+      "Séville"
+     ],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l115",
+   "title": "Clubs Antonio Cassano played for (loans included, to summer 2025)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Bari",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Roma",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Real Madrid",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Sampdoria",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "AC Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "points": null
+    },
+    {
+     "name": "Inter",
+     "aliases": [
+      "Inter Milan",
+      "Internazionale"
+     ],
+     "points": null
+    },
+    {
+     "name": "Parma",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Hellas Verona",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l116",
+   "title": "Clubs Robinho played for (loans included, to summer 2025)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Santos",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Real Madrid",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Manchester City",
+     "aliases": [
+      "Man City"
+     ],
+     "points": null
+    },
+    {
+     "name": "AC Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "points": null
+    },
+    {
+     "name": "Guangzhou Evergrande",
+     "aliases": [
+      "Guangzhou"
+     ],
+     "points": null
+    },
+    {
+     "name": "Atlético Mineiro",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Sivasspor",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Başakşehir",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l117",
+   "title": "Clubs Olivier Giroud played for (loans included, to summer 2025)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "Grenoble",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Istres",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Tours",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Montpellier",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Arsenal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Chelsea",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "AC Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "points": null
+    },
+    {
+     "name": "LAFC",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Lille",
+     "aliases": [],
+     "points": null
+    }
+   ],
+   "traps": []
+  },
+  {
+   "id": "l118",
+   "title": "Clubs Pierre-Emerick Aubameyang played for (loans included, to summer 2025)",
+   "categories": [
+    "league"
+   ],
+   "pointsRule": null,
+   "answers": [
+    {
+     "name": "AC Milan",
+     "aliases": [
+      "Milan"
+     ],
+     "points": null
+    },
+    {
+     "name": "Dijon",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Lille",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Monaco",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Saint-Étienne",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Borussia Dortmund",
+     "aliases": [
+      "Dortmund",
+      "BVB"
+     ],
+     "points": null
+    },
+    {
+     "name": "Arsenal",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Barcelona",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Chelsea",
+     "aliases": [],
+     "points": null
+    },
+    {
+     "name": "Marseille",
+     "aliases": [
+      "OM",
+      "Olympique de Marseille"
+     ],
+     "points": null
+    },
+    {
+     "name": "Al-Qadsiah",
+     "aliases": [],
      "points": null
     }
    ],
