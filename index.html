@@ -278,7 +278,7 @@ const FR_EXACT={
 "Everyone gets the same footballer except the imposter, who gets a different one and doesn't know they're the imposter. Go round giving one clue each about your player, then vote out whoever seems to have a different one.":"Tout le monde reçoit le même footballeur sauf l'imposteur, qui en reçoit un autre et ne sait pas qu'il est l'imposteur. Faites le tour en donnant un indice chacun sur votre joueur, puis votez contre celui qui semble avoir un autre joueur.",
 "How many players?":"Combien de joueurs ?","Deal the cards":"Distribuer les cartes","Everyone else, look away.":"Les autres, regardez ailleurs.",
 "One player in the group has a different footballer, and it might be you. Give clues without saying the name.":"Un joueur du groupe a un footballeur différent, et c'est peut-être toi. Donne des indices sans dire le nom.",
-"Hide it and pass on":"Cacher et passer","Clue time":"Place aux indices","Time to vote":"Place au vote","Who did the group vote out?":"Qui le groupe a-t-il éliminé ?",
+"Hide it and pass on":"Cacher et passer","Clue time":"Place aux indices","Next clue round":"Nouveau tour d'indices","Time to vote":"Place au vote","Who did the group vote out?":"Qui le groupe a-t-il éliminé ?",
 "The group's player was":"Le joueur du groupe était","They got it wrong":"Raté","Everyone except the imposter gets +1.":"Tout le monde sauf l'imposteur gagne +1.",
 "Next round":"Manche suivante","Change players":"Changer les joueurs","Reset points":"Remettre les points à zéro","Player":"Joueur","Points":"Points",
 "Everyone picks one theme: a club, a country, a league or a trophy. Then each of you secretly names one footballer. One point for every theme he fits. Most points wins the round.":"Chacun choisit un thème : un club, un pays, un championnat ou un trophée. Puis chacun cite en secret un footballeur. Un point par thème qu'il coche. Le plus de points gagne la manche.",
@@ -325,6 +325,9 @@ const FR_RX=[
 [/^(.+) starts\. Go round the group, one short clue each\. Do two laps if nobody is sure yet\.$/,"$1 commence. Faites le tour du groupe, un indice court chacun. Faites deux tours si personne n'est sûr."],
 [/^The imposter had (.+)$/,"L'imposteur avait $1"],
 [/^(.+) was innocent\. (.+) was the imposter \(they had (.+)\) and gets away with it: \+2\.$/,"$1 était innocent. $2 était l'imposteur (avec $3) et s'en sort : +2."],
+[/^(.+) was innocent$/,"$1 était innocent"],
+[/^(.+) is out\. The imposter is still in the game, (\d+) players left\.$/,"$1 est éliminé. L'imposteur est toujours en jeu, il reste $2 joueurs."],
+[/^Out: (.+)$/,"Éliminés : $1"],
 [/^Caught! It was (.+)$/,"Démasqué ! C'était $1"],
 [/^(.+) had (.+)\. Last chance: say who everyone else had\.$/,"$1 avait $2. Dernière chance : dis qui avaient les autres."],
 [/^They named (.+)$/,"A trouvé $1"],
@@ -858,7 +861,7 @@ function impDealWith(theme){
   let who,decoy;
   if(theme){const names=PDB.filter(p=>fits(p,theme)).map(p=>p.name);who=fresh("players",names,1)[0];decoy=shuffle(names.filter(x=>x!==who))[0]}
   else{const all=[...new Set([...PDB.map(p=>p.name),...POOL])];who=fresh("players",all,1)[0];decoy=impDecoy(who)}
-  G={who,decoy,theme,imp:impNext()};
+  G={who,decoy,theme,imp:impNext(),out:[]};
   const th=theme?`Theme: ${esc(theme.label)}. `:"";
   const step=i=>{if(i>=S.grp.length)return impClues();
     hand(gname(i),"",`<b>${esc(i===G.imp?G.decoy:G.who)}</b><small>${th}One player in the group has a different footballer, and it might be you. Give clues without saying the name.</small>`,()=>step(i+1))};
@@ -872,17 +875,21 @@ function impDecoy(who){
     if(close.length)return shuffle(close.sort((a,b)=>b[1]-a[1]).slice(0,8))[0][0].name}
   return shuffle(POOL.filter(x=>norm(x)!==key))[0];
 }
+function impAlive(){return S.grp.map((_,i)=>i).filter(i=>!G.out.includes(i))}
 function impClues(){
-  const s=Math.floor(Math.random()*S.grp.length);
-  stage.innerHTML=`<div class="result"><h2>Clue time</h2><p>${gname(s)} starts. Go round the group, one short clue each. Do two laps if nobody is sure yet.</p><button class="btn lime" id="v">Time to vote</button></div>`;
+  const live=impAlive(),s=live[Math.floor(Math.random()*live.length)];
+  const out=G.out.length?`<p>Out: ${G.out.map(gname).join(", ")}</p>`:"";
+  stage.innerHTML=`<div class="result"><h2>Clue time</h2>${out}<p>${gname(s)} starts. Go round the group, one short clue each. Do two laps if nobody is sure yet.</p><button class="btn lime" id="v">Time to vote</button></div>`;
   $("#v").onclick=impVote;
 }
 function impVote(){
-  stage.innerHTML=`<div class="q">Who did the group vote out?</div><div class="pick">${S.grp.map((g,i)=>`<button data-i="${i}"><b>${esc(g)}</b></button>`).join("")}</div>`;
+  stage.innerHTML=`<div class="q">Who did the group vote out?</div><div class="pick">${impAlive().map(i=>`<button data-i="${i}"><b>${gname(i)}</b></button>`).join("")}</div>`;
   stage.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>impReveal(+b.dataset.i));
 }
 function impReveal(v){
   const caught=v===G.imp;
+  if(!caught){G.out.push(v);const left=impAlive().length;
+    if(left>=3){stage.innerHTML=`<div class="result"><h2>${gname(v)} was innocent</h2><p>${gname(v)} is out. The imposter is still in the game, ${left} players left.</p><button class="btn lime" id="cl">Next clue round</button></div>`;$("#cl").onclick=impClues;return}}
   if(!caught){S.gpts[G.imp]=(S.gpts[G.imp]||0)+2;return impDone(`${gname(v)} was innocent. ${gname(G.imp)} was the imposter (they had ${esc(G.decoy)}) and gets away with it: +2.`)}
   stage.innerHTML=`<div class="result"><h2>Caught! It was ${gname(G.imp)}</h2><p>${gname(G.imp)} had ${esc(G.decoy)}. Last chance: say who everyone else had.</p><div class="row" style="justify-content:center"><button class="btn lime" id="y">They named ${esc(G.who)}</button><button class="btn ghost" id="n">They got it wrong</button></div></div>`;
   $("#y").onclick=()=>{S.gpts[G.imp]=(S.gpts[G.imp]||0)+2;impDone(`${gname(G.imp)} was caught but stole the round by naming the player: +2.`)};
