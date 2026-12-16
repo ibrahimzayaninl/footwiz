@@ -115,6 +115,7 @@ main{padding:14px max(4vw,16px) 32px;max-width:1240px;margin:0 auto}
 .thm{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:6px;margin-bottom:12px}
 .thm button{min-height:44px;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:rgba(6,20,12,.86);color:var(--ink);text-align:left;cursor:pointer}
 .thm button:hover{border-color:var(--lime)}
+.cpair{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;margin:12px 0}.ccard{border:2px solid var(--lime);border-radius:14px;padding:16px 10px;text-align:center;background:rgba(255,255,255,.06);display:grid;gap:4px}.ccard b{font-size:22px;line-height:1.15}.ccard span{color:var(--dim);font-size:14px}.cand{font-size:28px;font-weight:800;color:var(--lime)}
 .gridw{margin:10px 0}
 .grid{display:grid;gap:6px;min-width:0}
 .gh{display:flex;align-items:center;justify-content:center;text-align:center;font:800 17px/1.1 "Barlow Condensed",sans-serif;padding:6px;background:rgba(6,20,12,.86);border-radius:8px;min-height:52px}
@@ -221,6 +222,9 @@ let G=null,tick=null;
 /* Languages: English is written in the page; French is applied to the text on screen by the rules below */
 let LANG=(()=>{try{return localStorage.getItem("footwiz-lang")||((navigator.language||"").startsWith("fr")?"fr":"en")}catch(e){return "en"}})();
 const FR_EXACT={
+"5 pairs":"5 paires","1 board":"1 grille",
+"Every row and column is a theme. Fill a cell by naming a footballer who fits both.":"Chaque ligne et chaque colonne est un thème. Remplis une case avec un footballeur qui correspond aux deux.","Versus: most cells wins":"Duel : le plus de cases gagne","Tic-tac-toe: three in a row":"Morpion : trois à la suite","Size":"Taille","Themes":"Thèmes","Clubs":"Clubs","Clubs and countries":"Clubs et pays","Everything":"Tout","Deal the grid":"Distribuer la grille","Couldn't build a grid with those themes. Try another mix.":"Impossible de créer une grille avec ces thèmes. Essaie un autre mélange.","Grid · solo":"Grille · solo","Grid · tic-tac-toe":"Grille · morpion","Grid · versus":"Grille · duel","Your pick":"Ta case","Footballer for this cell":"Footballeur pour cette case","Footballer":"Footballeur","Enter":"Valider","New grid":"Nouvelle grille","Give up and show answers":"Abandonner et voir les réponses","End the game":"Terminer la partie","Accepted.":"Accepté.","Empty cells show possible answers.":"Les cases vides montrent des réponses possibles.","No three in a row: it's a draw.":"Pas de trois à la suite : match nul.","No three in a row: it's a draw":"Pas de trois à la suite : match nul","No three in a row:":"Pas de trois à la suite :","it's a draw.":"match nul.","Out of guesses.":"Plus d'essais.","Four misses in a row, the board is closed.":"Quatre ratés d'affilée, la grille est fermée.","Turn over.":"Au tour de l'autre.","Turn over, unless your opponent accepts it.":"Au tour de l'autre, sauf si ton adversaire l'accepte.",
+"Connections":"Connexions","Connections · solo":"Connexions · solo","10 pairs of footballers. Name every link between them in 30 seconds.":"10 paires de footballeurs. Trouve tous leurs liens en 30 secondes.","Two footballers: take turns naming what links them. Clubs, countries, leagues, trophies. Rarer links score more.":"Deux footballeurs : citez à tour de rôle ce qui les relie. Clubs, pays, championnats, trophées. Les liens rares rapportent plus.","Two footballers. Name what links them: a club they both played for, their country, a league they both played in, or a big trophy they both won.":"Deux footballeurs. Trouve ce qui les relie : un club où ils ont joué tous les deux, leur pays, un championnat où ils ont joué tous les deux, ou un grand trophée qu'ils ont gagné tous les deux.","10 pairs, 30 seconds each. One link solves the pair, every extra link adds points.":"10 paires, 30 secondes chacune. Un lien suffit pour résoudre la paire, chaque lien en plus rapporte des points.","One link solves the pair, every extra link adds points.":"Un lien suffit pour résoudre la paire, chaque lien en plus rapporte des points.","Done, next pair":"Fini, paire suivante","Done.":"Fini.","5 pairs. Take turns naming one link each, 15 seconds a turn.":"5 paires. Citez un lien chacun à tour de rôle, 15 secondes par tour.","Run dry and the pair is over.":"Celui qui sèche termine la paire.","5 pairs. Take turns naming one link each, 15 seconds a turn. One link solves the pair, every extra link adds points. Run dry and the pair is over.":"5 paires. Citez un lien chacun à tour de rôle, 15 secondes par tour. Un lien suffit pour résoudre la paire, chaque lien en plus rapporte des points. Celui qui sèche termine la paire.","Facts up to the end of the 2024–25 season, transfers up to summer 2025.":"Données jusqu'à la fin de la saison 2024–25, transferts jusqu'à l'été 2025.","Club, country, league or trophy":"Club, pays, championnat ou trophée","Link":"Lien","Skip this pair":"Passer cette paire","I'm out of links":"Je n'ai plus de lien","Next pair":"Paire suivante","See the result":"Voir le résultat","Dashed links were not named.":"Les liens en pointillés n'ont pas été cités.","Every link found.":"Tous les liens trouvés.","Time's up.":"Temps écoulé.","Skipped.":"Paire passée.","No more pairs.":"Plus de paires.","Try again.":"Réessaie.","Points go straight onto the scoreboard.":"Les points vont directement au tableau d'affichage.","up to summer 2025":"jusqu'à l'été 2025","to 2024–25":"jusqu'à 2024–25","to 2022":"jusqu'à 2022","to 2025":"jusqu'à 2025","to 2024":"jusqu'à 2024","to the 2023 edition":"jusqu'à l'édition 2023",
 "Backwards":"À l'envers","Say a footballer's name and the app plays it backwards. Your opponent copies that sound, the app flips it back, and they guess who it is. Uses the microphone.":"Dis le nom d'un footballeur et l'appli le joue à l'envers. Ton adversaire imite ce son, l'appli le remet à l'endroit, et il devine qui c'est. Utilise le micro.","One player sees a footballer's name and records it. The app plays it backwards. The other player copies that backwards sound into the mic, the app flips their copy back, and they guess who it is.":"Un joueur voit le nom d'un footballeur et l'enregistre. L'appli le joue à l'envers. L'autre joueur imite ce son à l'envers dans le micro, l'appli remet son imitation à l'endroit, et il devine qui c'est.","A correct guess scores 1 point. Roles swap every turn.":"Une bonne réponse rapporte 1 point. Les rôles s'inversent à chaque tour.","Turns each:":"Tours chacun :","Needs the microphone. Play somewhere quiet and hold the phone close.":"Il faut le micro. Joue dans un endroit calme, le téléphone près de la bouche.","Say this name clearly into the mic.":"Dis ce nom clairement dans le micro.","New name":"Autre nom","▶ Play it backwards":"▶ Écouter à l'envers","▶ Play it normally":"▶ Écouter à l'endroit","Done, hide it and pass on":"C'est bon, cache et passe","Record the name":"Enregistrer le nom","Record your copy":"Enregistrer ton imitation","■ Stop":"■ Stop","Starting the microphone…":"Démarrage du micro…","You'll hear a name backwards. Copy the sound, then guess.":"Tu vas entendre un nom à l'envers. Imite le son, puis devine.","Listen to the backwards clip as often as you like.":"Écoute l'extrait à l'envers autant de fois que tu veux.","▶ Play the backwards clip":"▶ Écouter l'extrait à l'envers","Record yourself copying that sound exactly as you hear it.":"Enregistre-toi en imitant ce son exactement comme tu l'entends.","▶ Play your copy flipped":"▶ Écouter ton imitation retournée","Who is it?":"Qui est-ce ?","Guesses left:":"Essais restants :","Footballer's name":"Nom du footballeur","Your guess":"Ta réponse","Guess":"Deviner","Give up":"Abandonner","No goal this time":"Pas de but cette fois","It was":"C'était","▶ Hear the original":"▶ Écouter l'original","▶ Hear it backwards":"▶ Écouter à l'envers","▶ Hear the copy flipped":"▶ Écouter l'imitation retournée","Turn":"Tour","Guesser":"Devineur","Result":"Résultat","✗ Missed":"✗ Raté","We didn't hear anything. Speak closer to the phone and try again.":"On n'a rien entendu. Parle plus près du téléphone et réessaie.","This browser can't record here. Open FootWiz in Safari or Chrome over its https link, not inside another app.":"Ce navigateur ne peut pas enregistrer ici. Ouvre FootWiz dans Safari ou Chrome avec son lien https, pas dans une autre appli.","The microphone is blocked. Allow it for this page in your browser settings, then tap Record again.":"Le micro est bloqué. Autorise-le pour cette page dans les réglages du navigateur, puis touche à nouveau Enregistrer.","This viewer blocks the microphone. Open FootWiz at ibrahimzayaninl.github.io/footwiz to play Backwards.":"Cette fenêtre bloque le micro. Ouvre FootWiz sur ibrahimzayaninl.github.io/footwiz pour jouer à À l'envers.","No microphone found on this device.":"Aucun micro trouvé sur cet appareil.","Another app is using the microphone. Close it and tap Record again.":"Une autre appli utilise le micro. Ferme-la et touche à nouveau Enregistrer.","Could not start the microphone. Tap Record again.":"Impossible de démarrer le micro. Touche à nouveau Enregistrer.",
 "Football games to play with friends, on one phone.":"Des jeux de foot à jouer entre amis, sur un seul téléphone.",
 "← Games":"← Jeux","Reset score":"Remettre à zéro","Play together":"Jouer ensemble","Play online":"Jouer en ligne","Coming soon":"Bientôt","Account":"Compte","Daily":"Défi du jour",
@@ -391,6 +395,44 @@ const FR_FROM={Brazil:"Originaire du Brésil",Spain:"Originaire d'Espagne",Franc
 const FR_NATION={Brazil:"Brésil",Spain:"Espagne",France:"France",Germany:"Allemagne",England:"Angleterre",Netherlands:"Pays-Bas",Italy:"Italie",Argentina:"Argentine",Portugal:"Portugal",Belgium:"Belgique",Croatia:"Croatie",Uruguay:"Uruguay",Switzerland:"Suisse",Poland:"Pologne",Nigeria:"Nigeria",Turkey:"Turquie",Serbia:"Serbie",Denmark:"Danemark",Japan:"Japon"};
 const T=x=>tr(x);
 const FR_RX=[
+[/^(\d+) of (\d+) filled · (\d+) guesses left$/,"$1 sur $2 remplies · $3 essais restants"],
+[/^(.+) (\d+) · (.+) (\d+) cells$/,"$1 $2 · $3 $4 cases"],
+[/^(.+), pick a cell$/,"$1, choisis une case"],
+[/^(.+) fits \("(.+)" read as (.+)\)\.$/,"$1 correspond (« $2 » lu comme $3)."],
+[/^(.+) fits\.$/,"$1 correspond."],
+[/^"(.+)" isn't in our player database yet\.$/,"« $1 » n'est pas encore dans notre base."],
+[/^(.+)'s answer is right, (.+) accepts$/,"La réponse de $1 est juste, $2 accepte"],
+[/^(.+) is already on the board\.$/,"$1 est déjà sur la grille."],
+[/^(.+) doesn't fit: (.+) \(by our database\)\.( Turn over\.)?$/,(m,a,b,c)=>`${a} ne correspond pas : ${b.split(" and ").map(x=>tr(x)).join(" et ")} (selon notre base).${c?" Au tour de l'autre.":""}`],
+[/^Our database is wrong, (.+) accepts (.+)$/,"Notre base se trompe, $1 accepte $2"],
+[/^(.+) accepted by (.+)\.$/,"$1 accepté par $2."],
+[/^(.+) gets three in a row\.$/,"$1 aligne trois cases."],
+[/^(\d+) of (\d+) cells filled\.$/,"$1 cases remplies sur $2."],
+[/^Level on (\d+) cells\.$/,"Égalité à $1 cases."],
+[/^(.+) wins (\d+)–(\d+)\.$/,"$1 gagne $2–$3."],
+[/^(.+) wins\.$/,"$1 gagne."],
+[/^Points per link: 1 for a common link, 2 for a rarer one, 3 for a rare one \(by how many of our (\d+) footballers share it\)\.$/,"Points par lien : 1 pour un lien courant, 2 pour un lien plus rare, 3 pour un lien rare (selon le nombre de nos $1 footballeurs qui le partagent)."],
+[/^Pair (\d+) of (\d+) · (\d+) pts$/,"Paire $1 sur $2 · $3 pts"],
+[/^Pair (\d+) of (\d+) · (.+) (\d+) · (.+) (\d+)$/,"Paire $1 sur $2 · $3 $4 · $5 $6"],
+[/^(.+), name a link$/,"$1, cite un lien"],
+[/^(\d+) links? left to find$/,"Encore $1 lien(s) à trouver"],
+[/^Pair (not )?solved, (\d+) of (\d+) links found\.$/,(m,n,a,b)=>`${n?"Paire non résolue":"Paire résolue"}, ${a} lien(s) trouvé(s) sur ${b}.`],[/^(\d+) of (\d+) pairs solved\.$/,"$1 paire(s) résolue(s) sur $2."],
+[/^(.+) ran out of time\.$/,"$1 n'a plus de temps."],
+[/^(.+) is out of links\.$/,"$1 n'a plus de lien."],
+[/^"(.+)" isn't a club, country, league or trophy we know\.$/,"« $1 » n'est pas un club, un pays, un championnat ou un trophée que nous connaissons."],
+[/^(.+) isn't a link: only (.+) fits it \(by our database\)\.$/,(m,a,b)=>`${tr(a)} n'est pas un lien : seul ${b} y correspond (selon notre base).`],
+[/^(.+) isn't a link \(by our database\)\.$/,(m,a)=>`${tr(a)} n'est pas un lien (selon notre base).`],
+[/^(.+) is already named\.$/,(m,a)=>`${tr(a)} est déjà cité.`],
+[/^(.+) counts: \+(\d) \("(.+)" read as (.+)\)\.$/,(m,a,b,c,d)=>`${tr(a)} compte : +${b} (« ${c} » lu comme ${tr(d)}).`],
+[/^(.+) counts: \+(\d)\.$/,(m,a,b)=>`${tr(a)} compte : +${b}.`],
+[/^(.+) accepts "(.+)" as a link \(\+1\)$/,"$1 accepte « $2 » comme lien (+1)"],
+[/^Our database is wrong, (.+) accepts (.+) \(\+1\)$/,(m,a,b)=>`Notre base se trompe, ${a} accepte ${tr(b)} (+1)`],
+[/^Accepted: \+1 for (.+)\.$/,"Accepté : +1 pour $1."],
+[/^(\d+) points$/,"$1 points"],
+[/^(\d+) pairs played\.$/,"$1 paires jouées."],
+[/^Level on (\d+) points$/,"Égalité à $1 points"],
+[/^Level on (\d+) cells$/,"Égalité à $1 cases"],
+[/^(.+) wins (\d+)–(\d+)$/,"$1 gagne $2–$3"],
 [/^Backwards · turn (\d+) of (\d+)$/,"À l'envers · tour $1 sur $2"],
 [/^(.+), look away and cover your ears\.$/,"$1, regarde ailleurs et bouche-toi les oreilles."],
 [/^I'm (.+), let's go$/,"Je suis $1, c'est parti"],
@@ -517,11 +559,11 @@ function goal(p,n=1){S.score[p]+=n;paintScore(p)}
 function stop(){clearInterval(tick);tick=null;if(MIC.cancel)MIC.cancel();stopPlay()}
 function timer(sec,onEnd){stop();const t0=Date.now();tick=setInterval(()=>{const left=sec-(Date.now()-t0)/1000;const bar=$("#bar");if(bar)bar.style.width=Math.max(0,left/sec*100)+"%";const lbl=$("#secs");if(lbl)lbl.textContent=Math.ceil(Math.max(0,left))+"s";if(left<=0){stop();onEnd()}},100)}
 const GAMES={
-solo:[["grid","Grid","Name a footballer for every cell of a 2x2 or 3x3 theme grid."],["quick","Quickfire","10 multiple-choice questions, 12 seconds each."],["career","Career path","Guess the player from their clubs. Fewer clubs, more points."],["name7","Name 7","Type up to 7 answers in 60 seconds. Niche answers score more, traps cost."],["year","Guess the year or score","Famous matches. How close can you get?"],["list","List challenge","Name a whole list before the clock runs out."]],
-duo:[["grid","Grid","Fill a 2x2 or 3x3 grid of themes. Take turns claiming cells, or play tic-tac-toe."],["bnf","Back and forth","Take turns naming answers from a list. Run out of time and you concede."],["name7","Name 7","One guesses out loud, the other hosts and taps the board. Niche answers score more, traps cost."],["year","Guess the year or score","Famous matches in themed pairs, one question each. Closest guess scores most."],["secret","Secret player","Pick 1 of 5 themes, each get a secret footballer from it, and ask yes or no questions against the clock. Choose the rounds or play infinite."],["rev","Backwards","Say a footballer's name and the app plays it backwards. Your opponent copies that sound, the app flips it back, and they guess who it is. Uses the microphone."]],
+solo:[["grid","Grid","Name a footballer for every cell of a 2x2 or 3x3 theme grid."],["conn","Connections","10 pairs of footballers. Name every link between them in 30 seconds."],["quick","Quickfire","10 multiple-choice questions, 12 seconds each."],["career","Career path","Guess the player from their clubs. Fewer clubs, more points."],["name7","Name 7","Type up to 7 answers in 60 seconds. Niche answers score more, traps cost."],["year","Guess the year or score","Famous matches. How close can you get?"],["list","List challenge","Name a whole list before the clock runs out."]],
+duo:[["grid","Grid","Fill a 2x2 or 3x3 grid of themes. Take turns claiming cells, or play tic-tac-toe."],["conn","Connections","Two footballers: take turns naming what links them. Clubs, countries, leagues, trophies. Rarer links score more."],["bnf","Back and forth","Take turns naming answers from a list. Run out of time and you concede."],["name7","Name 7","One guesses out loud, the other hosts and taps the board. Niche answers score more, traps cost."],["year","Guess the year or score","Famous matches in themed pairs, one question each. Closest guess scores most."],["secret","Secret player","Pick 1 of 5 themes, each get a secret footballer from it, and ask yes or no questions against the clock. Choose the rounds or play infinite."],["rev","Backwards","Say a footballer's name and the app plays it backwards. Your opponent copies that sound, the app flips it back, and they guess who it is. Uses the microphone."]],
 grp:[["bid","Bidding war","2 to 5 players. Outbid each other on how many you can name, then prove it against the clock. Three wrong answers and you're out."],["pm","Perfect match","2 to 5 players. Each picks a theme, then everyone names the footballer who ticks the most boxes."],["imp","Imposter","3 to 8 players. Everyone gets the same footballer except one, who gets a different one and doesn't know it."]]};
 const GRP={solo:["Solo","1 player","var(--lime)"],duo:["2 players","pass the phone","var(--p1)"],grp:["Party games","2 to 8 players","var(--p2)"]};
-const START={grid:gridSetup,pm:pmSetup,quick:quickStart,bnf:bnfMenu,career:careerStart,name7:n7Start,bid:bidMenu,year:yearStart,secret:secretSetup,rev:revSetup,imp:impSetup,list:listMenu};
+const START={grid:gridSetup,conn:connSetup,pm:pmSetup,quick:quickStart,bnf:bnfMenu,career:careerStart,name7:n7Start,bid:bidMenu,year:yearStart,secret:secretSetup,rev:revSetup,imp:impSetup,list:listMenu};
 function setMode(m,g){stop();S.mode=m;S.solo=g==="solo";const b=document.body;b.classList.remove("home");b.classList.toggle("solo",S.solo);b.classList.toggle("grp",g==="grp");$("#gtitle").textContent=(GAMES[g].find(x=>x[0]===m)||[0,""])[1]+(S.solo?" · solo":"");if(S.solo){if(!S.duo)S.duo=S.score;S.score=[0,0]}else if(S.duo){S.score=S.duo;S.duo=null}paintScore();if(g==="duo"&&!S.comp){if(S.crew&&S.crew.length>2)return pickTwo(GFIND(m)[1],()=>START[m]());if(!S.crew)return whoPlays(GFIND(m)[1],()=>START[m]())}START[m]()}
 /* The crew: names entered once after "Play together", kept on the device and shared by every game */
 const CREW_KEY="footwiz-crew";
@@ -562,7 +604,7 @@ function whoPlays(title,go){
 const SECTIONS={4:["daily","Daily","Coming soon"],0:["multi","Play together",""],1:["online","Play online","Coming soon"],2:["account","Account","Coming soon"],3:["feedback","Feedback","Tell us"]};
 const LIVE=["daily","multi","online","feedback"];
 /* Test launch: only games with enough distinct content are open */
-const LOCK=new Set(["grid","bnf","name7","year"]);
+const LOCK=new Set(["bnf","name7","year"]);
 const OPEN=g=>GAMES[g].filter(x=>!LOCK.has(x[0]));
 const GFIND=m=>[...GAMES.duo,...GAMES.grp].find(x=>x[0]===m);
 const COMPG=()=>[...OPEN("duo"),GFIND("bid")];
@@ -1122,7 +1164,7 @@ function compSetup(){
   };
   draw();
 }
-const COMPLEN={grid:"1 board",bnf:"3 lists",name7:"3 rounds",bid:"3 questions",year:"4 pairs of matches",secret:"5 rounds"};
+const COMPLEN={grid:"1 board",conn:"5 pairs",bnf:"3 lists",name7:"3 rounds",bid:"3 questions",year:"4 pairs of matches",secret:"5 rounds"};
 function compPlay(){
   const c=S.comp,m=c.games[c.i],t=GFIND(m)[1];
   c.r=0;c.base=S.score.slice();S.mode=m;S.solo=false;
@@ -1193,14 +1235,17 @@ function pmReveal(){
 }
 
 /* Grid: rows and columns are themes; each cell needs a footballer who fits both */
+const FACTS_NOTE="Facts up to the end of the 2024–25 season, transfers up to summer 2025.";
 const MIXES=[["clubs","Clubs","club x club"],["cn","Clubs and countries","club x country"],["all","Everything","clubs, countries, leagues, trophies"]];
+/* A club inside a league is too easy (Arsenal x Premier League): skip pairs where 80%+ of the club's cards fit the other theme */
+function gridTrivial(a,b){for(const [x,y] of [[a,b],[b,a]]){if(x.type!=="club"||y.type==="club")continue;const k=CARDS.filter(p=>fits(p,x));if(k.length&&k.filter(p=>fits(p,y)).length/k.length>=.8)return true}return false}
 function genGrid(n,mix){
   const pool=THEMES.filter(t=>mix==="clubs"?t.type==="club":mix==="cn"?t.type==="club"||t.type==="nation":true);
-  for(let tries=0;tries<600;tries++){
-    const need=tries<400?2:1,pk=shuffle(pool).slice(0,2*n),rows=pk.slice(0,n),cols=pk.slice(n);
+  for(let tries=0;tries<1000;tries++){
+    const need=tries<400?2:1,anyP=tries>=700,pk=shuffle(pool).slice(0,2*n),rows=pk.slice(0,n),cols=pk.slice(n);
     if(mix==="cn"&&!(rows.every(t=>t.type==="nation")||cols.every(t=>t.type==="nation")||Math.random()<.3))continue;
     let ok=true;const ans=[];
-    for(const r of rows){for(const c of cols){if(r.type==="nation"&&c.type==="nation"){ok=false;break}if(r.type===c.type&&r.type==="trophy"&&false){}const a=PDB.map((p,i)=>fits(p,r)&&fits(p,c)?i:-1).filter(i=>i>=0);if(a.length<need){ok=false;break}ans.push(a)}if(!ok)break}
+    for(const r of rows){for(const c of cols){if(r.type==="nation"&&c.type==="nation"||gridTrivial(r,c)){ok=false;break}const a=PDB.map((p,i)=>(anyP||!p.pool)&&fits(p,r)&&fits(p,c)?i:-1).filter(i=>i>=0).sort((x,y)=>(PDB[x].pool?1:0)-(PDB[y].pool?1:0));if(a.length<need){ok=false;break}ans.push(a)}if(!ok)break}
     if(ok)return {rows,cols,ans};
   }
   return null;
@@ -1228,12 +1273,13 @@ function gridDraw(msg="",cls="",override=null){
   const cellHtml=(i)=>{const x=c[i],r=Math.floor(i/n),col=i%n;
     if(x)return `<div class="gc own${solo?"":" o"+x.o}${G.win&&G.win.l.includes(i)?" winl":""}"><b>${esc(x.p)}</b></div>`;
     if(G.over){const ex=G.ans[i].slice(0,2).map(k=>PDB[k].name);return `<div class="gc reveal">${ex.map(esc).join("<br>")}</div>`}
-    return `<button class="gc${G.sel===i?" sel":""}" data-c="${i}" aria-label="${esc(G.rows[r].label)} and ${esc(G.cols[col].label)}">${G.sel===i?"Your pick":"+"}</button>`};
+    return `<button class="gc${G.sel===i?" sel":""}" data-c="${i}" aria-label="${esc(tr(G.rows[r].label))} ${LANG==="fr"?"et":"and"} ${esc(tr(G.cols[col].label))}">${G.sel===i?"Your pick":"+"}</button>`};
   stage.innerHTML=`<div class="meta"><span class="tag">Grid · ${solo?"solo":G.mode==="ttt"?"tic-tac-toe":"versus"}</span>${head}</div>
   ${!solo&&!G.over?`<div class="turn p${G.turn+1}">${name(G.turn)}, pick a cell</div>`:""}
   <div class="gridw scroll"><div class="grid" style="grid-template-columns:minmax(76px,.8fr) repeat(${n},minmax(84px,1fr))"><div></div>${G.cols.map(t=>`<div class="gh">${esc(t.label)}</div>`).join("")}${G.rows.map((t,r)=>`<div class="gh rh">${esc(t.label)}</div>${[...Array(n)].map((_,col)=>cellHtml(r*n+col)).join("")}`).join("")}</div></div>
   ${G.over?"":`<form class="entry" id="f" ${G.sel<0?"hidden":""}><input id="ans" autocomplete="off" placeholder="Footballer for this cell" aria-label="Footballer"><button class="btn lime">Enter</button></form>`}
   <div class="msg ${cls}" id="gm">${msg}</div>${override?`<button class="btn ghost" id="ovr">${override.label}</button>`:""}
+  <p class="note">${FACTS_NOTE}</p>
   <div class="row">${G.over?`<button class="btn lime" id="again">New grid</button>`:`<button class="btn ghost" id="gu">${solo?"Give up and show answers":"End the game"}</button>`}</div>`;
   stage.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{G.sel=+b.dataset.c;gridDraw();$("#ans").focus()});
   if(!G.over){$("#gu").onclick=()=>gridEnd();const f=$("#f");f.onsubmit=e=>{e.preventDefault();gridGuess($("#ans").value)}}
@@ -1277,6 +1323,114 @@ function gridEnd(why=""){
   else{G.pts=[a,b];if(a!==b)goal(a>b?0:1);title=a===b?`Level on ${a} cells`:`${name(a>b?0:1)} wins ${Math.max(a,b)}–${Math.min(a,b)}`}
   if(S.comp)return compGameEnd(title,why);
   gridDraw(`${why?why+". ":""}${title}. Empty cells show possible answers.`,"ok");
+}
+/* Connections: two footballers on screen, name what links them (shared clubs, country, leagues, big trophies). Rarer links score more. */
+const CONN_TF={club:"up to summer 2025",league:"to 2024–25","trophy:wc":"to 2022","trophy:ucl":"to 2024–25","trophy:bdo":"to 2025","trophy:euro":"to 2024","trophy:copa":"to 2024","trophy:afcon":"to the 2023 edition"};
+const CONN_TYPE={club:"Club",nation:"Country",league:"League",trophy:"Trophy"};
+const CONN_EXTRA={"Tottenham":["Spurs","Tottenham Hotspur"],"Bayer Leverkusen":["Leverkusen"],"Newcastle United":["Newcastle"],"West Ham":["West Ham United"],"Wolves":["Wolverhampton","Wolverhampton Wanderers"],"Sporting CP":["Sporting","Sporting Lisbon"],"Napoli":["Naples"],"Lyon":["OL","Olympique Lyonnais"],"Monaco":["AS Monaco"],"Roma":["AS Roma"],"Lazio":["SS Lazio"],"Atlético Madrid":["Atletico de Madrid"]};
+const CONN_LEAGUE_AL={pl:["EPL","English Premier League","Premier League"],laliga:["Liga","La Liga","Spanish league"],seriea:["Serie A","Calcio"],bundesliga:["Bundesliga"],ligue1:["Ligue 1","French league"],eredivisie:["Eredivisie"],mls:["MLS","Major League Soccer"],saudi:["Saudi league","Saudi Pro League","Roshn"],primeira:["Primeira Liga","Liga Portugal","Liga NOS"],proleague:["Jupiler","Pro League","Belgian league","Jupiler Pro League"],superlig:["Super Lig","Süper Lig","Turkish league"],spl:["Scottish Premiership","SPFL","Scottish league","Premiership"]};
+const CONN_TROPHY_AL={wc:["World Cup","Coupe du monde","Mondial"],ucl:["Champions League","Ligue des champions","European Cup","UCL","C1"],bdo:["Ballon d'Or","Ballon dor"],euro:["Euros","Euro","European Championship","Championnat d'Europe"],copa:["Copa America","Copa América"],afcon:["AFCON","CAN","Africa Cup of Nations","Coupe d'Afrique des nations"]};
+let CONN_VOCAB=null;
+function connVocab(){
+  if(CONN_VOCAB)return CONN_VOCAB;
+  const al={};const add=(k,...xs)=>{(al[k]=al[k]||new Set([k.split(":").slice(1).join(":")])) ;xs.flat().forEach(x=>x&&al[k].add(x))};
+  const clubs=new Set(PDB.flatMap(p=>p.clubs));clubs.forEach(c=>add("club:"+c,CONN_EXTRA[c]||[]));
+  (BANK.lists||[]).forEach(l=>l.answers.forEach(a=>{if(clubs.has(a.name))add("club:"+a.name,(a.aliases||[]).filter(x=>!/^(united|city|paris|real|athletic|sporting)$/i.test(x)))}));
+  new Set(PDB.map(p=>p.nation)).forEach(n=>add("nation:"+n,FR_NATION[n]||[],FR_EXACT[n]||[]));
+  for(const [k,v] of Object.entries(CONN_LEAGUE_AL))add("league:"+k,v);
+  for(const [k,v] of Object.entries(CONN_TROPHY_AL))add("trophy:"+k,v);
+  const keys=Object.keys(al);CONN_VOCAB={keys,groups:keys.map(k=>[...al[k]])};return CONN_VOCAB;
+}
+const connCount=key=>{const [ty,v]=key.split(/:(.*)/);return CARDS.filter(p=>ty==="club"?p.clubs.includes(v):ty==="nation"?p.nation===v:ty==="league"?p.leagues.includes(v):p.trophies.includes(v)).length};
+const connPts=key=>{const c=connCount(key);return c>=100?1:c>=30?2:3};
+function connLinkLabel(key){const [ty,v]=key.split(/:(.*)/);if(ty==="club")return v;if(ty==="nation")return v;const th=THEMES.find(t=>t.id===key);return th?th.short:v}
+function connTF(key){const ty=key.split(":")[0];return CONN_TF[key]||CONN_TF[ty]||""}
+function connLinks(a,b){
+  const L=[];
+  a.clubs.filter(c=>b.clubs.includes(c)).forEach(c=>L.push("club:"+c));
+  if(a.nation===b.nation)L.push("nation:"+a.nation);
+  a.leagues.filter(x=>b.leagues.includes(x)).forEach(x=>L.push("league:"+x));
+  a.trophies.filter(x=>b.trophies.includes(x)).forEach(x=>L.push("trophy:"+x));
+  return L.map(k=>({k,ty:k.split(":")[0],label:connLinkLabel(k),pts:connPts(k),tf:connTF(k)}));
+}
+/* Famous pairs first: draw from the top of the card list, need 2+ links and at least one club or trophy */
+function connPair(seen){
+  const top=CARDS.slice(0,Math.min(CARDS.length,600));
+  for(let t=0;t<4000;t++){
+    const a=top[Math.floor(Math.random()*top.length)],b=top[Math.floor(Math.random()*top.length)];
+    if(a===b||seen.has(a.id)||seen.has(b.id))continue;
+    const L=connLinks(a,b);if(L.length<2||L.length>8)continue;
+    if(!L.some(l=>l.ty==="club"||l.ty==="trophy"))continue;
+    seen.add(a.id);seen.add(b.id);return {a,b,links:L};
+  }
+  return null;
+}
+function connSetup(){
+  G=null;const solo=S.solo;
+  stage.innerHTML=`<div class="q">Two footballers. Name what links them: a club they both played for, their country, a league they both played in, or a big trophy they both won.</div>
+  <p>${solo?"10 pairs, 30 seconds each. One link solves the pair, every extra link adds points.":"5 pairs. Take turns naming one link each, 15 seconds a turn. One link solves the pair, every extra link adds points. Run dry and the pair is over."}</p>
+  <p class="note">Points per link: 1 for a common link, 2 for a rarer one, 3 for a rare one (by how many of our ${CARDS.length} footballers share it).</p>
+  <p class="note">${FACTS_NOTE}</p>
+  <div class="row"><button class="btn lime" id="go">Start</button></div>`;
+  $("#go").onclick=()=>{G={solo,seen:new Set(),n:solo?10:5,i:0,total:0,pts:[0,0],first:Math.random()<.5?0:1};connNext()};
+}
+function connNext(){
+  if(G.i>=G.n)return connEnd();
+  const pr=connPair(G.seen);if(!pr)return connEnd("No more pairs");
+  Object.assign(G,pr,{got:[],turn:G.solo?0:(G.first+G.i)%2,over:false,miss:0});G.i++;
+  connDraw();connClock();
+}
+function connClock(){timer(G.solo?30:15,()=>connStop(G.solo?"Time's up":`${name(G.turn)} ran out of time`))}
+function connCard(p){return `<div class="ccard"><b>${esc(p.name)}</b><span>${esc(p.nation)}</span></div>`}
+function connChip(l,who){return `<span class="chip${who===undefined?"":" p"+(who+1)}${who===-1?" miss":""}"><span>${esc(CONN_TYPE[l.ty])}</span>: <span>${esc(l.label)}</span>${l.tf?` <em class="pt">(<span>${esc(l.tf)}</span>)</em>`:""} <em class="pt">+${l.pts}</em></span>`}
+function connDraw(msg="",cls="",override=null){
+  const head=G.solo?`<span>Pair ${G.i} of ${G.n} · ${G.total} pts</span>`:`<span>Pair ${G.i} of ${G.n} · ${name(0)} ${G.pts[0]} · ${name(1)} ${G.pts[1]}</span>`;
+  const found=G.got.map(g=>connChip(G.links[g.i],G.solo?0:g.p)).join("");
+  const left=G.links.length-G.got.length;
+  stage.innerHTML=`<div class="meta"><span class="tag">Connections${G.solo?" · solo":""}</span>${head}</div>
+  ${!G.solo&&!G.over?`<div class="turn p${G.turn+1}">${name(G.turn)}, name a link</div>`:""}
+  <div class="cpair">${connCard(G.a)}<span class="cand">+</span>${connCard(G.b)}</div>
+  ${G.over?"":`<div class="timer"><span id="bar"></span></div><p class="note"><span id="secs"></span> · <span>${left} links left to find</span></p>
+  <form class="entry" id="f"><input id="ans" autocomplete="off" placeholder="Club, country, league or trophy" aria-label="Link"><button class="btn lime">Enter</button></form>`}
+  <div class="msg ${cls}" id="cm">${msg}</div>${override?`<button class="btn ghost" id="ovr">${override.label}</button>`:""}
+  <div class="chips">${found}${G.over?G.links.map((l,i)=>G.got.some(g=>g.i===i)?"":connChip(l,-1)).join(""):""}</div>
+  ${G.over?`<p class="note">Dashed links were not named. ${FACTS_NOTE}</p>`:""}
+  <div class="row">${G.over?`<button class="btn lime" id="nx">${G.i>=G.n?"See the result":"Next pair"}</button>`:`<button class="btn ghost" id="dry">${G.solo?(G.got.length?"Done, next pair":"Skip this pair"):"I'm out of links"}</button>`}</div>`;
+  if(G.over){$("#nx").onclick=connNext}else{$("#f").onsubmit=e=>{e.preventDefault();connGuess($("#ans").value)};$("#dry").onclick=()=>connStop(G.solo?(G.got.length?"Done":"Skipped"):`${name(G.turn)} is out of links`);const i=$("#ans");if(i)i.focus()}
+  if(override)$("#ovr").onclick=override.go;
+}
+function connScore(p,n){if(G.solo){G.total+=n;goal(0,n)}else{G.pts[p]+=n;goal(p,n)}}
+function connGuess(v){
+  const V=connVocab(),k=matchIdx(V.groups,v);if(k===-2)return;
+  const inp=$("#ans");
+  const keep=(m,c,ov)=>{const t=$("#secs")?.textContent;connDraw(m,c,ov);if(inp)$("#ans").focus()};
+  if(k<0){
+    const ov=G.solo?null:{label:`${name(1-G.turn)} accepts "${esc(v.trim())}" as a link (+1)`,go:()=>{connScore(G.turn,1);connPass(`Accepted: +1 for ${name(G.turn)}.`)}};
+    return keep(`"${esc(v)}" isn't a club, country, league or trophy we know. Try again.`,"bad",ov);
+  }
+  const key=V.keys[k],shown=connLinkLabel(key),li=G.links.findIndex(l=>l.k===key);
+  if(li<0){
+    const [ty,val]=key.split(/:(.*)/),has=p=>ty==="club"?p.clubs.includes(val):ty==="nation"?p.nation===val:ty==="league"?p.leagues.includes(val):p.trophies.includes(val);
+    const who=[G.a,G.b].filter(has).map(p=>p.name);
+    const ov=G.solo?null:{label:`Our database is wrong, ${name(1-G.turn)} accepts ${esc(shown)} (+1)`,go:()=>{connScore(G.turn,1);connPass(`Accepted: +1 for ${name(G.turn)}.`)}};
+    return keep(`${esc(shown)} isn't a link${who.length?`: only ${esc(who[0])} fits it`:""} (by our database).`,"bad",ov);
+  }
+  if(G.got.some(g=>g.i===li))return keep(`${esc(shown)} is already named.`,"bad");
+  const l=G.links[li];G.got.push({i:li,p:G.turn});connScore(G.turn,l.pts);
+  const m=`${esc(shown)} counts: +${l.pts}${fixNote(v,shown)}.`;
+  if(G.got.length===G.links.length)return connStop("Every link found");
+  if(G.solo)return keep(m,"ok");
+  connPass(m);
+}
+function connPass(m){G.turn=1-G.turn;connDraw(m,"ok");connClock()}
+function connStop(why){stop();G.over=true;if(G.got.length)G.solved=(G.solved||0)+1;connDraw(`${why}. ${G.got.length?"Pair solved":"Pair not solved"}, ${G.got.length} of ${G.links.length} links found.`,G.got.length?"ok":"bad")}
+function connEnd(why=""){
+  stop();
+  if(G.solo){if(S.comp)return compGameEnd(`${G.total} points`,why);
+    stage.innerHTML=`<div class="result"><h2>${G.total} points</h2><p>${why?why+". ":""}${G.solved||0} of ${G.i} pairs solved.</p></div><div class="row"><button class="btn lime" id="re">Play again</button></div>`;$("#re").onclick=connSetup;return}
+  const [a,b]=G.pts,title=a===b?`Level on ${a} points`:`${name(a>b?0:1)} wins ${Math.max(a,b)}–${Math.min(a,b)}`;
+  if(S.comp)return compGameEnd(title,why);
+  stage.innerHTML=`<div class="result"><h2>${title}</h2><p>${why?why+". ":""}Points go straight onto the scoreboard.</p></div><div class="row"><button class="btn lime" id="re">Play again</button></div>`;$("#re").onclick=connSetup;
 }
 /* Shell */
 function start(d){
