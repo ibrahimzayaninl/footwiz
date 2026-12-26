@@ -1167,29 +1167,33 @@ function impNext(k){
 }
 function impDeal(){
   if(S.impMode==="pick"){
-    const opts=shuffle(THEMES.filter(t=>CARDS.filter(p=>fits(p,t)).length>=4)).slice(0,5);
+    const opts=shuffle(THEMES.filter(t=>impDeck().filter(p=>fits(p,t)).length>=4)).slice(0,5);
     stage.innerHTML=`<div class="q">Pick this round's theme</div><p>${S.impKind==="spy"?"Everyone's footballer comes from it. The spy sees the theme too.":"Everyone's footballer, the imposter's too, comes from it."}</p><div class="pick">${opts.map((t,i)=>`<button data-t="${i}"><b>${esc(t.label)}</b></button>`).join("")}<button data-t="r"><b>🎲 Random</b></button></div>`;
     stage.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>impDealWith(b.dataset.t==="r"?null:opts[+b.dataset.t]));
     return;
   }
   impDealWith(null);
 }
+/* Imposter deck (Ibra 2026-12-26): famous players only, the top 300 cards by fame. Japanese players past the hand-picked 171 are left out
+   because Wikidata sitelinks rank them higher than most fans know them */
+let IMP_DECK=null;
+function impDeck(){if(!IMP_DECK)IMP_DECK=CARDS.slice(0,300).filter((p,i)=>i<171||p.nation!=="Japan");return IMP_DECK}
 /* The group's footballer and the imposters' one. fame=true (after "Don't know him?") picks from the best-known cards only */
 function impPair(theme,fame,not=[]){
   const skip=new Set(not.map(norm));
-  if(theme){const names=CARDS.filter(p=>fits(p,theme)).map(p=>p.name),ok=names.filter(x=>!skip.has(norm(x)));
+  if(theme){const names=impDeck().filter(p=>fits(p,theme)).map(p=>p.name),ok=names.filter(x=>!skip.has(norm(x)));
     const src=ok.length>=2?ok:names,who=fame?src[Math.floor(Math.random()*Math.min(5,src.length))]:fresh("players",src,1)[0];
     markSeen("players",[who]);return [who,shuffle(names.filter(x=>x!==who))[0]]}
-  const all=fame?CARDS.slice(0,300).map(p=>p.name).filter(x=>!skip.has(norm(x))):[...new Set([...CARDS.map(p=>p.name),...POOL])];
+  const deck=impDeck().map(p=>p.name),all=fame?deck.slice(0,150).filter(x=>!skip.has(norm(x))):deck;
   const who=fresh("players",all,1)[0];return [who,impDecoy(who)];
 }
 /* The imposter's player: someone close to the real one (shared nation, club or league) so the clues overlap */
 function impDecoy(who){
   const key=norm(who),me=PDB.find(p=>norm(p.name)===key||p.aliases.some(a=>norm(a)===key));
   if(me){const score=p=>(p.nation===me.nation?2:0)+p.clubs.filter(c=>me.clubs.includes(c)).length*2+p.leagues.filter(l=>me.leagues.includes(l)).length;
-    const close=CARDS.filter(p=>p!==me).map(p=>[p,score(p)]).filter(x=>x[1]>=3);
+    const close=impDeck().filter(p=>p!==me).map(p=>[p,score(p)]).filter(x=>x[1]>=3);
     if(close.length)return shuffle(close.sort((a,b)=>b[1]-a[1]).slice(0,8))[0][0].name}
-  return shuffle(POOL.filter(x=>norm(x)!==key))[0];
+  return shuffle(impDeck().map(p=>p.name).filter(x=>norm(x)!==key))[0];
 }
 function impDealWith(theme){
   const n=S.grp.length,kind=S.impKind||"imp",k=Math.min(S.impN||1,impMax(n,kind)),odd=impNext(k+(kind==="both"?1:0));
