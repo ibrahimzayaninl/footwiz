@@ -1198,9 +1198,19 @@ function impDecoy(who){
 function impDealWith(theme){
   const n=S.grp.length,kind=S.impKind||"imp",k=Math.min(S.impN||1,impMax(n,kind)),odd=impNext(k+(kind==="both"?1:0));
   const role=S.grp.map(()=>"civ");odd.forEach((j,x)=>role[j]=kind==="spy"||(kind==="both"&&x===0)?"spy":"imp");
-  const [who,decoy]=impPair(theme,false);
-  G={who,decoy,theme,role,kind,out:[],seen:[who,decoy]};
+  G={theme,role,kind,out:[],seen:[]};impSet(impPair(theme,false));
   impHand(0);
+}
+/* Card theme (Ibra 2026-12-28): every footballer card shows a theme that both the group's and the imposters' footballer fit,
+   so an imposter at least knows the theme. The spy's card never shows it. Picked theme, else the most specific shared one */
+function impSet([who,decoy]){
+  const p=n=>PDB.find(x=>x.name===n),pw=p(who),deck=impDeck();
+  let t=G.theme;
+  if(!t&&pw){const size=x=>deck.filter(q=>fits(q,x)).length,mine=THEMES.filter(x=>fits(pw,x)&&size(x)>=4);
+    const pd=p(decoy),shared=pd?mine.filter(x=>fits(pd,x)):[];
+    if(shared.length)t=shared.sort((a,b)=>size(a)-size(b))[0];
+    else if(mine.length){t=shuffle(mine)[0];decoy=shuffle(deck.filter(q=>fits(q,t)&&q.name!==who))[0]?.name||decoy}}
+  G.who=who;G.decoy=decoy;G.cardTheme=t||null;G.seen.push(who,decoy);
 }
 function impLine(){const imps=G.role.filter(r=>r==="imp").length,spies=G.role.filter(r=>r==="spy").length;
   if(G.kind==="both")return "Some players have a different footballer, and one is the spy with no footballer. It might be you. Give clues without saying the name.";
@@ -1208,12 +1218,12 @@ function impLine(){const imps=G.role.filter(r=>r==="imp").length,spies=G.role.fi
   return imps>1?`${imps} players in the group have a different footballer, and it might be you. Give clues without saying the name.`:"One player in the group has a different footballer, and it might be you. Give clues without saying the name."}
 function impHand(i){
   if(i>=S.grp.length)return impClues();
-  const th=G.theme?`Theme: ${esc(G.theme.label)}. `:"",r=G.role[i];
-  const card=r==="spy"?`<b>🕵️ You're the spy</b><small>${th}You have no footballer. Listen to the clues, blend in, and try to work out who it is.</small>`
+  const th=G.cardTheme?`Theme: ${esc(G.cardTheme.label)}. `:"",r=G.role[i];
+  const card=r==="spy"?`<b>🕵️ You're the spy</b><small>You have no footballer. Listen to the clues, blend in, and try to work out who it is.</small>`
     :`<b>${esc(r==="imp"?G.decoy:G.who)}</b><small>${th}${impLine()}</small>`;
   /* Don't know him? (Ibra 2026-12-18): new footballers for the whole group, everyone looks again, so nobody learns who asked */
   const resh=r==="spy"?null:()=>{$(".card").insertAdjacentHTML("afterend",`<button class="btn ghost" id="resh">Don't know him? Change player</button>`);
-    $("#resh").onclick=()=>{const [who,decoy]=impPair(G.theme,true,G.seen);G.who=who;G.decoy=decoy;G.seen.push(who,decoy);
+    $("#resh").onclick=()=>{impSet(impPair(G.theme,true,G.seen));
       stage.innerHTML=`<div class="result"><h2>New footballers</h2><p>Everyone gets a new card, so everyone looks again. Pass the phone back to ${gname(0)}.</p><button class="btn lime" id="again">Deal again</button></div>`;
       $("#again").onclick=()=>impHand(0)}};
   hand(gname(i),"",card,()=>impHand(i+1),undefined,resh);
